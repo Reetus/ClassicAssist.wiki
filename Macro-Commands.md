@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/10/2020 11:54:42 AM  
-Version: 0.2.12.119  
+Generated on 3/10/2020 11:56:02 AM  
+Version: 0.2.12.120  
   
 ## Abilities  
 Method Signature:  
