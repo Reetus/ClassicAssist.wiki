@@ -1,5 +1,7 @@
 # ClassicAssist Macro Commands  
-Generated on 10/03/2020 1:21:46 AM  
+Generated on 3/10/2020 11:52:25 AM  
+Version: 0.2.12.118  
+  
 ## Abilities  
 Method Signature:  
   
@@ -217,20 +219,6 @@ Rename("mount", "Snoopy"
   
 Method Signature:  
   
-**Boolean BandageSelf()**  
-  
-Description:  
-  
-**Applies a bandage to the player.**  
-  
-Example:  
-  
-```python  
-BandageSelf()  
-```  
-  
-Method Signature:  
-  
 **Void ShowNames(System.String)**  
   
 Description:  
@@ -241,6 +229,20 @@ Example:
   
 ```python  
 ShowNames("corpses")  
+```  
+  
+Method Signature:  
+  
+**Void ToggleMounted()**  
+  
+Description:  
+  
+**Unmounts if mounted, or mounts if unmounted, will prompt for mount if no "mount" alias.**  
+  
+Example:  
+  
+```python  
+ToggleMounted()  
 ```  
   
 Method Signature:  
@@ -315,16 +317,16 @@ UseOnce(0xff)
   
 Method Signature:  
   
-**Void ToggleMounted()**  
+**Boolean BandageSelf()**  
   
 Description:  
   
-**Unmounts if mounted, or mounts if unmounted, will prompt for mount if no "mount" alias.**  
+**Applies a bandage to the player.**  
   
 Example:  
   
 ```python  
-ToggleMounted()  
+BandageSelf()  
 ```  
   
 Method Signature:  
@@ -705,16 +707,16 @@ if Followers() < 1:
   
 Method Signature:  
   
-**Boolean YellowHits(System.Object)**  
+**Boolean Poisoned(System.Object)**  
   
 Description:  
   
-**Returns true if the specified mobile is yellowhits.**  
+**Returns true if the specified mobile is poisoned.**  
   
 Example:  
   
 ```python  
-if YellowHits("self"):  
+if Poisoned("self"):  
 ```  
   
 Method Signature:  
@@ -845,30 +847,16 @@ if War("self"):
   
 Method Signature:  
   
-**Boolean Poisoned(System.Object)**  
+**Boolean YellowHits(System.Object)**  
   
 Description:  
   
-**Returns true if the specified mobile is poisoned.**  
+**Returns true if the specified mobile is yellowhits.**  
   
 Example:  
   
 ```python  
-if Poisoned("self"):  
-```  
-  
-Method Signature:  
-  
-**Boolean Hidden(System.Object)**  
-  
-Description:  
-  
-**Returns true if given mobile is hidden, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-if Hidden("self"):  
+if YellowHits("self"):  
 ```  
   
 Method Signature:  
@@ -883,6 +871,20 @@ Example:
   
 ```python  
 MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)  
+```  
+  
+Method Signature:  
+  
+**Boolean Mounted(System.Object)**  
+  
+Description:  
+  
+**Returns true if the specified mobile is mounted.**  
+  
+Example:  
+  
+```python  
+if Mounted("self"):  
 ```  
   
 Method Signature:  
@@ -1141,16 +1143,16 @@ if Paralyzed("self"):
   
 Method Signature:  
   
-**Boolean Mounted(System.Object)**  
+**Boolean Hidden(System.Object)**  
   
 Description:  
   
-**Returns true if the specified mobile is mounted.**  
+**Returns true if given mobile is hidden, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
   
 Example:  
   
 ```python  
-if Mounted("self"):  
+if Hidden("self"):  
 ```  
   
 Method Signature:  
@@ -1169,16 +1171,16 @@ hits = Hits("self")
   
 Method Signature:  
   
-**Boolean BuffExists(System.String)**  
+**Void RemoveFriend(System.Object)**  
   
 Description:  
   
-**Check for a specific buff**  
+**Removes a mobile from the friends list, will display target cursor if no serial/alias supplied.**  
   
 Example:  
   
 ```python  
-if BuffExists("Blood Oath"):  
+RemoveFriend()  
 ```  
   
 Method Signature:  
@@ -1267,16 +1269,16 @@ y = Y("self")
   
 Method Signature:  
   
-**Void RemoveFriend(System.Object)**  
+**Boolean BuffExists(System.String)**  
   
 Description:  
   
-**Removes a mobile from the friends list, will display target cursor if no serial/alias supplied.**  
+**Check for a specific buff**  
   
 Example:  
   
 ```python  
-RemoveFriend()  
+if BuffExists("Blood Oath"):  
 ```  
   
 Method Signature:  
@@ -1503,16 +1505,16 @@ ClearJournal()
 ## Lists  
 Method Signature:  
   
-**Void RemoveList(System.String)**  
+**Int32 List(System.String)**  
   
 Description:  
   
-**Removes the list with the given name.**  
+**Returns the number of entries in the list.**  
   
 Example:  
   
 ```python  
-RemoveList("list")  
+if List("list") < 5:  
 ```  
   
 Method Signature:  
@@ -1587,16 +1589,16 @@ GetList("list")
   
 Method Signature:  
   
-**Int32 List(System.String)**  
+**Void RemoveList(System.String)**  
   
 Description:  
   
-**Returns the number of entries in the list.**  
+**Removes the list with the given name.**  
   
 Example:  
   
 ```python  
-if List("list") < 5:  
+RemoveList("list")  
 ```  
   
 Method Signature:  
@@ -1823,16 +1825,16 @@ WarMode("on")
 ## Messages  
 Method Signature:  
   
-**Void CancelPrompt()**  
+**Boolean WaitForPrompt(Int32)**  
   
 Description:  
   
-**Cancels the current prompt.**  
+**Wait the specified timeout for a prompt packet to be received**  
   
 Example:  
   
 ```python  
-CancelPrompt()  
+WaitForPrompt(5000)  
 ```  
   
 Method Signature:  
@@ -1963,16 +1965,16 @@ AllyMsg("alert")
   
 Method Signature:  
   
-**Boolean WaitForPrompt(Int32)**  
+**Void CancelPrompt()**  
   
 Description:  
   
-**Wait the specified timeout for a prompt packet to be received**  
+**Cancels the current prompt.**  
   
 Example:  
   
 ```python  
-WaitForPrompt(5000)  
+CancelPrompt()  
 ```  
   
 
