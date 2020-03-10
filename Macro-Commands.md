@@ -1,5 +1,5 @@
 # ClassicAssist Macro Commands  
-Generated on 10/03/2020 1:17:43 AM  
+Generated on 10/03/2020 1:21:46 AM  
 ## Abilities  
 Method Signature:  
   
@@ -8,6 +8,8 @@ Method Signature:
 Description:  
   
 **Clear weapon ability.**  
+  
+Example:  
   
 ```python  
 ClearAbility()  
@@ -21,6 +23,8 @@ Description:
   
 **Set weapon ability, parameter "primary" / "secondary".**  
   
+Example:  
+  
 ```python  
 SetAbility("primary")  
 ```  
@@ -32,6 +36,8 @@ Method Signature:
 Description:  
   
 **(Garoyle) Start flying if not already flying.**  
+  
+Example:  
   
 ```python  
 Fly()  
@@ -45,6 +51,8 @@ Description:
   
 **Returns true if mobile is currently flying.**  
   
+Example:  
+  
 ```python  
 if Flying("self"):  
 ```  
@@ -56,6 +64,8 @@ Method Signature:
 Description:  
   
 **(Garoyle) Stop flying if currently flying.**  
+  
+Example:  
   
 ```python  
 Land()  
@@ -73,6 +83,8 @@ Description:
   
 **Sends use (doubleclick) request for given type, optional parameters of hue and container object (defaults to player backpack) (parameters can be serial or alias).**  
   
+Example:  
+  
 ```python  
 UseType(0xff)  
 ```  
@@ -84,6 +96,8 @@ Method Signature:
 Description:  
   
 **Sends use (doubleclick) request for given object (parameter can be serial or alias).**  
+  
+Example:  
   
 ```python  
 UseObject("mount")  
@@ -97,6 +111,8 @@ Description:
   
 **Request or wait for a context menu option.**  
   
+Example:  
+  
 ```python  
 WaitForContext(0x00aabbcc, 1, 5000)  
 ```  
@@ -108,6 +124,8 @@ Method Signature:
 Description:  
   
 **Request a context menu option.**  
+  
+Example:  
   
 ```python  
 ContextMenu(0x00aabbcc, 1)  
@@ -121,6 +139,8 @@ Description:
   
 **Retrieve an approximated ping with server. -1 on failure.**  
   
+Example:  
+  
 ```python  
 Ping()  
 ```  
@@ -132,6 +152,8 @@ Method Signature:
 Description:  
   
 **Returns true and updates found alias if an item exists in the specified layer, option serial/alias for mobile to check.**  
+  
+Example:  
   
 ```python  
 if FindLayer("OneHanded"):  
@@ -145,6 +167,8 @@ Description:
   
 **Equip a specific item into a given layer. Use object inspector to determine layer value.**  
   
+Example:  
+  
 ```python  
 EquipItem("axe", "TwoHanded")  
 ```  
@@ -156,6 +180,8 @@ Method Signature:
 Description:  
   
 **Equip a specific type into a given layer. Use object inspector to determine layer value.**  
+  
+Example:  
   
 ```python  
 EquipType(0xff, "TwoHanded")  
@@ -169,6 +195,8 @@ Description:
   
 **Returns true if the region of the target has the specified attribute.**  
   
+Example:  
+  
 ```python  
 if InRegion("Guarded", "self")  
 ```  
@@ -180,6 +208,8 @@ Method Signature:
 Description:  
   
 **Sends rename request.**  
+  
+Example:  
   
 ```python  
 Rename("mount", "Snoopy"  
@@ -193,6 +223,8 @@ Description:
   
 **Applies a bandage to the player.**  
   
+Example:  
+  
 ```python  
 BandageSelf()  
 ```  
@@ -204,6 +236,8 @@ Method Signature:
 Description:  
   
 **Display corpses and/or mobiles names (parameter "mobiles" or "corpses".**  
+  
+Example:  
   
 ```python  
 ShowNames("corpses")  
@@ -217,6 +251,8 @@ Description:
   
 **Wait for container contents for given container.**  
   
+Example:  
+  
 ```python  
 WaitForContents("backpack", 5000)  
 ```  
@@ -228,6 +264,8 @@ Method Signature:
 Description:  
   
 **Returns the item count for given container.**  
+  
+Example:  
   
 ```python  
 if Contents("backpack") > 120:  
@@ -241,6 +279,8 @@ Description:
   
 **Feed a given alias or serial with graphic.**  
   
+Example:  
+  
 ```python  
 Feed("mount", 0xff)  
 ```  
@@ -252,6 +292,8 @@ Method Signature:
 Description:  
   
 **Send quick switch weapon packet (probably not supported on pre-AoS servers.**  
+  
+Example:  
   
 ```python  
 EquipLastWeapon()  
@@ -265,6 +307,8 @@ Description:
   
 **Use a specific item type (graphic) from your backpack, only once**  
   
+Example:  
+  
 ```python  
 UseOnce(0xff)  
 ```  
@@ -276,6 +320,8 @@ Method Signature:
 Description:  
   
 **Unmounts if mounted, or mounts if unmounted, will prompt for mount if no "mount" alias.**  
+  
+Example:  
   
 ```python  
 ToggleMounted()  
@@ -289,6 +335,8 @@ Description:
   
 **Attack mobile (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 Attack("last")  
 ```  
@@ -300,6 +348,8 @@ Method Signature:
 Description:  
   
 **Clear hands, "left", "right", or "both"**  
+  
+Example:  
   
 ```python  
 ClearHands("both")  
@@ -313,6 +363,8 @@ Description:
   
 **Single click object (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 ClickObject("last")  
 ```  
@@ -325,6 +377,8 @@ Description:
   
 **Move item to container (parameters can be serials or aliases).**  
   
+Example:  
+  
 ```python  
 MoveItem("source", "destination")  
 ```  
@@ -336,6 +390,8 @@ Method Signature:
 Description:  
   
 **Clear UseOnce list.**  
+  
+Example:  
   
 ```python  
 ClearUseOnce()  
@@ -353,6 +409,8 @@ Description:
   
 **Dress all items in the specified dress agent.**  
   
+Example:  
+  
 ```python  
 Dress("Dress-1")  
 ```  
@@ -364,6 +422,8 @@ Method Signature:
 Description:  
   
 **Returns true if the Dress agent is currently dressing or undressing.**  
+  
+Example:  
   
 ```python  
 if Dressing():  
@@ -377,6 +437,8 @@ Description:
   
 **Adds all equipped items to a temporary list that isn't persisted on client close.**  
   
+Example:  
+  
 ```python  
 DressConfig()  
 ```  
@@ -388,6 +450,8 @@ Method Signature:
 Description:  
   
 **Returns the count of the given counter agent.**  
+  
+Example:  
   
 ```python  
 Counter("bm")  
@@ -401,6 +465,8 @@ Description:
   
 **Returns true if currently running an organizer agent, or false if not.**  
   
+Example:  
+  
 ```python  
 if Organizing():  
 ```  
@@ -413,6 +479,8 @@ Description:
   
 **Executes the named Organizer agent.**  
   
+Example:  
+  
 ```python  
 Organize("Organizer-1")  
 ```  
@@ -424,6 +492,8 @@ Method Signature:
 Description:  
   
 **Undress all items in the specified dress agent.**  
+  
+Example:  
   
 ```python  
 Undress("Dress-1")  
@@ -441,6 +511,8 @@ Description:
   
 **Sets the value of the given alias name.**  
   
+Example:  
+  
 ```python  
 SetAlias("mount", 0x40000001")  
 ```  
@@ -452,6 +524,8 @@ Method Signature:
 Description:  
   
 **Prompt with an in-game target cursor to supply value for given alias name.**  
+  
+Example:  
   
 ```python  
 PromptAlias("mount")  
@@ -465,6 +539,8 @@ Description:
   
 **Gets the value of the given alias name.**  
   
+Example:  
+  
 ```python  
 GetAlias("mount")  
 ```  
@@ -476,6 +552,8 @@ Method Signature:
 Description:  
   
 **Removes the alias name given.**  
+  
+Example:  
   
 ```python  
 UnsetAlias("mount")  
@@ -489,6 +567,8 @@ Description:
   
 **Sets the value of the given alias name, alias is valid only in the current macro.**  
   
+Example:  
+  
 ```python  
 SetMacroAlias("mount", 0x40000001")  
 ```  
@@ -500,6 +580,8 @@ Method Signature:
 Description:  
   
 **Returns true if alias serial can be found on screen, false if not.**  
+  
+Example:  
   
 ```python  
 if FindAlias("mount"):  
@@ -517,6 +599,8 @@ Description:
   
 **Returns the current players' tithing points.**  
   
+Example:  
+  
 ```python  
 if TithingPoints() < 1000:  
 ```  
@@ -528,6 +612,8 @@ Method Signature:
 Description:  
   
 **Returns the luck value as per status bar data.**  
+  
+Example:  
   
 ```python  
 if Luck() < 800:  
@@ -541,6 +627,8 @@ Description:
   
 **Returns the gold value as per status bar data.**  
   
+Example:  
+  
 ```python  
 if Gold() < 2000:  
 ```  
@@ -552,6 +640,8 @@ Method Signature:
 Description:  
   
 **Returns the difference between max weight and weight.**  
+  
+Example:  
   
 ```python  
 if DiffWeight() > 50:  
@@ -565,6 +655,8 @@ Description:
   
 **Returns the max weight as per status bar data.**  
   
+Example:  
+  
 ```python  
 if MaxWeight() < 300:  
 ```  
@@ -576,6 +668,8 @@ Method Signature:
 Description:  
   
 **Returns the current weight as as per status bar data.**  
+  
+Example:  
   
 ```python  
 if Weight() > 300:  
@@ -589,6 +683,8 @@ Description:
   
 **Returns the number of max followers as per status bar data.**  
   
+Example:  
+  
 ```python  
 if Followers() == MaxFollowers():  
 ```  
@@ -600,6 +696,8 @@ Method Signature:
 Description:  
   
 **Returns the number of current followers as per status bar data.**  
+  
+Example:  
   
 ```python  
 if Followers() < 1:  
@@ -613,6 +711,8 @@ Description:
   
 **Returns true if the specified mobile is yellowhits.**  
   
+Example:  
+  
 ```python  
 if YellowHits("self"):  
 ```  
@@ -624,6 +724,8 @@ Method Signature:
 Description:  
   
 **Returns the given mobiles mana, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
   
 ```python  
 if Mana("self") < 25:  
@@ -637,6 +739,8 @@ Description:
   
 **Returns the given mobiles stamina, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 if Stam("self") < 25:  
 ```  
@@ -648,6 +752,8 @@ Method Signature:
 Description:  
   
 **Returns the given mobiles difference between max and current hits, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
   
 ```python  
 if DiffHits("self") > 50:  
@@ -661,6 +767,8 @@ Description:
   
 **Returns the given mobiles max hitpoints, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 hits = MaxHits("self")  
 ```  
@@ -672,6 +780,8 @@ Method Signature:
 Description:  
   
 **Returns the intelligence of the player**  
+  
+Example:  
   
 ```python  
 if Str() < 100:  
@@ -685,6 +795,8 @@ Description:
   
 **Returns the dexterity of the player**  
   
+Example:  
+  
 ```python  
 if Str() < 100:  
 ```  
@@ -696,6 +808,8 @@ Method Signature:
 Description:  
   
 **Returns the strength of the player**  
+  
+Example:  
   
 ```python  
 if Str() < 100:  
@@ -709,6 +823,8 @@ Description:
   
 **Returns the given mobiles max stamina, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 stam = MaxStam("self")  
 ```  
@@ -720,6 +836,8 @@ Method Signature:
 Description:  
   
 **Checks whether a mobile is in war mode.**  
+  
+Example:  
   
 ```python  
 if War("self"):  
@@ -733,6 +851,8 @@ Description:
   
 **Returns true if the specified mobile is poisoned.**  
   
+Example:  
+  
 ```python  
 if Poisoned("self"):  
 ```  
@@ -744,6 +864,8 @@ Method Signature:
 Description:  
   
 **Returns true if given mobile is hidden, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
   
 ```python  
 if Hidden("self"):  
@@ -757,6 +879,8 @@ Description:
   
 **Move the given type from the specified source container to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
   
+Example:  
+  
 ```python  
 MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)  
 ```  
@@ -768,6 +892,8 @@ Method Signature:
 Description:  
   
 **Move a type from source to destintion.**  
+  
+Example:  
   
 ```python  
 MoveType(0xff, "backpack", "bank")  
@@ -781,6 +907,8 @@ Description:
   
 **Returns the given mobiles max mana, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 mana = MaxMana("self")  
 ```  
@@ -793,6 +921,8 @@ Description:
   
 **Move the given serial/alias to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
   
+Example:  
+  
 ```python  
 MoveItemOffset("trashitem", 0, 1, 0, -1")  
 ```  
@@ -804,6 +934,8 @@ Method Signature:
 Description:  
   
 **Searches for entity by serial and sets found alias, defaults to ground if no source given.**  
+  
+Example:  
   
 ```python  
 FindObject("mount")
@@ -818,6 +950,8 @@ Description:
   
 **Searches for entity by graphic ID and sets found alias, defaults to ground if no source given.**  
   
+Example:  
+  
 ```python  
 FindType(0xff)
 UseObject("found")  
@@ -831,6 +965,8 @@ Description:
   
 **Amount comparison of item or mobile type on the ground.**  
   
+Example:  
+  
 ```python  
 if CountGround(0xff, 0, 10) < 1:  
 ```  
@@ -842,6 +978,8 @@ Method Signature:
 Description:  
   
 **Amount comparison of item type inside a container.**  
+  
+Example:  
   
 ```python  
 CountType(0xff, "backpack")  
@@ -855,6 +993,8 @@ Description:
   
 **Clears the ignore list.**  
   
+Example:  
+  
 ```python  
 ClearIgnoreList()  
 ```  
@@ -866,6 +1006,8 @@ Method Signature:
 Description:  
   
 **Ignores the given object from find commands**  
+  
+Example:  
   
 ```python  
 IgnoreObject("self")  
@@ -879,6 +1021,8 @@ Description:
   
 **Returns true if the mobile's notoriety is Murderer**  
   
+Example:  
+  
 ```python  
 if Criminal("mount"):  
 ```  
@@ -890,6 +1034,8 @@ Method Signature:
 Description:  
   
 **Returns true if the mobile's notoriety is Innocent**  
+  
+Example:  
   
 ```python  
 if Criminal("mount"):  
@@ -903,6 +1049,8 @@ Description:
   
 **Returns true if the mobile's notoriety is Invulnerable**  
   
+Example:  
+  
 ```python  
 if Criminal("mount"):  
 ```  
@@ -914,6 +1062,8 @@ Method Signature:
 Description:  
   
 **Returns true if the mobile's notoriety is Enemy**  
+  
+Example:  
   
 ```python  
 if Criminal("mount"):  
@@ -927,6 +1077,8 @@ Description:
   
 **Returns true if the mobile's notoriety is Ally**  
   
+Example:  
+  
 ```python  
 if Criminal("mount"):  
 ```  
@@ -938,6 +1090,8 @@ Method Signature:
 Description:  
   
 **Returns true if the mobile's notoriety is Attackable**  
+  
+Example:  
   
 ```python  
 if Criminal("mount"):  
@@ -951,6 +1105,8 @@ Description:
   
 **Returns true if the mobile's notoriety is Criminal**  
   
+Example:  
+  
 ```python  
 if Criminal("mount"):  
 ```  
@@ -962,6 +1118,8 @@ Method Signature:
 Description:  
   
 **Return the true if the given serial/alias is in party with you.**  
+  
+Example:  
   
 ```python  
 if InParty("friend"):  
@@ -975,6 +1133,8 @@ Description:
   
 **Returns true if the specified mobile is frozen.**  
   
+Example:  
+  
 ```python  
 if Paralyzed("self"):  
 ```  
@@ -986,6 +1146,8 @@ Method Signature:
 Description:  
   
 **Returns true if the specified mobile is mounted.**  
+  
+Example:  
   
 ```python  
 if Mounted("self"):  
@@ -999,6 +1161,8 @@ Description:
   
 **Returns the given mobiles hitpoints, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 hits = Hits("self")  
 ```  
@@ -1010,6 +1174,8 @@ Method Signature:
 Description:  
   
 **Check for a specific buff**  
+  
+Example:  
   
 ```python  
 if BuffExists("Blood Oath"):  
@@ -1023,6 +1189,8 @@ Description:
   
 **Return the name of the given mobile.**  
   
+Example:  
+  
 ```python  
 if Name("self") == "Shmoo":  
 ```  
@@ -1034,6 +1202,8 @@ Method Signature:
 Description:  
   
 **Returns the Direction the entity is in relative to the player.**  
+  
+Example:  
   
 ```python  
 Run(DirectionTo("enemy"))  
@@ -1047,6 +1217,8 @@ Description:
   
 **Check for a specific special move**  
   
+Example:  
+  
 ```python  
 if SpecialMoveExists("Death Strike"):  
 ```  
@@ -1058,6 +1230,8 @@ Method Signature:
 Description:  
   
 **Returns true if given mobile is dead, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
   
 ```python  
 if Dead("self"):  
@@ -1071,6 +1245,8 @@ Description:
   
 **Returns Z coordinate of given object (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 y = Y("self")  
 ```  
@@ -1082,6 +1258,8 @@ Method Signature:
 Description:  
   
 **Returns Y coordinate of given object (parameter can be serial or alias).**  
+  
+Example:  
   
 ```python  
 y = Y("self")  
@@ -1095,6 +1273,8 @@ Description:
   
 **Removes a mobile from the friends list, will display target cursor if no serial/alias supplied.**  
   
+Example:  
+  
 ```python  
 RemoveFriend()  
 ```  
@@ -1106,6 +1286,8 @@ Method Signature:
 Description:  
   
 **Returns Item ID of given object (parameter can be serial or alias).**  
+  
+Example:  
   
 ```python  
 Graphic("mount")  
@@ -1119,6 +1301,8 @@ Description:
   
 **Returns Hue of given object (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 if Hue("mount") == 0:  
 ```  
@@ -1130,6 +1314,8 @@ Method Signature:
 Description:  
   
 **Check for range between your character and another mobile or an item**  
+  
+Example:  
   
 ```python  
 if InRange("enemy", 10):  
@@ -1143,6 +1329,8 @@ Description:
   
 **Returns true if supplied mobile exists in the friends list.**  
   
+Example:  
+  
 ```python  
 if InFriendsList("last"):  
 ```  
@@ -1154,6 +1342,8 @@ Method Signature:
 Description:  
   
 **Returns the distance to the given entity.**  
+  
+Example:  
   
 ```python  
 if Distance("mount") < 4:  
@@ -1167,6 +1357,8 @@ Description:
   
 **Adds a mobile to friends list, will display target cursor if no serial/alias supplied.**  
   
+Example:  
+  
 ```python  
 AddFriend()  
 ```  
@@ -1178,6 +1370,8 @@ Method Signature:
 Description:  
   
 **Returns X coordinate of given object (parameter can be serial or alias).**  
+  
+Example:  
   
 ```python  
 x = X("self")  
@@ -1195,6 +1389,8 @@ Description:
   
 **Pauses until incoming gump packet is received, optional paramters of gump ID and timeout**  
   
+Example:  
+  
 ```python  
 WaitForGump(0xff, 5000)  
 ```  
@@ -1206,6 +1402,8 @@ Method Signature:
 Description:  
   
 **Sends a button reply to server gump, parameters are gumpID and buttonID.**  
+  
+Example:  
   
 ```python  
 ReplyGump(0xff, 0)  
@@ -1219,6 +1417,8 @@ Description:
   
 **Checks if a gump id exists or not.**  
   
+Example:  
+  
 ```python  
 if GumpExists(0xff):  
 ```  
@@ -1231,6 +1431,8 @@ Description:
   
 **Check for a text in gump.**  
   
+Example:  
+  
 ```python  
 if InGump(0xf00f, "lethal darts"):  
 ```  
@@ -1242,6 +1444,8 @@ Method Signature:
 Description:  
   
 **Close a specified gump serial**  
+  
+Example:  
   
 ```python  
 CloseGump(0x454ddef)  
@@ -1259,6 +1463,8 @@ Description:
   
 **Check for a text in journal, optional source name.**  
   
+Example:  
+  
 ```python  
 if InJournal("town guards", "system"):  
 ```  
@@ -1271,6 +1477,8 @@ Description:
   
 **Wait the given timeout for the journal text to appear.**  
   
+Example:  
+  
 ```python  
 if WaitForJournal("town guards", 5000, "system"):  
 ```  
@@ -1282,6 +1490,8 @@ Method Signature:
 Description:  
   
 **Clear all journal texts.**  
+  
+Example:  
   
 ```python  
 ClearJournal()  
@@ -1299,6 +1509,8 @@ Description:
   
 **Removes the list with the given name.**  
   
+Example:  
+  
 ```python  
 RemoveList("list")  
 ```  
@@ -1310,6 +1522,8 @@ Method Signature:
 Description:  
   
 **Create list with given name, if list already exists, it is overwritten.**  
+  
+Example:  
   
 ```python  
 CreateList("list")  
@@ -1323,6 +1537,8 @@ Description:
   
 **Returns true if list exist, or false if not.**  
   
+Example:  
+  
 ```python  
 if ListExists("list"):  
 ```  
@@ -1334,6 +1550,8 @@ Method Signature:
 Description:  
   
 **Clear a list by name.**  
+  
+Example:  
   
 ```python  
 ClearList("list")  
@@ -1347,6 +1565,8 @@ Description:
   
 **Checks whether a list contains a given element.**  
   
+Example:  
+  
 ```python  
 if InList("shmoo", 1):  
 ```  
@@ -1358,6 +1578,8 @@ Method Signature:
 Description:  
   
 **Returns array of all entries in the list, for use with for loop etc.**  
+  
+Example:  
   
 ```python  
 GetList("list")  
@@ -1371,6 +1593,8 @@ Description:
   
 **Returns the number of entries in the list.**  
   
+Example:  
+  
 ```python  
 if List("list") < 5:  
 ```  
@@ -1382,6 +1606,8 @@ Method Signature:
 Description:  
   
 **Pushes a value to the end of the list, will create list if it doesn't exist.**  
+  
+Example:  
   
 ```python  
 PushList("list", 1)  
@@ -1399,6 +1625,8 @@ Description:
   
 **Stops the current macro.**  
   
+Example:  
+  
 ```python  
 Stop()  
 ```  
@@ -1410,6 +1638,8 @@ Method Signature:
 Description:  
   
 **Plays the given macro name.**  
+  
+Example:  
   
 ```python  
 PlayMacro("beep")  
@@ -1427,6 +1657,8 @@ Description:
   
 **Show object inspector for supplied serial / alias, will prompt for target if no parameter given.**  
   
+Example:  
+  
 ```python  
 Info("self")  
 ```  
@@ -1438,6 +1670,8 @@ Method Signature:
 Description:  
   
 **Send a text message.**  
+  
+Example:  
   
 ```python  
 SysMessage("hello")  
@@ -1451,6 +1685,8 @@ Description:
   
 **Pauses execution for the given amount in milliseconds.**  
   
+Example:  
+  
 ```python  
 Pause(1000)  
 ```  
@@ -1462,6 +1698,8 @@ Method Signature:
 Description:  
   
 **Use a virtue by name.**  
+  
+Example:  
   
 ```python  
 InvokeVirtue("Honor")  
@@ -1475,6 +1713,8 @@ Description:
   
 **Set quiet mode True/False, True reduces the number of messages macro commands emit.**  
   
+Example:  
+  
 ```python  
 SetQuietMode(True)  
 ```  
@@ -1486,6 +1726,8 @@ Method Signature:
 Description:  
   
 **Show a simple message box with a custom title and body.**  
+  
+Example:  
   
 ```python  
 MessageBox("title", "message")  
@@ -1499,6 +1741,8 @@ Description:
   
 **Play sound by id or system .wav file.**  
   
+Example:  
+  
 ```python  
 PlaySound("Bike Horn.wav")  
 ```  
@@ -1510,6 +1754,8 @@ Method Signature:
 Description:  
   
 **Returns true if there is a macro, use in background macros.**  
+  
+Example:  
   
 ```python  
 if Playing():  
@@ -1523,6 +1769,8 @@ Description:
   
 **Returns true if the named macro is playing.**  
   
+Example:  
+  
 ```python  
 if Playing("dressstuff"):  
 ```  
@@ -1534,6 +1782,8 @@ Method Signature:
 Description:  
   
 **Enable and disable hotkeys.**  
+  
+Example:  
   
 ```python  
 Hotkeys()  
@@ -1547,6 +1797,8 @@ Description:
   
 **Sends Resync request to server.**  
   
+Example:  
+  
 ```python  
 Resync()  
 ```  
@@ -1558,6 +1810,8 @@ Method Signature:
 Description:  
   
 **Sets war mode status, parameter on, off, or toggle, defaults to toggle if no parameter given.**  
+  
+Example:  
   
 ```python  
 WarMode("on")  
@@ -1575,6 +1829,8 @@ Description:
   
 **Cancels the current prompt.**  
   
+Example:  
+  
 ```python  
 CancelPrompt()  
 ```  
@@ -1586,6 +1842,8 @@ Method Signature:
 Description:  
   
 **Yells the given message**  
+  
+Example:  
   
 ```python  
 YellMsg("hi")  
@@ -1599,6 +1857,8 @@ Description:
   
 **Whispers the given message**  
   
+Example:  
+  
 ```python  
 WhisperMsg("hi")  
 ```  
@@ -1610,6 +1870,8 @@ Method Signature:
 Description:  
   
 **Emotes the given message**  
+  
+Example:  
   
 ```python  
 EmoteMsg("hi")  
@@ -1623,6 +1885,8 @@ Description:
   
 **Sends given message to guild chat.**  
   
+Example:  
+  
 ```python  
 GuildMsg("alert")  
 ```  
@@ -1634,6 +1898,8 @@ Method Signature:
 Description:  
   
 **Speaks the given message, Optional hue**  
+  
+Example:  
   
 ```python  
 Msg("hi")  
@@ -1647,6 +1913,8 @@ Description:
   
 **Sends given message to party chat.**  
   
+Example:  
+  
 ```python  
 PartyMsg("alert")  
 ```  
@@ -1658,6 +1926,8 @@ Method Signature:
 Description:  
   
 **Displays overhead message above given mobile / item.**  
+  
+Example:  
   
 ```python  
 HeadMsg("hi", "backpack")  
@@ -1671,6 +1941,8 @@ Description:
   
 **Sends the specified message as a prompt response**  
   
+Example:  
+  
 ```python  
 PromptMsg("hello")  
 ```  
@@ -1683,6 +1955,8 @@ Description:
   
 **Sends given message to alliance chat.**  
   
+Example:  
+  
 ```python  
 AllyMsg("alert")  
 ```  
@@ -1694,6 +1968,8 @@ Method Signature:
 Description:  
   
 **Wait the specified timeout for a prompt packet to be received**  
+  
+Example:  
   
 ```python  
 WaitForPrompt(5000)  
@@ -1711,6 +1987,8 @@ Description:
   
 **Run in the given direction.**  
   
+Example:  
+  
 ```python  
 Run("east")  
 ```  
@@ -1722,6 +2000,8 @@ Method Signature:
 Description:  
   
 **Turn in the given direction.**  
+  
+Example:  
   
 ```python  
 Turn("east")  
@@ -1735,6 +2015,8 @@ Description:
   
 **Toggle Force Walk**  
   
+Example:  
+  
 ```python  
 ToggleForceWalk()  
 ```  
@@ -1747,6 +2029,8 @@ Description:
   
 **Set force walk, True or False**  
   
+Example:  
+  
 ```python  
 SetForceWalk(True)  
 ```  
@@ -1758,6 +2042,8 @@ Method Signature:
 Description:  
   
 **Walk in the given direction.**  
+  
+Example:  
   
 ```python  
 Walk("east")  
@@ -1775,6 +2061,8 @@ Description:
   
 **Wait for item properties to be received for specified item.**  
   
+Example:  
+  
 ```python  
 WaitForProperties("backpack")  
 ```  
@@ -1787,6 +2075,8 @@ Description:
   
 **Returns true if the given text appears in the items item properties.**  
   
+Example:  
+  
 ```python  
 if Property("item", "Defense Chance Increase")  
 ```  
@@ -1798,6 +2088,8 @@ Method Signature:
 Description:  
   
 **Returns the argument value of the given property name. Optional argument index.**  
+  
+Example:  
   
 ```python  
 val = PropertyValue[int]("backpack", "Contents")  
@@ -1815,6 +2107,8 @@ Description:
   
 **Sets the lock state of the given skill, up, down or locked.**  
   
+Example:  
+  
 ```python  
 SetSkill("hiding", "locked")  
 ```  
@@ -1826,6 +2120,8 @@ Method Signature:
 Description:  
   
 **Returns the lock status of the given skill, up, down, or locked.**  
+  
+Example:  
   
 ```python  
 if SkillState("hiding') == "locked":  
@@ -1839,6 +2135,8 @@ Description:
   
 **Invokes the given skill name.**  
   
+Example:  
+  
 ```python  
 UseSkill("Hiding")  
 ```  
@@ -1850,6 +2148,8 @@ Method Signature:
 Description:  
   
 **Returns the base value of the given skill name.**  
+  
+Example:  
   
 ```python  
 if Skill("hiding") < 100:  
@@ -1867,6 +2167,8 @@ Description:
   
 **Cast the given named spell.**  
   
+Example:  
+  
 ```python  
 Cast("Recall")  
 ```  
@@ -1878,6 +2180,8 @@ Method Signature:
 Description:  
   
 **Cast the given named spell and automatically target given object.**  
+  
+Example:  
   
 ```python  
 Cast("Recall", "runebook")  
@@ -1895,6 +2199,8 @@ Description:
   
 **Target the specified type on the ground, optional parameters for hue and distance.**  
   
+Example:  
+  
 ```python  
 TargetGround(0x190, -1, 10)  
 ```  
@@ -1906,6 +2212,8 @@ Method Signature:
 Description:  
   
 **Target specified type in player backpack, optional parameters for hue and search level.**  
+  
+Example:  
   
 ```python  
 UseType(0xff, 0, 3)  
@@ -1919,6 +2227,8 @@ Description:
   
 **Clears the target queue when queue last target/target self is enabled.**  
   
+Example:  
+  
 ```python  
 ClearTargetQueue()  
 ```  
@@ -1930,6 +2240,8 @@ Method Signature:
 Description:  
   
 **Returns true whenever the core is internally waiting for a server target**  
+  
+Example:  
   
 ```python  
 if WaitingForTarget():  
@@ -1943,6 +2255,8 @@ Description:
   
 **Returns true if a target cursor is displayed and the notoriety matches the supplied value, defaults to 'Any', options are 'Any', 'Beneficial', 'Harmful' or 'Neutral'**  
   
+Example:  
+  
 ```python  
 if TargetExists("Harmful"):  
 ```  
@@ -1954,6 +2268,8 @@ Method Signature:
 Description:  
   
 **Get mobile and set friend alias.**  
+  
+Example:  
   
 ```python  
 GetFriend(["Murderer"])  
@@ -1967,6 +2283,8 @@ Description:
   
 **Get mobile and set enemy alias.**  
   
+Example:  
+  
 ```python  
 GetEnemy(["Murderer"])  
 ```  
@@ -1978,6 +2296,8 @@ Method Signature:
 Description:  
   
 **Target tile the given distance relative to the specified alias/serial, optional boolean for reverse mode.**  
+  
+Example:  
   
 ```python  
 TargetTileRelative("self", 1, False)  
@@ -1991,6 +2311,8 @@ Description:
   
 **Targets the given object (parameter can be serial or alias).**  
   
+Example:  
+  
 ```python  
 Target("self")  
 ```  
@@ -2002,6 +2324,8 @@ Method Signature:
 Description:  
   
 **Wait for target packet from server, optional timeout parameter (default 5000 milliseconds).**  
+  
+Example:  
   
 ```python  
 WaitForTarget(5000)  
@@ -2015,6 +2339,8 @@ Description:
   
 **Cancel an existing cursor/target.**  
   
+Example:  
+  
 ```python  
 CancelTarget()  
 ```  
@@ -2026,6 +2352,8 @@ Method Signature:
 Description:  
   
 **Get friend that only exists in the friends list, parameter distance 'Closest'/'Nearest'/'Next'**  
+  
+Example:  
   
 ```python  
 GetFriendListOnly(["Closest"])  
@@ -2043,6 +2371,8 @@ Description:
   
 **Check for a named timer value.**  
   
+Example:  
+  
 ```python  
 if Timer("shmoo") > 10000:  
 ```  
@@ -2054,6 +2384,8 @@ Method Signature:
 Description:  
   
 **Create a new named timer.**  
+  
+Example:  
   
 ```python  
 CreateTimer("shmoo")  
@@ -2067,6 +2399,8 @@ Description:
   
 **Returns true if the timer exists.**  
   
+Example:  
+  
 ```python  
 if TimerExists("shmoo"):  
 ```  
@@ -2078,6 +2412,8 @@ Method Signature:
 Description:  
   
 **Removes the named timer.**  
+  
+Example:  
   
 ```python  
 RemoveTimer("shmoo")  
@@ -2091,6 +2427,8 @@ Description:
   
 **Set a timer value and create in case it does not exist.**  
   
+Example:  
+  
 ```python  
 SetTimer("shmoo", 0)  
 ```  
@@ -2102,6 +2440,8 @@ Method Signature:
 Description:  
   
 **Outputs the elapsed timer value as a SystemMessage**  
+  
+Example:  
   
 ```python  
 TimerMsg("shmoo"  
