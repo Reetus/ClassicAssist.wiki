@@ -1,8 +1,10 @@
 # ClassicAssist Macro Commands  
-Generated on 3/16/2020 5:41:47 AM  
-Version: 0.2.18.113  
+Generated on 3/16/2020 12:20:16 PM  
+Version: 0.2.18.114  
   
 ## Abilities  
+### ClearAbility  
+  
 Method Signature:  
   
 **Void ClearAbility()**  
@@ -17,19 +19,7 @@ Example:
 ClearAbility()  
 ```  
   
-Method Signature:  
-  
-**Void SetAbility(System.String, System.String)**  
-  
-Description:  
-  
-**Set weapon ability, parameter "primary" / "secondary".**  
-  
-Example:  
-  
-```python  
-SetAbility("primary")  
-```  
+### Fly  
   
 Method Signature:  
   
@@ -45,6 +35,8 @@ Example:
 Fly()  
 ```  
   
+### Flying  
+  
 Method Signature:  
   
 **Boolean Flying(System.Object)**  
@@ -58,6 +50,8 @@ Example:
 ```python  
 if Flying("self"):  
 ```  
+  
+### Land  
   
 Method Signature:  
   
@@ -73,261 +67,27 @@ Example:
 Land()  
 ```  
   
+### SetAbility  
+  
+Method Signature:  
+  
+**Void SetAbility(System.String, System.String)**  
+  
+Description:  
+  
+**Set weapon ability, parameter "primary" / "secondary".**  
+  
+Example:  
+  
+```python  
+SetAbility("primary")  
+```  
+  
 
 
 
 ## Actions  
-Method Signature:  
-  
-**Void UseType(System.Object, Int32, System.Object)**  
-  
-Description:  
-  
-**Sends use (doubleclick) request for given type, optional parameters of hue and container object (defaults to player backpack) (parameters can be serial or alias).**  
-  
-Example:  
-  
-```python  
-UseType(0xff)  
-```  
-  
-Method Signature:  
-  
-**Void UseObject(System.Object, Boolean)**  
-  
-Description:  
-  
-**Sends use (doubleclick) request for given object (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-UseObject("mount")  
-```  
-  
-Method Signature:  
-  
-**Boolean WaitForContext(System.Object, Int32, Int32)**  
-  
-Description:  
-  
-**Request or wait for a context menu option.**  
-  
-Example:  
-  
-```python  
-WaitForContext(0x00aabbcc, 1, 5000)  
-```  
-  
-Method Signature:  
-  
-**Void ContextMenu(Int32, Int32)**  
-  
-Description:  
-  
-**Request a context menu option.**  
-  
-Example:  
-  
-```python  
-ContextMenu(0x00aabbcc, 1)  
-```  
-  
-Method Signature:  
-  
-**Int64 Ping()**  
-  
-Description:  
-  
-**Retrieve an approximated ping with server. -1 on failure.**  
-  
-Example:  
-  
-```python  
-Ping()  
-```  
-  
-Method Signature:  
-  
-**Boolean FindLayer(System.Object, System.Object)**  
-  
-Description:  
-  
-**Returns true and updates found alias if an item exists in the specified layer, option serial/alias for mobile to check.**  
-  
-Example:  
-  
-```python  
-if FindLayer("OneHanded"):  
-```  
-  
-Method Signature:  
-  
-**Void EquipItem(System.Object, System.Object)**  
-  
-Description:  
-  
-**Equip a specific item into a given layer. Use object inspector to determine layer value.**  
-  
-Example:  
-  
-```python  
-EquipItem("axe", "TwoHanded")  
-```  
-  
-Method Signature:  
-  
-**Void EquipType(Int32, System.Object)**  
-  
-Description:  
-  
-**Equip a specific type into a given layer. Use object inspector to determine layer value.**  
-  
-Example:  
-  
-```python  
-EquipType(0xff, "TwoHanded")  
-```  
-  
-Method Signature:  
-  
-**Boolean InRegion(System.String, System.Object)**  
-  
-Description:  
-  
-**Returns true if the region of the target has the specified attribute.**  
-  
-Example:  
-  
-```python  
-if InRegion("Guarded", "self")  
-```  
-  
-Method Signature:  
-  
-**Void Rename(System.Object, System.String)**  
-  
-Description:  
-  
-**Sends rename request.**  
-  
-Example:  
-  
-```python  
-Rename("mount", "Snoopy"  
-```  
-  
-Method Signature:  
-  
-**Void ShowNames(System.String)**  
-  
-Description:  
-  
-**Display corpses and/or mobiles names (parameter "mobiles" or "corpses".**  
-  
-Example:  
-  
-```python  
-ShowNames("corpses")  
-```  
-  
-Method Signature:  
-  
-**Void ToggleMounted()**  
-  
-Description:  
-  
-**Unmounts if mounted, or mounts if unmounted, will prompt for mount if no "mount" alias.**  
-  
-Example:  
-  
-```python  
-ToggleMounted()  
-```  
-  
-Method Signature:  
-  
-**Boolean WaitForContents(System.Object, Int32)**  
-  
-Description:  
-  
-**Wait for container contents for given container.**  
-  
-Example:  
-  
-```python  
-WaitForContents("backpack", 5000)  
-```  
-  
-Method Signature:  
-  
-**Int32 Contents(System.Object)**  
-  
-Description:  
-  
-**Returns the item count for given container.**  
-  
-Example:  
-  
-```python  
-if Contents("backpack") > 120:  
-```  
-  
-Method Signature:  
-  
-**Void Feed(System.Object, Int32, Int32, Int32)**  
-  
-Description:  
-  
-**Feed a given alias or serial with graphic.**  
-  
-Example:  
-  
-```python  
-Feed("mount", 0xff)  
-```  
-  
-Method Signature:  
-  
-**Void EquipLastWeapon()**  
-  
-Description:  
-  
-**Send quick switch weapon packet (probably not supported on pre-AoS servers.**  
-  
-Example:  
-  
-```python  
-EquipLastWeapon()  
-```  
-  
-Method Signature:  
-  
-**Boolean BandageSelf()**  
-  
-Description:  
-  
-**Applies a bandage to the player.**  
-  
-Example:  
-  
-```python  
-BandageSelf()  
-```  
-  
-Method Signature:  
-  
-**Void ClearUseOnce()**  
-  
-Description:  
-  
-**Clear UseOnce list.**  
-  
-Example:  
-  
-```python  
-ClearUseOnce()  
-```  
+### Attack  
   
 Method Signature:  
   
@@ -343,6 +103,24 @@ Example:
 Attack("last")  
 ```  
   
+### BandageSelf  
+  
+Method Signature:  
+  
+**Boolean BandageSelf()**  
+  
+Description:  
+  
+**Applies a bandage to the player.**  
+  
+Example:  
+  
+```python  
+BandageSelf()  
+```  
+  
+### ClearHands  
+  
 Method Signature:  
   
 **Void ClearHands(System.String)**  
@@ -356,6 +134,24 @@ Example:
 ```python  
 ClearHands("both")  
 ```  
+  
+### ClearUseOnce  
+  
+Method Signature:  
+  
+**Void ClearUseOnce()**  
+  
+Description:  
+  
+**Clear UseOnce list.**  
+  
+Example:  
+  
+```python  
+ClearUseOnce()  
+```  
+  
+### ClickObject  
   
 Method Signature:  
   
@@ -371,6 +167,216 @@ Example:
 ClickObject("last")  
 ```  
   
+### Contents  
+  
+Method Signature:  
+  
+**Int32 Contents(System.Object)**  
+  
+Description:  
+  
+**Returns the item count for given container.**  
+  
+Example:  
+  
+```python  
+if Contents("backpack") > 120:  
+```  
+  
+### ContextMenu  
+  
+Method Signature:  
+  
+**Void ContextMenu(Int32, Int32)**  
+  
+Description:  
+  
+**Request a context menu option.**  
+  
+Example:  
+  
+```python  
+ContextMenu(0x00aabbcc, 1)  
+```  
+  
+### EquipItem  
+  
+Method Signature:  
+  
+**Void EquipItem(System.Object, System.Object)**  
+  
+Description:  
+  
+**Equip a specific item into a given layer. Use object inspector to determine layer value.**  
+  
+Example:  
+  
+```python  
+EquipItem("axe", "TwoHanded")  
+```  
+  
+### EquipLastWeapon  
+  
+Method Signature:  
+  
+**Void EquipLastWeapon()**  
+  
+Description:  
+  
+**Send quick switch weapon packet (probably not supported on pre-AoS servers.**  
+  
+Example:  
+  
+```python  
+EquipLastWeapon()  
+```  
+  
+### EquipType  
+  
+Method Signature:  
+  
+**Void EquipType(Int32, System.Object)**  
+  
+Description:  
+  
+**Equip a specific type into a given layer. Use object inspector to determine layer value.**  
+  
+Example:  
+  
+```python  
+EquipType(0xff, "TwoHanded")  
+```  
+  
+### Feed  
+  
+Method Signature:  
+  
+**Void Feed(System.Object, Int32, Int32, Int32)**  
+  
+Description:  
+  
+**Feed a given alias or serial with graphic.**  
+  
+Example:  
+  
+```python  
+Feed("mount", 0xff)  
+```  
+  
+### FindLayer  
+  
+Method Signature:  
+  
+**Boolean FindLayer(System.Object, System.Object)**  
+  
+Description:  
+  
+**Returns true and updates found alias if an item exists in the specified layer, option serial/alias for mobile to check.**  
+  
+Example:  
+  
+```python  
+if FindLayer("OneHanded"):  
+```  
+  
+### InRegion  
+  
+Method Signature:  
+  
+**Boolean InRegion(System.String, System.Object)**  
+  
+Description:  
+  
+**Returns true if the region of the target has the specified attribute.**  
+  
+Example:  
+  
+```python  
+if InRegion("Guarded", "self")  
+```  
+  
+### Ping  
+  
+Method Signature:  
+  
+**Int64 Ping()**  
+  
+Description:  
+  
+**Retrieve an approximated ping with server. -1 on failure.**  
+  
+Example:  
+  
+```python  
+Ping()  
+```  
+  
+### Rename  
+  
+Method Signature:  
+  
+**Void Rename(System.Object, System.String)**  
+  
+Description:  
+  
+**Sends rename request.**  
+  
+Example:  
+  
+```python  
+Rename("mount", "Snoopy"  
+```  
+  
+### ShowNames  
+  
+Method Signature:  
+  
+**Void ShowNames(System.String)**  
+  
+Description:  
+  
+**Display corpses and/or mobiles names (parameter "mobiles" or "corpses".**  
+  
+Example:  
+  
+```python  
+ShowNames("corpses")  
+```  
+  
+### ToggleMounted  
+  
+Method Signature:  
+  
+**Void ToggleMounted()**  
+  
+Description:  
+  
+**Unmounts if mounted, or mounts if unmounted, will prompt for mount if no "mount" alias.**  
+  
+Example:  
+  
+```python  
+ToggleMounted()  
+```  
+  
+### UseObject  
+  
+Method Signature:  
+  
+**Void UseObject(System.Object, Boolean)**  
+  
+Description:  
+  
+**Sends use (doubleclick) request for given object (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+UseObject("mount")  
+```  
+  
+### UseOnce  
+  
 Method Signature:  
   
 **Boolean UseOnce(Int32, Int32)**  
@@ -385,51 +391,59 @@ Example:
 UseOnce(0xff)  
 ```  
   
+### UseType  
+  
+Method Signature:  
+  
+**Void UseType(System.Object, Int32, System.Object)**  
+  
+Description:  
+  
+**Sends use (doubleclick) request for given type, optional parameters of hue and container object (defaults to player backpack) (parameters can be serial or alias).**  
+  
+Example:  
+  
+```python  
+UseType(0xff)  
+```  
+  
+### WaitForContents  
+  
+Method Signature:  
+  
+**Boolean WaitForContents(System.Object, Int32)**  
+  
+Description:  
+  
+**Wait for container contents for given container.**  
+  
+Example:  
+  
+```python  
+WaitForContents("backpack", 5000)  
+```  
+  
+### WaitForContext  
+  
+Method Signature:  
+  
+**Boolean WaitForContext(System.Object, Int32, Int32)**  
+  
+Description:  
+  
+**Request or wait for a context menu option.**  
+  
+Example:  
+  
+```python  
+WaitForContext(0x00aabbcc, 1, 5000)  
+```  
+  
 
 
 
 ## Agents  
-Method Signature:  
-  
-**Void Dress(System.String)**  
-  
-Description:  
-  
-**Dress all items in the specified dress agent.**  
-  
-Example:  
-  
-```python  
-Dress("Dress-1")  
-```  
-  
-Method Signature:  
-  
-**Boolean Dressing()**  
-  
-Description:  
-  
-**Returns true if the Dress agent is currently dressing or undressing.**  
-  
-Example:  
-  
-```python  
-if Dressing():  
-```  
-  
-Method Signature:  
-  
-**Void DressConfig()**  
-  
-Description:  
-  
-**Adds all equipped items to a temporary list that isn't persisted on client close.**  
-  
-Example:  
-  
-```python  
-DressConfig()  
-```  
+### Counter  
   
 Method Signature:  
   
@@ -445,19 +459,55 @@ Example:
 Counter("bm")  
 ```  
   
+### Dress  
+  
 Method Signature:  
   
-**Boolean Organizing()**  
+**Void Dress(System.String)**  
   
 Description:  
   
-**Returns true if currently running an organizer agent, or false if not.**  
+**Dress all items in the specified dress agent.**  
   
 Example:  
   
 ```python  
-if Organizing():  
+Dress("Dress-1")  
 ```  
+  
+### DressConfig  
+  
+Method Signature:  
+  
+**Void DressConfig()**  
+  
+Description:  
+  
+**Adds all equipped items to a temporary list that isn't persisted on client close.**  
+  
+Example:  
+  
+```python  
+DressConfig()  
+```  
+  
+### Dressing  
+  
+Method Signature:  
+  
+**Boolean Dressing()**  
+  
+Description:  
+  
+**Returns true if the Dress agent is currently dressing or undressing.**  
+  
+Example:  
+  
+```python  
+if Dressing():  
+```  
+  
+### Organizer  
   
 Method Signature:  
   
@@ -472,6 +522,24 @@ Example:
 ```python  
 Organize("Organizer-1")  
 ```  
+  
+### Organizing  
+  
+Method Signature:  
+  
+**Boolean Organizing()**  
+  
+Description:  
+  
+**Returns true if currently running an organizer agent, or false if not.**  
+  
+Example:  
+  
+```python  
+if Organizing():  
+```  
+  
+### Undress  
   
 Method Signature:  
   
@@ -491,61 +559,7 @@ Undress("Dress-1")
 
 
 ## Aliases  
-Method Signature:  
-  
-**Void SetMacroAlias(System.String, System.Object)**  
-  
-Description:  
-  
-**Sets the value of the given alias name, alias is valid only in the current macro.**  
-  
-Example:  
-  
-```python  
-SetMacroAlias("mount", 0x40000001")  
-```  
-  
-Method Signature:  
-  
-**Void PromptAlias(System.String)**  
-  
-Description:  
-  
-**Prompt with an in-game target cursor to supply value for given alias name.**  
-  
-Example:  
-  
-```python  
-PromptAlias("mount")  
-```  
-  
-Method Signature:  
-  
-**Int32 GetAlias(System.String)**  
-  
-Description:  
-  
-**Gets the value of the given alias name.**  
-  
-Example:  
-  
-```python  
-GetAlias("mount")  
-```  
-  
-Method Signature:  
-  
-**Void UnsetAlias(System.String)**  
-  
-Description:  
-  
-**Removes the alias name given.**  
-  
-Example:  
-  
-```python  
-UnsetAlias("mount")  
-```  
+### FindAlias  
   
 Method Signature:  
   
@@ -561,6 +575,40 @@ Example:
 if FindAlias("mount"):  
 ```  
   
+### GetAlias  
+  
+Method Signature:  
+  
+**Int32 GetAlias(System.String)**  
+  
+Description:  
+  
+**Gets the value of the given alias name.**  
+  
+Example:  
+  
+```python  
+GetAlias("mount")  
+```  
+  
+### PromptAlias  
+  
+Method Signature:  
+  
+**Void PromptAlias(System.String)**  
+  
+Description:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name.**  
+  
+Example:  
+  
+```python  
+PromptAlias("mount")  
+```  
+  
+### SetAlias  
+  
 Method Signature:  
   
 **Void SetAlias(System.String, System.Object)**  
@@ -575,219 +623,171 @@ Example:
 SetAlias("mount", 0x40000001")  
 ```  
   
+### SetMacroAlias  
+  
+Method Signature:  
+  
+**Void SetMacroAlias(System.String, System.Object)**  
+  
+Description:  
+  
+**Sets the value of the given alias name, alias is valid only in the current macro.**  
+  
+Example:  
+  
+```python  
+SetMacroAlias("mount", 0x40000001")  
+```  
+  
+### UnsetAlias  
+  
+Method Signature:  
+  
+**Void UnsetAlias(System.String)**  
+  
+Description:  
+  
+**Removes the alias name given.**  
+  
+Example:  
+  
+```python  
+UnsetAlias("mount")  
+```  
+  
 
 
 
 ## Entity  
+### AddFriend  
+  
 Method Signature:  
   
-**Boolean Poisoned(System.Object)**  
+**Void AddFriend(System.Object)**  
   
 Description:  
   
-**Returns true if the specified mobile is poisoned.**  
+**Adds a mobile to friends list, will display target cursor if no serial/alias supplied.**  
   
 Example:  
   
 ```python  
-if Poisoned("self"):  
+AddFriend()  
 ```  
+  
+### Ally  
   
 Method Signature:  
   
-**Int32 TithingPoints()**  
+**Boolean Ally(System.Object)**  
   
 Description:  
   
-**Returns the current players' tithing points.**  
+**Returns true if the mobile's notoriety is Ally**  
   
 Example:  
   
 ```python  
-if TithingPoints() < 1000:  
+if Criminal("mount"):  
 ```  
+  
+### BuffExists  
   
 Method Signature:  
   
-**Int32 Luck()**  
+**Boolean BuffExists(System.String)**  
   
 Description:  
   
-**Returns the luck value as per status bar data.**  
+**Check for a specific buff**  
   
 Example:  
   
 ```python  
-if Luck() < 800:  
+if BuffExists("Blood Oath"):  
 ```  
+  
+### ClearIgnoreList  
   
 Method Signature:  
   
-**Int32 Gold()**  
+**Void ClearIgnoreList()**  
   
 Description:  
   
-**Returns the gold value as per status bar data.**  
+**Clears the ignore list.**  
   
 Example:  
   
 ```python  
-if Gold() < 2000:  
+ClearIgnoreList()  
 ```  
+  
+### CountType  
   
 Method Signature:  
   
-**Int32 DiffWeight()**  
+**Int32 CountType(Int32, System.Object, Int32)**  
   
 Description:  
   
-**Returns the difference between max weight and weight.**  
+**Amount comparison of item type inside a container.**  
   
 Example:  
   
 ```python  
-if DiffWeight() > 50:  
+CountType(0xff, "backpack")  
 ```  
+  
+### CountTypeGround  
   
 Method Signature:  
   
-**Int32 MaxWeight()**  
+**Int32 CountTypeGround(Int32, Int32, Int32)**  
   
 Description:  
   
-**Returns the max weight as per status bar data.**  
+**Amount comparison of item or mobile type on the ground.**  
   
 Example:  
   
 ```python  
-if MaxWeight() < 300:  
+if CountGround(0xff, 0, 10) < 1:  
 ```  
+  
+### Criminal  
   
 Method Signature:  
   
-**Int32 Weight()**  
+**Boolean Criminal(System.Object)**  
   
 Description:  
   
-**Returns the current weight as as per status bar data.**  
+**Returns true if the mobile's notoriety is Criminal**  
   
 Example:  
   
 ```python  
-if Weight() > 300:  
+if Criminal("mount"):  
 ```  
+  
+### Dead  
   
 Method Signature:  
   
-**Int32 MaxFollowers()**  
+**Boolean Dead(System.Object)**  
   
 Description:  
   
-**Returns the number of max followers as per status bar data.**  
+**Returns true if given mobile is dead, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
   
 Example:  
   
 ```python  
-if Followers() == MaxFollowers():  
+if Dead("self"):  
 ```  
   
-Method Signature:  
-  
-**Boolean YellowHits(System.Object)**  
-  
-Description:  
-  
-**Returns true if the specified mobile is yellowhits.**  
-  
-Example:  
-  
-```python  
-if YellowHits("self"):  
-```  
-  
-Method Signature:  
-  
-**Boolean War(System.Object)**  
-  
-Description:  
-  
-**Checks whether a mobile is in war mode.**  
-  
-Example:  
-  
-```python  
-if War("self"):  
-```  
-  
-Method Signature:  
-  
-**Int32 Mana(System.Object)**  
-  
-Description:  
-  
-**Returns the given mobiles mana, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-if Mana("self") < 25:  
-```  
-  
-Method Signature:  
-  
-**Int32 Stam(System.Object)**  
-  
-Description:  
-  
-**Returns the given mobiles stamina, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-if Stam("self") < 25:  
-```  
-  
-Method Signature:  
-  
-**Int32 DiffHits(System.Object)**  
-  
-Description:  
-  
-**Returns the given mobiles difference between max and current hits, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-if DiffHits("self") > 50:  
-```  
-  
-Method Signature:  
-  
-**Int32 MaxHits(System.Object)**  
-  
-Description:  
-  
-**Returns the given mobiles max hitpoints, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-hits = MaxHits("self")  
-```  
-  
-Method Signature:  
-  
-**Int32 Int()**  
-  
-Description:  
-  
-**Returns the intelligence of the player**  
-  
-Example:  
-  
-```python  
-if Str() < 100:  
-```  
+### Dex  
   
 Method Signature:  
   
@@ -803,19 +803,119 @@ Example:
 if Str() < 100:  
 ```  
   
+### DiffHits  
+  
 Method Signature:  
   
-**Int32 Hits(System.Object)**  
+**Int32 DiffHits(System.Object)**  
   
 Description:  
   
-**Returns the given mobiles hitpoints, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**Returns the given mobiles difference between max and current hits, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
   
 Example:  
   
 ```python  
-hits = Hits("self")  
+if DiffHits("self") > 50:  
 ```  
+  
+### DiffWeight  
+  
+Method Signature:  
+  
+**Int32 DiffWeight()**  
+  
+Description:  
+  
+**Returns the difference between max weight and weight.**  
+  
+Example:  
+  
+```python  
+if DiffWeight() > 50:  
+```  
+  
+### DirectionTo  
+  
+Method Signature:  
+  
+**System.String DirectionTo(System.Object)**  
+  
+Description:  
+  
+**Returns the Direction the entity is in relative to the player.**  
+  
+Example:  
+  
+```python  
+Run(DirectionTo("enemy"))  
+```  
+  
+### Distance  
+  
+Method Signature:  
+  
+**Int32 Distance(System.Object)**  
+  
+Description:  
+  
+**Returns the distance to the given entity.**  
+  
+Example:  
+  
+```python  
+if Distance("mount") < 4:  
+```  
+  
+### Enemy  
+  
+Method Signature:  
+  
+**Boolean Enemy(System.Object)**  
+  
+Description:  
+  
+**Returns true if the mobile's notoriety is Enemy**  
+  
+Example:  
+  
+```python  
+if Criminal("mount"):  
+```  
+  
+### FindObject  
+  
+Method Signature:  
+  
+**Boolean FindObject(System.Object, Int32, System.Object)**  
+  
+Description:  
+  
+**Searches for entity by serial and sets found alias, defaults to ground if no source given.**  
+  
+Example:  
+  
+```python  
+FindObject("mount")  
+```  
+  
+### FindType  
+  
+Method Signature:  
+  
+**Boolean FindType(Int32, Int32, System.Object, Int32)**  
+  
+Description:  
+  
+**Searches for entity by graphic ID and sets found alias, defaults to ground if no source given.**  
+  
+Example:  
+  
+```python  
+FindType(0xff)  
+```  
+  
+### Followers  
   
 Method Signature:  
   
@@ -831,33 +931,151 @@ Example:
 if Followers() < 1:  
 ```  
   
+### Gold  
+  
 Method Signature:  
   
-**Boolean Paralyzed(System.Object)**  
+**Int32 Gold()**  
   
 Description:  
   
-**Returns true if the specified mobile is frozen.**  
+**Returns the gold value as per status bar data.**  
   
 Example:  
   
 ```python  
-if Paralyzed("self"):  
+if Gold() < 2000:  
 ```  
+  
+### Graphic  
   
 Method Signature:  
   
-**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
+**Int32 Graphic(System.Object)**  
   
 Description:  
   
-**Move the given type from the specified source container to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
+**Returns Item ID of given object (parameter can be serial or alias).**  
   
 Example:  
   
 ```python  
-MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)  
+Graphic("mount")  
 ```  
+  
+### Gray  
+  
+Method Signature:  
+  
+**Boolean Gray(System.Object)**  
+  
+Description:  
+  
+**Returns true if the mobile's notoriety is Attackable**  
+  
+Example:  
+  
+```python  
+if Criminal("mount"):  
+```  
+  
+### Hidden  
+  
+Method Signature:  
+  
+**Boolean Hidden(System.Object)**  
+  
+Description:  
+  
+**Returns true if given mobile is hidden, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+if Hidden("self"):  
+```  
+  
+### Hits  
+  
+Method Signature:  
+  
+**Int32 Hits(System.Object)**  
+  
+Description:  
+  
+**Returns the given mobiles hitpoints, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+hits = Hits("self")  
+```  
+  
+### Hue  
+  
+Method Signature:  
+  
+**Int32 Hue(System.Object)**  
+  
+Description:  
+  
+**Returns Hue of given object (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+if Hue("mount") == 0:  
+```  
+  
+### IgnoreObject  
+  
+Method Signature:  
+  
+**Void IgnoreObject(System.Object)**  
+  
+Description:  
+  
+**Ignores the given object from find commands**  
+  
+Example:  
+  
+```python  
+IgnoreObject("self")  
+```  
+  
+### InFriendList  
+  
+Method Signature:  
+  
+**Boolean InFriendList(System.Object)**  
+  
+Description:  
+  
+**Returns true if supplied mobile exists in the friends list.**  
+  
+Example:  
+  
+```python  
+if InFriendsList("last"):  
+```  
+  
+### Innocent  
+  
+Method Signature:  
+  
+**Boolean Innocent(System.Object)**  
+  
+Description:  
+  
+**Returns true if the mobile's notoriety is Innocent**  
+  
+Example:  
+  
+```python  
+if Criminal("mount"):  
+```  
+  
+### InParty  
   
 Method Signature:  
   
@@ -872,6 +1090,216 @@ Example:
 ```python  
 if InParty("friend"):  
 ```  
+  
+### InRange  
+  
+Method Signature:  
+  
+**Boolean InRange(System.Object, Int32)**  
+  
+Description:  
+  
+**Check for range between your character and another mobile or an item**  
+  
+Example:  
+  
+```python  
+if InRange("enemy", 10):  
+```  
+  
+### Int  
+  
+Method Signature:  
+  
+**Int32 Int()**  
+  
+Description:  
+  
+**Returns the intelligence of the player**  
+  
+Example:  
+  
+```python  
+if Str() < 100:  
+```  
+  
+### Invulnerable  
+  
+Method Signature:  
+  
+**Boolean Invulnerable(System.Object)**  
+  
+Description:  
+  
+**Returns true if the mobile's notoriety is Invulnerable**  
+  
+Example:  
+  
+```python  
+if Criminal("mount"):  
+```  
+  
+### Luck  
+  
+Method Signature:  
+  
+**Int32 Luck()**  
+  
+Description:  
+  
+**Returns the luck value as per status bar data.**  
+  
+Example:  
+  
+```python  
+if Luck() < 800:  
+```  
+  
+### Mana  
+  
+Method Signature:  
+  
+**Int32 Mana(System.Object)**  
+  
+Description:  
+  
+**Returns the given mobiles mana, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+if Mana("self") < 25:  
+```  
+  
+### MaxFollowers  
+  
+Method Signature:  
+  
+**Int32 MaxFollowers()**  
+  
+Description:  
+  
+**Returns the number of max followers as per status bar data.**  
+  
+Example:  
+  
+```python  
+if Followers() == MaxFollowers():  
+```  
+  
+### MaxHits  
+  
+Method Signature:  
+  
+**Int32 MaxHits(System.Object)**  
+  
+Description:  
+  
+**Returns the given mobiles max hitpoints, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+hits = MaxHits("self")  
+```  
+  
+### MaxMana  
+  
+Method Signature:  
+  
+**Int32 MaxMana(System.Object)**  
+  
+Description:  
+  
+**Returns the given mobiles max mana, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+mana = MaxMana("self")  
+```  
+  
+### MaxStam  
+  
+Method Signature:  
+  
+**Int32 MaxStam(System.Object)**  
+  
+Description:  
+  
+**Returns the given mobiles max stamina, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+stam = MaxStam("self")  
+```  
+  
+### MaxWeight  
+  
+Method Signature:  
+  
+**Int32 MaxWeight()**  
+  
+Description:  
+  
+**Returns the max weight as per status bar data.**  
+  
+Example:  
+  
+```python  
+if MaxWeight() < 300:  
+```  
+  
+### Mounted  
+  
+Method Signature:  
+  
+**Boolean Mounted(System.Object)**  
+  
+Description:  
+  
+**Returns true if the specified mobile is mounted.**  
+  
+Example:  
+  
+```python  
+if Mounted("self"):  
+```  
+  
+### MoveItem  
+  
+Method Signature:  
+  
+**Void MoveItem(System.Object, System.Object, Int32, Int32, Int32)**  
+  
+Description:  
+  
+**Move item to container (parameters can be serials or aliases).**  
+  
+Example:  
+  
+```python  
+MoveItem("source", "destination")  
+```  
+  
+### MoveItemOffset  
+  
+Method Signature:  
+  
+**Void MoveItemOffset(System.Object, Int32, Int32, Int32, Int32)**  
+  
+Description:  
+  
+**Move the given serial/alias to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
+  
+Example:  
+  
+```python  
+MoveItemOffset("trashitem", 0, 1, 0, -1")  
+```  
+  
+### MoveType  
   
 Method Signature:  
   
@@ -896,133 +1324,23 @@ MoveType(0x170f, "backpack", -1, 1928, 2526, 0)
 MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)  
 ```  
   
+### MoveTypeOffset  
+  
 Method Signature:  
   
-**Int32 MaxStam(System.Object)**  
+**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
   
 Description:  
   
-**Returns the given mobiles max stamina, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**Move the given type from the specified source container to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
   
 Example:  
   
 ```python  
-stam = MaxStam("self")  
+MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)  
 ```  
   
-Method Signature:  
-  
-**Void MoveItemOffset(System.Object, Int32, Int32, Int32, Int32)**  
-  
-Description:  
-  
-**Move the given serial/alias to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
-  
-Example:  
-  
-```python  
-MoveItemOffset("trashitem", 0, 1, 0, -1")  
-```  
-  
-Method Signature:  
-  
-**Void MoveItem(System.Object, System.Object, Int32, Int32, Int32)**  
-  
-Description:  
-  
-**Move item to container (parameters can be serials or aliases).**  
-  
-Example:  
-  
-```python  
-MoveItem("source", "destination")  
-```  
-  
-Method Signature:  
-  
-**Boolean FindObject(System.Object, Int32, System.Object)**  
-  
-Description:  
-  
-**Searches for entity by serial and sets found alias, defaults to ground if no source given.**  
-  
-Example:  
-  
-```python  
-FindObject("mount")
-UseObject("found")  
-```  
-  
-Method Signature:  
-  
-**Boolean FindType(Int32, Int32, System.Object, Int32)**  
-  
-Description:  
-  
-**Searches for entity by graphic ID and sets found alias, defaults to ground if no source given.**  
-  
-Example:  
-  
-```python  
-FindType(0xff)
-UseObject("found")  
-```  
-  
-Method Signature:  
-  
-**Int32 CountTypeGround(Int32, Int32, Int32)**  
-  
-Description:  
-  
-**Amount comparison of item or mobile type on the ground.**  
-  
-Example:  
-  
-```python  
-if CountGround(0xff, 0, 10) < 1:  
-```  
-  
-Method Signature:  
-  
-**Int32 CountType(Int32, System.Object, Int32)**  
-  
-Description:  
-  
-**Amount comparison of item type inside a container.**  
-  
-Example:  
-  
-```python  
-CountType(0xff, "backpack")  
-```  
-  
-Method Signature:  
-  
-**Void ClearIgnoreList()**  
-  
-Description:  
-  
-**Clears the ignore list.**  
-  
-Example:  
-  
-```python  
-ClearIgnoreList()  
-```  
-  
-Method Signature:  
-  
-**Void IgnoreObject(System.Object)**  
-  
-Description:  
-  
-**Ignores the given object from find commands**  
-  
-Example:  
-  
-```python  
-IgnoreObject("self")  
-```  
+### Murderer  
   
 Method Signature:  
   
@@ -1038,145 +1356,7 @@ Example:
 if Criminal("mount"):  
 ```  
   
-Method Signature:  
-  
-**Boolean Innocent(System.Object)**  
-  
-Description:  
-  
-**Returns true if the mobile's notoriety is Innocent**  
-  
-Example:  
-  
-```python  
-if Criminal("mount"):  
-```  
-  
-Method Signature:  
-  
-**Boolean Invulnerable(System.Object)**  
-  
-Description:  
-  
-**Returns true if the mobile's notoriety is Invulnerable**  
-  
-Example:  
-  
-```python  
-if Criminal("mount"):  
-```  
-  
-Method Signature:  
-  
-**Boolean Enemy(System.Object)**  
-  
-Description:  
-  
-**Returns true if the mobile's notoriety is Enemy**  
-  
-Example:  
-  
-```python  
-if Criminal("mount"):  
-```  
-  
-Method Signature:  
-  
-**Boolean Ally(System.Object)**  
-  
-Description:  
-  
-**Returns true if the mobile's notoriety is Ally**  
-  
-Example:  
-  
-```python  
-if Criminal("mount"):  
-```  
-  
-Method Signature:  
-  
-**Boolean Gray(System.Object)**  
-  
-Description:  
-  
-**Returns true if the mobile's notoriety is Attackable**  
-  
-Example:  
-  
-```python  
-if Criminal("mount"):  
-```  
-  
-Method Signature:  
-  
-**Boolean Criminal(System.Object)**  
-  
-Description:  
-  
-**Returns true if the mobile's notoriety is Criminal**  
-  
-Example:  
-  
-```python  
-if Criminal("mount"):  
-```  
-  
-Method Signature:  
-  
-**Boolean Mounted(System.Object)**  
-  
-Description:  
-  
-**Returns true if the specified mobile is mounted.**  
-  
-Example:  
-  
-```python  
-if Mounted("self"):  
-```  
-  
-Method Signature:  
-  
-**Int32 MaxMana(System.Object)**  
-  
-Description:  
-  
-**Returns the given mobiles max mana, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-mana = MaxMana("self")  
-```  
-  
-Method Signature:  
-  
-**Int32 Str()**  
-  
-Description:  
-  
-**Returns the strength of the player**  
-  
-Example:  
-  
-```python  
-if Str() < 100:  
-```  
-  
-Method Signature:  
-  
-**Boolean Dead(System.Object)**  
-  
-Description:  
-  
-**Returns true if given mobile is dead, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-if Dead("self"):  
-```  
+### Name  
   
 Method Signature:  
   
@@ -1192,173 +1372,39 @@ Example:
 if Name("self") == "Shmoo":  
 ```  
   
+### Paralyzed  
+  
 Method Signature:  
   
-**System.String DirectionTo(System.Object)**  
+**Boolean Paralyzed(System.Object)**  
   
 Description:  
   
-**Returns the Direction the entity is in relative to the player.**  
+**Returns true if the specified mobile is frozen.**  
   
 Example:  
   
 ```python  
-Run(DirectionTo("enemy"))  
+if Paralyzed("self"):  
 ```  
+  
+### Poisoned  
   
 Method Signature:  
   
-**Boolean SpecialMoveExists(System.String)**  
+**Boolean Poisoned(System.Object)**  
   
 Description:  
   
-**Check for a specific special move**  
+**Returns true if the specified mobile is poisoned.**  
   
 Example:  
   
 ```python  
-if SpecialMoveExists("Death Strike"):  
+if Poisoned("self"):  
 ```  
   
-Method Signature:  
-  
-**Boolean Hidden(System.Object)**  
-  
-Description:  
-  
-**Returns true if given mobile is hidden, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-if Hidden("self"):  
-```  
-  
-Method Signature:  
-  
-**Int32 Z(System.Object)**  
-  
-Description:  
-  
-**Returns Z coordinate of given object (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-y = Y("self")  
-```  
-  
-Method Signature:  
-  
-**Int32 Y(System.Object)**  
-  
-Description:  
-  
-**Returns Y coordinate of given object (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-y = Y("self")  
-```  
-  
-Method Signature:  
-  
-**Int32 X(System.Object)**  
-  
-Description:  
-  
-**Returns X coordinate of given object (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-x = X("self")  
-```  
-  
-Method Signature:  
-  
-**Boolean BuffExists(System.String)**  
-  
-Description:  
-  
-**Check for a specific buff**  
-  
-Example:  
-  
-```python  
-if BuffExists("Blood Oath"):  
-```  
-  
-Method Signature:  
-  
-**Int32 Hue(System.Object)**  
-  
-Description:  
-  
-**Returns Hue of given object (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-if Hue("mount") == 0:  
-```  
-  
-Method Signature:  
-  
-**Boolean InRange(System.Object, Int32)**  
-  
-Description:  
-  
-**Check for range between your character and another mobile or an item**  
-  
-Example:  
-  
-```python  
-if InRange("enemy", 10):  
-```  
-  
-Method Signature:  
-  
-**Boolean InFriendList(System.Object)**  
-  
-Description:  
-  
-**Returns true if supplied mobile exists in the friends list.**  
-  
-Example:  
-  
-```python  
-if InFriendsList("last"):  
-```  
-  
-Method Signature:  
-  
-**Int32 Distance(System.Object)**  
-  
-Description:  
-  
-**Returns the distance to the given entity.**  
-  
-Example:  
-  
-```python  
-if Distance("mount") < 4:  
-```  
-  
-Method Signature:  
-  
-**Void AddFriend(System.Object)**  
-  
-Description:  
-  
-**Adds a mobile to friends list, will display target cursor if no serial/alias supplied.**  
-  
-Example:  
-  
-```python  
-AddFriend()  
-```  
+### RemoveFriend  
   
 Method Signature:  
   
@@ -1374,79 +1420,171 @@ Example:
 RemoveFriend()  
 ```  
   
+### SpecialMoveExists  
+  
 Method Signature:  
   
-**Int32 Graphic(System.Object)**  
+**Boolean SpecialMoveExists(System.String)**  
   
 Description:  
   
-**Returns Item ID of given object (parameter can be serial or alias).**  
+**Check for a specific special move**  
   
 Example:  
   
 ```python  
-Graphic("mount")  
+if SpecialMoveExists("Death Strike"):  
+```  
+  
+### Stam  
+  
+Method Signature:  
+  
+**Int32 Stam(System.Object)**  
+  
+Description:  
+  
+**Returns the given mobiles stamina, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+if Stam("self") < 25:  
+```  
+  
+### Str  
+  
+Method Signature:  
+  
+**Int32 Str()**  
+  
+Description:  
+  
+**Returns the strength of the player**  
+  
+Example:  
+  
+```python  
+if Str() < 100:  
+```  
+  
+### TithingPoints  
+  
+Method Signature:  
+  
+**Int32 TithingPoints()**  
+  
+Description:  
+  
+**Returns the current players' tithing points.**  
+  
+Example:  
+  
+```python  
+if TithingPoints() < 1000:  
+```  
+  
+### War  
+  
+Method Signature:  
+  
+**Boolean War(System.Object)**  
+  
+Description:  
+  
+**Checks whether a mobile is in war mode.**  
+  
+Example:  
+  
+```python  
+if War("self"):  
+```  
+  
+### Weight  
+  
+Method Signature:  
+  
+**Int32 Weight()**  
+  
+Description:  
+  
+**Returns the current weight as as per status bar data.**  
+  
+Example:  
+  
+```python  
+if Weight() > 300:  
+```  
+  
+### X  
+  
+Method Signature:  
+  
+**Int32 X(System.Object)**  
+  
+Description:  
+  
+**Returns X coordinate of given object (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+x = X("self")  
+```  
+  
+### Y  
+  
+Method Signature:  
+  
+**Int32 Y(System.Object)**  
+  
+Description:  
+  
+**Returns Y coordinate of given object (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+y = Y("self")  
+```  
+  
+### YellowHits  
+  
+Method Signature:  
+  
+**Boolean YellowHits(System.Object)**  
+  
+Description:  
+  
+**Returns true if the specified mobile is yellowhits.**  
+  
+Example:  
+  
+```python  
+if YellowHits("self"):  
+```  
+  
+### Z  
+  
+Method Signature:  
+  
+**Int32 Z(System.Object)**  
+  
+Description:  
+  
+**Returns Z coordinate of given object (parameter can be serial or alias).**  
+  
+Example:  
+  
+```python  
+y = Y("self")  
 ```  
   
 
 
 
 ## Gumps  
-Method Signature:  
-  
-**Boolean WaitForGump(UInt32, Int32)**  
-  
-Description:  
-  
-**Pauses until incoming gump packet is received, optional paramters of gump ID and timeout**  
-  
-Example:  
-  
-```python  
-WaitForGump(0xff, 5000)  
-```  
-  
-Method Signature:  
-  
-**Void ReplyGump(UInt32, Int32)**  
-  
-Description:  
-  
-**Sends a button reply to server gump, parameters are gumpID and buttonID.**  
-  
-Example:  
-  
-```python  
-ReplyGump(0xff, 0)  
-```  
-  
-Method Signature:  
-  
-**Boolean GumpExists(UInt32)**  
-  
-Description:  
-  
-**Checks if a gump id exists or not.**  
-  
-Example:  
-  
-```python  
-if GumpExists(0xff):  
-```  
-  
-Method Signature:  
-  
-**Boolean InGump(UInt32, System.String)**  
-  
-Description:  
-  
-**Check for a text in gump.**  
-  
-Example:  
-  
-```python  
-if InGump(0xf00f, "lethal darts"):  
-```  
+### CloseGump  
   
 Method Signature:  
   
@@ -1462,37 +1600,75 @@ Example:
 CloseGump(0x454ddef)  
 ```  
   
+### GumpExists  
+  
+Method Signature:  
+  
+**Boolean GumpExists(UInt32)**  
+  
+Description:  
+  
+**Checks if a gump id exists or not.**  
+  
+Example:  
+  
+```python  
+if GumpExists(0xff):  
+```  
+  
+### InGump  
+  
+Method Signature:  
+  
+**Boolean InGump(UInt32, System.String)**  
+  
+Description:  
+  
+**Check for a text in gump.**  
+  
+Example:  
+  
+```python  
+if InGump(0xf00f, "lethal darts"):  
+```  
+  
+### ReplyGump  
+  
+Method Signature:  
+  
+**Void ReplyGump(UInt32, Int32)**  
+  
+Description:  
+  
+**Sends a button reply to server gump, parameters are gumpID and buttonID.**  
+  
+Example:  
+  
+```python  
+ReplyGump(0xff, 0)  
+```  
+  
+### WaitForGump  
+  
+Method Signature:  
+  
+**Boolean WaitForGump(UInt32, Int32)**  
+  
+Description:  
+  
+**Pauses until incoming gump packet is received, optional paramters of gump ID and timeout**  
+  
+Example:  
+  
+```python  
+WaitForGump(0xff, 5000)  
+```  
+  
 
 
 
 ## Journal  
-Method Signature:  
-  
-**Boolean InJournal(System.String, System.String)**  
-  
-Description:  
-  
-**Check for a text in journal, optional source name.**  
-  
-Example:  
-  
-```python  
-if InJournal("town guards", "system"):  
-```  
-  
-Method Signature:  
-  
-**Boolean WaitForJournal(System.String, Int32, System.String)**  
-  
-Description:  
-  
-**Wait the given timeout for the journal text to appear.**  
-  
-Example:  
-  
-```python  
-if WaitForJournal("town guards", 5000, "system"):  
-```  
+### ClearJournal  
   
 Method Signature:  
   
@@ -1508,37 +1684,43 @@ Example:
 ClearJournal()  
 ```  
   
+### InJournal  
+  
+Method Signature:  
+  
+**Boolean InJournal(System.String, System.String)**  
+  
+Description:  
+  
+**Check for a text in journal, optional source name.**  
+  
+Example:  
+  
+```python  
+if InJournal("town guards", "system"):  
+```  
+  
+### WaitForJournal  
+  
+Method Signature:  
+  
+**Boolean WaitForJournal(System.String, Int32, System.String)**  
+  
+Description:  
+  
+**Wait the given timeout for the journal text to appear.**  
+  
+Example:  
+  
+```python  
+if WaitForJournal("town guards", 5000, "system"):  
+```  
+  
 
 
 
 ## Lists  
-Method Signature:  
-  
-**Int32 List(System.String)**  
-  
-Description:  
-  
-**Returns the number of entries in the list.**  
-  
-Example:  
-  
-```python  
-if List("list") < 5:  
-```  
-  
-Method Signature:  
-  
-**Boolean InList(System.String, Int32)**  
-  
-Description:  
-  
-**Checks whether a list contains a given element.**  
-  
-Example:  
-  
-```python  
-if InList("shmoo", 1):  
-```  
+### ClearList  
   
 Method Signature:  
   
@@ -1554,33 +1736,7 @@ Example:
 ClearList("list")  
 ```  
   
-Method Signature:  
-  
-**Void RemoveList(System.String)**  
-  
-Description:  
-  
-**Removes the list with the given name.**  
-  
-Example:  
-  
-```python  
-RemoveList("list")  
-```  
-  
-Method Signature:  
-  
-**Int32[] GetList(System.String)**  
-  
-Description:  
-  
-**Returns array of all entries in the list, for use with for loop etc.**  
-  
-Example:  
-  
-```python  
-GetList("list")  
-```  
+### CreateList  
   
 Method Signature:  
   
@@ -1596,6 +1752,56 @@ Example:
 CreateList("list")  
 ```  
   
+### GetList  
+  
+Method Signature:  
+  
+**Int32[] GetList(System.String)**  
+  
+Description:  
+  
+**Returns array of all entries in the list, for use with for loop etc.**  
+  
+Example:  
+  
+```python  
+GetList("list")  
+```  
+  
+### InList  
+  
+Method Signature:  
+  
+**Boolean InList(System.String, Int32)**  
+  
+Description:  
+  
+**Checks whether a list contains a given element.**  
+  
+Example:  
+  
+```python  
+if InList("shmoo", 1):  
+```  
+  
+### List  
+  
+Method Signature:  
+  
+**Int32 List(System.String)**  
+  
+Description:  
+  
+**Returns the number of entries in the list.**  
+  
+Example:  
+  
+```python  
+if List("list") < 5:  
+```  
+  
+### ListExists  
+  
 Method Signature:  
   
 **Boolean ListExists(System.String)**  
@@ -1609,6 +1815,8 @@ Example:
 ```python  
 if ListExists("list"):  
 ```  
+  
+### PushList  
   
 Method Signature:  
   
@@ -1624,23 +1832,27 @@ Example:
 PushList("list", 1)  
 ```  
   
-
-
-
-## Macros  
+### RemoveList  
+  
 Method Signature:  
   
-**Void Stop()**  
+**Void RemoveList(System.String)**  
   
 Description:  
   
-**Stops the current macro.**  
+**Removes the list with the given name.**  
   
 Example:  
   
 ```python  
-Stop()  
+RemoveList("list")  
 ```  
+  
+
+
+
+## Macros  
+### PlayMacro  
   
 Method Signature:  
   
@@ -1656,149 +1868,27 @@ Example:
 PlayMacro("beep")  
 ```  
   
+### Stop  
+  
+Method Signature:  
+  
+**Void Stop()**  
+  
+Description:  
+  
+**Stops the current macro.**  
+  
+Example:  
+  
+```python  
+Stop()  
+```  
+  
 
 
 
 ## Main  
-Method Signature:  
-  
-**Void PlaySound(System.Object)**  
-  
-Description:  
-  
-**Play sound by id or system .wav file.**  
-  
-Example:  
-  
-```python  
-PlaySound("Bike Horn.wav")  
-```  
-  
-Method Signature:  
-  
-**Void Info(System.Object)**  
-  
-Description:  
-  
-**Show object inspector for supplied serial / alias, will prompt for target if no parameter given.**  
-  
-Example:  
-  
-```python  
-Info("self")  
-```  
-  
-Method Signature:  
-  
-**Void SysMessage(System.String)**  
-  
-Description:  
-  
-**Send a text message.**  
-  
-Example:  
-  
-```python  
-SysMessage("hello")  
-```  
-  
-Method Signature:  
-  
-**Void Pause(Int32)**  
-  
-Description:  
-  
-**Pauses execution for the given amount in milliseconds.**  
-  
-Example:  
-  
-```python  
-Pause(1000)  
-```  
-  
-Method Signature:  
-  
-**Void Resync()**  
-  
-Description:  
-  
-**Sends Resync request to server.**  
-  
-Example:  
-  
-```python  
-Resync()  
-```  
-  
-Method Signature:  
-  
-**Void InvokeVirtue(System.String)**  
-  
-Description:  
-  
-**Use a virtue by name.**  
-  
-Example:  
-  
-```python  
-InvokeVirtue("Honor")  
-```  
-  
-Method Signature:  
-  
-**Void SetQuietMode(Boolean)**  
-  
-Description:  
-  
-**Set quiet mode True/False, True reduces the number of messages macro commands emit.**  
-  
-Example:  
-  
-```python  
-SetQuietMode(True)  
-```  
-  
-Method Signature:  
-  
-**Boolean Playing(System.String)**  
-  
-Description:  
-  
-**Returns true if the named macro is playing.**  
-  
-Example:  
-  
-```python  
-if Playing("dressstuff"):  
-```  
-  
-Method Signature:  
-  
-**Boolean Playing()**  
-  
-Description:  
-  
-**Returns true if there is a macro, use in background macros.**  
-  
-Example:  
-  
-```python  
-if Playing():  
-```  
-  
-Method Signature:  
-  
-**Void WarMode(System.String)**  
-  
-Description:  
-  
-**Sets war mode status, parameter on, off, or toggle, defaults to toggle if no parameter given.**  
-  
-Example:  
-  
-```python  
-WarMode("on")  
-```  
+### Hotkeys  
   
 Method Signature:  
   
@@ -1814,6 +1904,40 @@ Example:
 Hotkeys()  
 ```  
   
+### Info  
+  
+Method Signature:  
+  
+**Void Info(System.Object)**  
+  
+Description:  
+  
+**Show object inspector for supplied serial / alias, will prompt for target if no parameter given.**  
+  
+Example:  
+  
+```python  
+Info("self")  
+```  
+  
+### InvokeVirtue  
+  
+Method Signature:  
+  
+**Void InvokeVirtue(System.String)**  
+  
+Description:  
+  
+**Use a virtue by name.**  
+  
+Example:  
+  
+```python  
+InvokeVirtue("Honor")  
+```  
+  
+### MessageBox  
+  
 Method Signature:  
   
 **Void MessageBox(System.String, System.String)**  
@@ -1828,121 +1952,139 @@ Example:
 MessageBox("title", "message")  
 ```  
   
+### Pause  
+  
+Method Signature:  
+  
+**Void Pause(Int32)**  
+  
+Description:  
+  
+**Pauses execution for the given amount in milliseconds.**  
+  
+Example:  
+  
+```python  
+Pause(1000)  
+```  
+  
+### Playing  
+  
+Method Signature:  
+  
+**Boolean Playing(System.String)**  
+  
+Description:  
+  
+**Returns true if there is a macro, use in background macros.**  
+  
+Example:  
+  
+```python  
+if Playing():  
+```  
+  
+### Playing  
+  
+Method Signature:  
+  
+**Boolean Playing()**  
+  
+Description:  
+  
+**Returns true if there is a macro, use in background macros.**  
+  
+Example:  
+  
+```python  
+if Playing():  
+```  
+  
+### PlaySound  
+  
+Method Signature:  
+  
+**Void PlaySound(System.Object)**  
+  
+Description:  
+  
+**Play sound by id or system .wav file.**  
+  
+Example:  
+  
+```python  
+PlaySound("Bike Horn.wav")  
+```  
+  
+### Resync  
+  
+Method Signature:  
+  
+**Void Resync()**  
+  
+Description:  
+  
+**Sends Resync request to server.**  
+  
+Example:  
+  
+```python  
+Resync()  
+```  
+  
+### SetQuietMode  
+  
+Method Signature:  
+  
+**Void SetQuietMode(Boolean)**  
+  
+Description:  
+  
+**Set quiet mode True/False, True reduces the number of messages macro commands emit.**  
+  
+Example:  
+  
+```python  
+SetQuietMode(True)  
+```  
+  
+### SysMessage  
+  
+Method Signature:  
+  
+**Void SysMessage(System.String)**  
+  
+Description:  
+  
+**Send a text message.**  
+  
+Example:  
+  
+```python  
+SysMessage("hello")  
+```  
+  
+### WarMode  
+  
+Method Signature:  
+  
+**Void WarMode(System.String)**  
+  
+Description:  
+  
+**Sets war mode status, parameter on, off, or toggle, defaults to toggle if no parameter given.**  
+  
+Example:  
+  
+```python  
+WarMode("on")  
+```  
+  
 
 
 
 ## Messages  
-Method Signature:  
-  
-**Void WhisperMsg(System.String)**  
-  
-Description:  
-  
-**Whispers the given message**  
-  
-Example:  
-  
-```python  
-WhisperMsg("hi")  
-```  
-  
-Method Signature:  
-  
-**Void Msg(System.String, Int32)**  
-  
-Description:  
-  
-**Speaks the given message, Optional hue**  
-  
-Example:  
-  
-```python  
-Msg("hi")  
-```  
-  
-Method Signature:  
-  
-**Void YellMsg(System.String)**  
-  
-Description:  
-  
-**Yells the given message**  
-  
-Example:  
-  
-```python  
-YellMsg("hi")  
-```  
-  
-Method Signature:  
-  
-**Void CancelPrompt()**  
-  
-Description:  
-  
-**Cancels the current prompt.**  
-  
-Example:  
-  
-```python  
-CancelPrompt()  
-```  
-  
-Method Signature:  
-  
-**Boolean WaitForPrompt(Int32)**  
-  
-Description:  
-  
-**Wait the specified timeout for a prompt packet to be received**  
-  
-Example:  
-  
-```python  
-WaitForPrompt(5000)  
-```  
-  
-Method Signature:  
-  
-**Void PromptMsg(System.String)**  
-  
-Description:  
-  
-**Sends the specified message as a prompt response**  
-  
-Example:  
-  
-```python  
-PromptMsg("hello")  
-```  
-  
-Method Signature:  
-  
-**Void HeadMsg(System.String, System.Object, Int32)**  
-  
-Description:  
-  
-**Displays overhead message above given mobile / item.**  
-  
-Example:  
-  
-```python  
-HeadMsg("hi", "backpack")  
-```  
-  
-Method Signature:  
-  
-**Void PartyMsg(System.String)**  
-  
-Description:  
-  
-**Sends given message to party chat.**  
-  
-Example:  
-  
-```python  
-PartyMsg("alert")  
-```  
+### AllyMsg  
   
 Method Signature:  
   
@@ -1958,19 +2100,23 @@ Example:
 AllyMsg("alert")  
 ```  
   
+### CancelPrompt  
+  
 Method Signature:  
   
-**Void GuildMsg(System.String)**  
+**Void CancelPrompt()**  
   
 Description:  
   
-**Sends given message to guild chat.**  
+**Cancels the current prompt.**  
   
 Example:  
   
 ```python  
-GuildMsg("alert")  
+CancelPrompt()  
 ```  
+  
+### EmoteMsg  
   
 Method Signature:  
   
@@ -1986,65 +2132,139 @@ Example:
 EmoteMsg("hi")  
 ```  
   
+### GuildMsg  
+  
+Method Signature:  
+  
+**Void GuildMsg(System.String)**  
+  
+Description:  
+  
+**Sends given message to guild chat.**  
+  
+Example:  
+  
+```python  
+GuildMsg("alert")  
+```  
+  
+### HeadMsg  
+  
+Method Signature:  
+  
+**Void HeadMsg(System.String, System.Object, Int32)**  
+  
+Description:  
+  
+**Displays overhead message above given mobile / item.**  
+  
+Example:  
+  
+```python  
+HeadMsg("hi", "backpack")  
+```  
+  
+### Msg  
+  
+Method Signature:  
+  
+**Void Msg(System.String, Int32)**  
+  
+Description:  
+  
+**Speaks the given message, Optional hue**  
+  
+Example:  
+  
+```python  
+Msg("hi")  
+```  
+  
+### PartyMsg  
+  
+Method Signature:  
+  
+**Void PartyMsg(System.String)**  
+  
+Description:  
+  
+**Sends given message to party chat.**  
+  
+Example:  
+  
+```python  
+PartyMsg("alert")  
+```  
+  
+### PromptMsg  
+  
+Method Signature:  
+  
+**Void PromptMsg(System.String)**  
+  
+Description:  
+  
+**Sends the specified message as a prompt response**  
+  
+Example:  
+  
+```python  
+PromptMsg("hello")  
+```  
+  
+### WaitForPrompt  
+  
+Method Signature:  
+  
+**Boolean WaitForPrompt(Int32)**  
+  
+Description:  
+  
+**Wait the specified timeout for a prompt packet to be received**  
+  
+Example:  
+  
+```python  
+WaitForPrompt(5000)  
+```  
+  
+### WhisperMsg  
+  
+Method Signature:  
+  
+**Void WhisperMsg(System.String)**  
+  
+Description:  
+  
+**Whispers the given message**  
+  
+Example:  
+  
+```python  
+WhisperMsg("hi")  
+```  
+  
+### YellMsg  
+  
+Method Signature:  
+  
+**Void YellMsg(System.String)**  
+  
+Description:  
+  
+**Yells the given message**  
+  
+Example:  
+  
+```python  
+YellMsg("hi")  
+```  
+  
 
 
 
 ## Movement  
-Method Signature:  
-  
-**Boolean Walk(System.String)**  
-  
-Description:  
-  
-**Walk in the given direction.**  
-  
-Example:  
-  
-```python  
-Walk("east")  
-```  
-  
-Method Signature:  
-  
-**Void Turn(System.String)**  
-  
-Description:  
-  
-**Turn in the given direction.**  
-  
-Example:  
-  
-```python  
-Turn("east")  
-```  
-  
-Method Signature:  
-  
-**Void ToggleForceWalk()**  
-  
-Description:  
-  
-**Toggle Force Walk**  
-  
-Example:  
-  
-```python  
-ToggleForceWalk()  
-```  
-  
-Method Signature:  
-  
-**Void SetForceWalk(Boolean)**  
-  
-Description:  
-  
-**Set force walk, True or False**  
-  
-Example:  
-  
-```python  
-SetForceWalk(True)  
-```  
+### Run  
   
 Method Signature:  
   
@@ -2060,23 +2280,75 @@ Example:
 Run("east")  
 ```  
   
-
-
-
-## Properties  
+### SetForceWalk  
+  
 Method Signature:  
   
-**Boolean WaitForProperties(System.Object, Int32)**  
+**Void SetForceWalk(Boolean)**  
   
 Description:  
   
-**Wait for item properties to be received for specified item.**  
+**Set force walk, True or False**  
   
 Example:  
   
 ```python  
-WaitForProperties("backpack")  
+SetForceWalk(True)  
 ```  
+  
+### ToggleForceWalk  
+  
+Method Signature:  
+  
+**Void ToggleForceWalk()**  
+  
+Description:  
+  
+**Toggle Force Walk**  
+  
+Example:  
+  
+```python  
+ToggleForceWalk()  
+```  
+  
+### Turn  
+  
+Method Signature:  
+  
+**Void Turn(System.String)**  
+  
+Description:  
+  
+**Turn in the given direction.**  
+  
+Example:  
+  
+```python  
+Turn("east")  
+```  
+  
+### Walk  
+  
+Method Signature:  
+  
+**Boolean Walk(System.String)**  
+  
+Description:  
+  
+**Walk in the given direction.**  
+  
+Example:  
+  
+```python  
+Walk("east")  
+```  
+  
+
+
+
+## Properties  
+### Property  
   
 Method Signature:  
   
@@ -2092,6 +2364,8 @@ Example:
 if Property("item", "Defense Chance Increase")  
 ```  
   
+### PropertyValue  
+  
 Method Signature:  
   
 **T PropertyValue[T](System.Object, System.String, Int32)**  
@@ -2106,10 +2380,28 @@ Example:
 val = PropertyValue[int]("backpack", "Contents")  
 ```  
   
+### WaitForProperties  
+  
+Method Signature:  
+  
+**Boolean WaitForProperties(System.Object, Int32)**  
+  
+Description:  
+  
+**Wait for item properties to be received for specified item.**  
+  
+Example:  
+  
+```python  
+WaitForProperties("backpack")  
+```  
+  
 
 
 
 ## Skills  
+### SetSkill  
+  
 Method Signature:  
   
 **Void SetSkill(System.String, System.String)**  
@@ -2124,33 +2416,7 @@ Example:
 SetSkill("hiding", "locked")  
 ```  
   
-Method Signature:  
-  
-**System.String SkillState(System.String)**  
-  
-Description:  
-  
-**Returns the lock status of the given skill, up, down, or locked.**  
-  
-Example:  
-  
-```python  
-if SkillState("hiding') == "locked":  
-```  
-  
-Method Signature:  
-  
-**Void UseSkill(System.String)**  
-  
-Description:  
-  
-**Invokes the given skill name.**  
-  
-Example:  
-  
-```python  
-UseSkill("Hiding")  
-```  
+### Skill  
   
 Method Signature:  
   
@@ -2166,23 +2432,59 @@ Example:
 if Skill("hiding") < 100:  
 ```  
   
+### SkillState  
+  
+Method Signature:  
+  
+**System.String SkillState(System.String)**  
+  
+Description:  
+  
+**Returns the lock status of the given skill, up, down, or locked.**  
+  
+Example:  
+  
+```python  
+if SkillState("hiding') == "locked":  
+```  
+  
+### UseSkill  
+  
+Method Signature:  
+  
+**Void UseSkill(System.String)**  
+  
+Description:  
+  
+**Invokes the given skill name.**  
+  
+Example:  
+  
+```python  
+UseSkill("Hiding")  
+```  
+  
 
 
 
 ## Spells  
+### Cast  
+  
 Method Signature:  
   
 **Void Cast(System.String)**  
   
 Description:  
   
-**Cast the given named spell.**  
+**Cast the given named spell and automatically target given object.**  
   
 Example:  
   
 ```python  
-Cast("Recall")  
+Cast("Recall", "runebook")  
 ```  
+  
+### Cast  
   
 Method Signature:  
   
@@ -2202,145 +2504,7 @@ Cast("Recall", "runebook")
 
 
 ## Target  
-Method Signature:  
-  
-**Boolean TargetExists(System.String)**  
-  
-Description:  
-  
-**Returns true if a target cursor is displayed and the notoriety matches the supplied value, defaults to 'Any', options are 'Any', 'Beneficial', 'Harmful' or 'Neutral'**  
-  
-Example:  
-  
-```python  
-if TargetExists("Harmful"):  
-```  
-  
-Method Signature:  
-  
-**Void TargetType(System.Object, Int32, Int32)**  
-  
-Description:  
-  
-**Target specified type in player backpack, optional parameters for hue and search level.**  
-  
-Example:  
-  
-```python  
-UseType(0xff, 0, 3)  
-```  
-  
-Method Signature:  
-  
-**Void ClearTargetQueue()**  
-  
-Description:  
-  
-**Clears the target queue when queue last target/target self is enabled.**  
-  
-Example:  
-  
-```python  
-ClearTargetQueue()  
-```  
-  
-Method Signature:  
-  
-**Void TargetGround(System.Object, Int32, Int32)**  
-  
-Description:  
-  
-**Target the specified type on the ground, optional parameters for hue and distance.**  
-  
-Example:  
-  
-```python  
-TargetGround(0x190, -1, 10)  
-```  
-  
-Method Signature:  
-  
-**Boolean WaitingForTarget()**  
-  
-Description:  
-  
-**Returns true whenever the core is internally waiting for a server target**  
-  
-Example:  
-  
-```python  
-if WaitingForTarget():  
-```  
-  
-Method Signature:  
-  
-**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
-  
-Description:  
-  
-**Get mobile and set friend alias.**  
-  
-Example:  
-  
-```python  
-GetFriend(["Murderer"])  
-```  
-  
-Method Signature:  
-  
-**Void Target(System.Object, Boolean, Boolean)**  
-  
-Description:  
-  
-**Targets the given object (parameter can be serial or alias).**  
-  
-Example:  
-  
-```python  
-Target("self")  
-```  
-  
-Method Signature:  
-  
-**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
-  
-Description:  
-  
-**Get mobile and set enemy alias.**  
-  
-Example:  
-  
-```python  
-GetEnemy(["Murderer"])  
-```  
-  
-Method Signature:  
-  
-**Void TargetTileRelative(System.Object, Int32, Boolean)**  
-  
-Description:  
-  
-**Target tile the given distance relative to the specified alias/serial, optional boolean for reverse mode.**  
-  
-Example:  
-  
-```python  
-TargetTileRelative("self", 1, False)  
-```  
-  
-Method Signature:  
-  
-**Boolean WaitForTarget(Int32)**  
-  
-Description:  
-  
-**Wait for target packet from server, optional timeout parameter (default 5000 milliseconds).**  
-  
-Example:  
-  
-```python  
-WaitForTarget(5000)  
-```  
+### CancelTarget  
   
 Method Signature:  
   
@@ -2356,6 +2520,56 @@ Example:
 CancelTarget()  
 ```  
   
+### ClearTargetQueue  
+  
+Method Signature:  
+  
+**Void ClearTargetQueue()**  
+  
+Description:  
+  
+**Clears the target queue when queue last target/target self is enabled.**  
+  
+Example:  
+  
+```python  
+ClearTargetQueue()  
+```  
+  
+### GetEnemy  
+  
+Method Signature:  
+  
+**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+  
+Description:  
+  
+**Get mobile and set enemy alias.**  
+  
+Example:  
+  
+```python  
+GetEnemy(["Murderer"])  
+```  
+  
+### GetFriend  
+  
+Method Signature:  
+  
+**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+  
+Description:  
+  
+**Get mobile and set friend alias.**  
+  
+Example:  
+  
+```python  
+GetFriend(["Murderer"])  
+```  
+  
+### GetFriendListOnly  
+  
 Method Signature:  
   
 **Boolean GetFriendListOnly(System.String, System.String, System.String)**  
@@ -2370,23 +2584,123 @@ Example:
 GetFriendListOnly(["Closest"])  
 ```  
   
-
-
-
-## Timers  
+### Target  
+  
 Method Signature:  
   
-**Int64 Timer(System.String)**  
+**Void Target(System.Object, Boolean, Boolean)**  
   
 Description:  
   
-**Check for a named timer value.**  
+**Targets the given object (parameter can be serial or alias).**  
   
 Example:  
   
 ```python  
-if Timer("shmoo") > 10000:  
+Target("self")  
 ```  
+  
+### TargetExists  
+  
+Method Signature:  
+  
+**Boolean TargetExists(System.String)**  
+  
+Description:  
+  
+**Returns true if a target cursor is displayed and the notoriety matches the supplied value, defaults to 'Any', options are 'Any', 'Beneficial', 'Harmful' or 'Neutral'**  
+  
+Example:  
+  
+```python  
+if TargetExists("Harmful"):  
+```  
+  
+### TargetGround  
+  
+Method Signature:  
+  
+**Void TargetGround(System.Object, Int32, Int32)**  
+  
+Description:  
+  
+**Target the specified type on the ground, optional parameters for hue and distance.**  
+  
+Example:  
+  
+```python  
+TargetGround(0x190, -1, 10)  
+```  
+  
+### TargetTileRelative  
+  
+Method Signature:  
+  
+**Void TargetTileRelative(System.Object, Int32, Boolean)**  
+  
+Description:  
+  
+**Target tile the given distance relative to the specified alias/serial, optional boolean for reverse mode.**  
+  
+Example:  
+  
+```python  
+TargetTileRelative("self", 1, False)  
+```  
+  
+### TargetType  
+  
+Method Signature:  
+  
+**Void TargetType(System.Object, Int32, Int32)**  
+  
+Description:  
+  
+**Target specified type in player backpack, optional parameters for hue and search level.**  
+  
+Example:  
+  
+```python  
+UseType(0xff, 0, 3)  
+```  
+  
+### WaitForTarget  
+  
+Method Signature:  
+  
+**Boolean WaitForTarget(Int32)**  
+  
+Description:  
+  
+**Wait for target packet from server, optional timeout parameter (default 5000 milliseconds).**  
+  
+Example:  
+  
+```python  
+WaitForTarget(5000)  
+```  
+  
+### WaitingForTarget  
+  
+Method Signature:  
+  
+**Boolean WaitingForTarget()**  
+  
+Description:  
+  
+**Returns true whenever the core is internally waiting for a server target**  
+  
+Example:  
+  
+```python  
+if WaitingForTarget():  
+```  
+  
+
+
+
+## Timers  
+### CreateTimer  
   
 Method Signature:  
   
@@ -2402,19 +2716,7 @@ Example:
 CreateTimer("shmoo")  
 ```  
   
-Method Signature:  
-  
-**Boolean TimerExists(System.String)**  
-  
-Description:  
-  
-**Returns true if the timer exists.**  
-  
-Example:  
-  
-```python  
-if TimerExists("shmoo"):  
-```  
+### RemoveTimer  
   
 Method Signature:  
   
@@ -2430,6 +2732,8 @@ Example:
 RemoveTimer("shmoo")  
 ```  
   
+### SetTimer  
+  
 Method Signature:  
   
 **Void SetTimer(System.String, Int32)**  
@@ -2443,6 +2747,40 @@ Example:
 ```python  
 SetTimer("shmoo", 0)  
 ```  
+  
+### Timer  
+  
+Method Signature:  
+  
+**Int64 Timer(System.String)**  
+  
+Description:  
+  
+**Check for a named timer value.**  
+  
+Example:  
+  
+```python  
+if Timer("shmoo") > 10000:  
+```  
+  
+### TimerExists  
+  
+Method Signature:  
+  
+**Boolean TimerExists(System.String)**  
+  
+Description:  
+  
+**Returns true if the timer exists.**  
+  
+Example:  
+  
+```python  
+if TimerExists("shmoo"):  
+```  
+  
+### TimerMsg  
   
 Method Signature:  
   
