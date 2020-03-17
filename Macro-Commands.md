@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/17/2020 12:47:22 AM  
-Version: 0.2.19.115  
+Generated on 3/17/2020 11:18:25 AM  
+Version: 0.2.19.116  
   
 ## Abilities  
 ### ClearAbility  
@@ -324,7 +324,7 @@ Description:
 Example:  
   
 ```python  
-Rename("mount", "Snoopy"  
+Rename("mount", "Snoopy")  
 ```  
   
 ### ShowNames  
@@ -2656,7 +2656,7 @@ Method Signature:
   
 Description:  
   
-**Target specified type in player backpack, optional parameters for hue and search level.**  
+**Use specified type in player backpack, optional parameters for hue and search level.**  
   
 Example:  
   
@@ -2793,7 +2793,7 @@ Description:
 Example:  
   
 ```python  
-TimerMsg("shmoo"  
+TimerMsg("shmoo")  
 ```  
   
 
