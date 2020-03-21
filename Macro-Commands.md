@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/18/2020 2:28:10 PM  
-Version: 0.2.20.121  
+Generated on 3/21/2020 4:57:23 AM  
+Version: 0.2.23.122  
   
 ## Abilities  
 ### ClearAbility  
@@ -883,6 +883,28 @@ Example:
 if Criminal("mount"):  
 ```  
   
+### EquipWand  
+  
+Method Signature:  
+  
+**Boolean EquipWand(System.String, Int32)**  
+  
+Description:  
+  
+**Search for a wand inside your backpack and equip it**  
+  
+Example:  
+  
+```python  
+#Equip a fireball wand if one can be found in our backpack..
+if FindWand("fireball", "backpack", 5):
+ #Remove current item in hand
+ if FindLayer("OneHanded"):
+  ClearHands("left")
+ #Equip the wand
+ EquipWand("fireball")  
+```  
+  
 ### FindObject  
   
 Method Signature:  
@@ -913,6 +935,22 @@ Example:
   
 ```python  
 FindType(0xff)  
+```  
+  
+### FindWand  
+  
+Method Signature:  
+  
+**Boolean FindWand(System.String, System.Object, Int32)**  
+  
+Description:  
+  
+**Search for a wand and set alias "found".**  
+  
+Example:  
+  
+```python  
+FindWand("fireball", "backpack", 10)  
 ```  
   
 ### Followers  

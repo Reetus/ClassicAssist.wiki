@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 18/03/2020 14:28:10  
-Versione: 0.2.20.121  
+Generato il 21/03/2020 04:57:23  
+Versione: 0.2.23.122  
 Tradotto da riin4  
   
 ## Abilità  
@@ -884,6 +884,28 @@ Esempio:
 if Criminal("mount"):  
 ```  
   
+### EquipWand  
+  
+Sintassi del comando:  
+  
+**Boolean EquipWand(System.String, Int32)**  
+  
+Descrizione:  
+  
+**Search for a wand inside your backpack and equip it**  
+  
+Esempio:  
+  
+```python  
+#Equip a fireball wand if one can be found in our backpack..
+if FindWand("fireball", "backpack", 5):
+ #Remove current item in hand
+ if FindLayer("OneHanded"):
+  ClearHands("left")
+ #Equip the wand
+ EquipWand("fireball")  
+```  
+  
 ### FindObject  
   
 Sintassi del comando:  
@@ -914,6 +936,22 @@ Esempio:
   
 ```python  
 FindType(0xff)  
+```  
+  
+### FindWand  
+  
+Sintassi del comando:  
+  
+**Boolean FindWand(System.String, System.Object, Int32)**  
+  
+Descrizione:  
+  
+**Search for a wand and set alias "found".**  
+  
+Esempio:  
+  
+```python  
+FindWand("fireball", "backpack", 10)  
 ```  
   
 ### Followers  
