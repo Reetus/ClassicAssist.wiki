@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/03/2020 04:57:23  
-Versione: 0.2.23.122  
+Generato il 25/03/2020 03:31:19  
+Versione: 0.2.27.123  
 Tradotto da riin4  
   
 ## Abilità  
@@ -182,6 +182,22 @@ Esempio:
   
 ```python  
 if Organizing():  
+```  
+  
+### SetAutolootContainer  
+  
+Sintassi del comando:  
+  
+**Void SetAutolootContainer(System.Object)**  
+  
+Descrizione:  
+  
+**Sets the container for the Autoloot agent to put items into...**  
+  
+Esempio:  
+  
+```python  
+SetAutolootContainer("backpack")  
 ```  
   
 ### Undress  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/21/2020 4:57:23 AM  
-Version: 0.2.23.122  
+Generated on 3/25/2020 3:31:19 AM  
+Version: 0.2.27.123  
   
 ## Abilities  
 ### ClearAbility  
@@ -537,6 +537,22 @@ Example:
   
 ```python  
 if Organizing():  
+```  
+  
+### SetAutolootContainer  
+  
+Method Signature:  
+  
+**Void SetAutolootContainer(System.Object)**  
+  
+Description:  
+  
+**Sets the container for the Autoloot agent to put items into...**  
+  
+Example:  
+  
+```python  
+SetAutolootContainer("backpack")  
 ```  
   
 ### Undress  
