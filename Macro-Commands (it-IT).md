@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 31/03/2020 06:56:02  
-Versione: 0.2.33.124  
+Generato il 31/03/2020 23:36:43  
+Versione: 0.2.33.125  
 Tradotto da riin4  
   
 ## Abilità  
@@ -951,7 +951,24 @@ Descrizione:
 Esempio:  
   
 ```python  
-FindType(0xff)  
+# Look for a food item from a list and eat 1 if found.
+if not ListExists("food"): 
+ CreateList("food") 
+ PushList("food", 0x9b7) #bird 
+ PushList("food", 0x9d3) #ham 
+ PushList("food", 0x97d) #cheese 
+ PushList("food", 0x9d0) #apple 
+ PushList("food", 0x9eb) #muffin 
+ PushList("food", 0x97b) #fishsteak 
+ PushList("food", 0x9c0) #sausage 
+ PushList("food", 0x9f2) #ribs 
+ PushList("food", 0x9d1) #grapes 
+ PushList("food", 0x9d2) #peach 
+
+for i in GetList("food"): 
+ if FindType(i, -1, "backpack"): 
+  UseObject("found") 
+  break  
 ```  
   
 ### FindWand  

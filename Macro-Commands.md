@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/31/2020 6:56:02 AM  
-Version: 0.2.33.124  
+Generated on 3/31/2020 11:36:43 PM  
+Version: 0.2.33.125  
   
 ## Abilities  
 ### ClearAbility  
@@ -950,7 +950,24 @@ Description:
 Example:  
   
 ```python  
-FindType(0xff)  
+# Look for a food item from a list and eat 1 if found.
+if not ListExists("food"): 
+ CreateList("food") 
+ PushList("food", 0x9b7) #bird 
+ PushList("food", 0x9d3) #ham 
+ PushList("food", 0x97d) #cheese 
+ PushList("food", 0x9d0) #apple 
+ PushList("food", 0x9eb) #muffin 
+ PushList("food", 0x97b) #fishsteak 
+ PushList("food", 0x9c0) #sausage 
+ PushList("food", 0x9f2) #ribs 
+ PushList("food", 0x9d1) #grapes 
+ PushList("food", 0x9d2) #peach 
+
+for i in GetList("food"): 
+ if FindType(i, -1, "backpack"): 
+  UseObject("found") 
+  break  
 ```  
   
 ### FindWand  
