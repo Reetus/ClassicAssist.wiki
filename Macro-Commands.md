@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/25/2020 3:31:19 AM  
-Version: 0.2.27.123  
+Generated on 3/31/2020 6:56:02 AM  
+Version: 0.2.33.124  
   
 ## Abilities  
 ### ClearAbility  
@@ -2447,7 +2447,7 @@ Description:
 Example:  
   
 ```python  
-WaitForProperties("backpack")  
+WaitForProperties("backpack", 5000)  
 ```  
   
 

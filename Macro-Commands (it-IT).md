@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/03/2020 03:31:19  
-Versione: 0.2.27.123  
+Generato il 31/03/2020 06:56:02  
+Versione: 0.2.33.124  
 Tradotto da riin4  
   
 ## Abilità  
@@ -2412,7 +2412,7 @@ Descrizione:
 Esempio:  
   
 ```python  
-WaitForProperties("backpack")  
+WaitForProperties("backpack", 5000)  
 ```  
   
 
