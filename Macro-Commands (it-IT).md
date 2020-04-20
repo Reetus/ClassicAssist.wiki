@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 13/04/2020 03:32:54  
-Versione: 0.2.46.127  
+Generato il 20/04/2020 07:37:41  
+Versione: 0.2.53.128  
 Tradotto da riin4  
   
 ## Abilità  
@@ -1760,7 +1760,7 @@ ClearJournal()
   
 Sintassi del comando:  
   
-**Boolean InJournal(System.String, System.String)**  
+**Boolean InJournal(System.String, System.String, Int32)**  
   
 Descrizione:  
   

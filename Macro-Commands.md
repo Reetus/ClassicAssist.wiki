@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/13/2020 3:32:53 AM  
-Version: 0.2.46.127  
+Generated on 4/20/2020 7:37:41 AM  
+Version: 0.2.53.128  
   
 ## Abilities  
 ### ClearAbility  
@@ -1759,7 +1759,7 @@ ClearJournal()
   
 Method Signature:  
   
-**Boolean InJournal(System.String, System.String)**  
+**Boolean InJournal(System.String, System.String, Int32)**  
   
 Description:  
   
