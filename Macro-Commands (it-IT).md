@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 29/04/2020 07:39:28  
-Versione: 0.2.62.131  
+Generato il 08/05/2020 21:53:25  
+Versione: 0.2.71.132  
 Tradotto da riin4  
   
 ## Abilità  
@@ -2272,7 +2272,7 @@ Pause(1000)
   
 Sintassi del comando:  
   
-**Boolean Playing(System.String)**  
+**Boolean Playing()**  
   
 Descrizione:  
   
@@ -2288,7 +2288,7 @@ if Playing():
   
 Sintassi del comando:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
   
 Descrizione:  
   
@@ -2450,6 +2450,22 @@ Esempio:
   
 ```python  
 PlayMacro("beep")  
+```  
+  
+### Replay  
+  
+Sintassi del comando:  
+  
+**Void Replay()**  
+  
+Descrizione:  
+  
+**Ripeti la Script corrente**  
+  
+Esempio:  
+  
+```python  
+Replay()  
 ```  
   
 ### Stop  

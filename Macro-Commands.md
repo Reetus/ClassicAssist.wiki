@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/29/2020 7:39:28 AM  
-Version: 0.2.62.131  
+Generated on 5/8/2020 9:53:25 PM  
+Version: 0.2.71.132  
   
 ## Abilities  
 ### ClearAbility  
@@ -1939,6 +1939,22 @@ Example:
 PlayMacro("beep")  
 ```  
   
+### Replay  
+  
+Method Signature:  
+  
+**Void Replay()**  
+  
+Description:  
+  
+**Replay the current macro**  
+  
+Example:  
+  
+```python  
+Replay()  
+```  
+  
 ### Stop  
   
 Method Signature:  
@@ -2043,7 +2059,7 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
+**Boolean Playing()**  
   
 Description:  
   
@@ -2059,7 +2075,7 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
   
 Description:  
   
