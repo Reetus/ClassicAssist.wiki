@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/9/2020 11:10:26 AM  
-Version: 0.2.72.133  
+Generated on 5/10/2020 11:42:28 AM  
+Version: 0.2.73.134  
   
 ## Abilities  
 ### ClearAbility  
