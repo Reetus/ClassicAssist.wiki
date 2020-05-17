@@ -1,6 +1,6 @@
-### Advanced Macro Examples
+## Advanced Macro Examples
 
-**Using Linq with Python to cycle through mobiles with a bunch of conditions...** 
+### Using Linq with Python to cycle through mobiles with a bunch of conditions... 
 
 ```python
 import clr
@@ -24,9 +24,7 @@ if (mount == None):
 SetEnemy(mount.Serial)
 IgnoreObject(mount.Serial)
 ```
-**Using the GumpParser the get the text of the entries in a runebook**
-
-
+## Using the GumpParser the get the text of the entries in a runebook
 
 Gump ID / Element position maybe the shard specific.
 ```python
@@ -64,4 +62,45 @@ entries = GetRunebookEntries(0x419cbac8)
 
 for x in range(len(entries)):
 	SysMessage(entries[x])
+```
+## Using import clr to reference a custom .NET dll
+```python
+import clr
+clr.AddReferenceToFileAndPath(Engine.StartupPath + "\BODParser.dll")
+from Assistant import Engine
+from BODParser import *
+
+def GetReward(serial):
+
+	item = Engine.Items.GetItem(serial)
+	if (item == None):
+		return "Unknown"
+	bod = BulkOrderDeed.Parse(item)
+	
+	if (bod != None):
+		return bod.Reward.ToString()
+	
+
+SetAlias('ash60', 0x441e0654)
+SetAlias('ash30', 0x41255f89)
+SetAlias('empty', 0x4081d5e2)
+SetAlias('putbook', 0x44501e97)
+
+WaitForProperties('empty', 5000)
+if CountType(0x2258) == 0 and Property('empty', 'Deeds In Book') > 0:
+	UseObject('empty')
+	WaitForGump(0x54f555df, 5000)
+	for i in range(5):
+		ReplyGump(0x54f555df, 5)
+		WaitForGump(0x54f555df, 1000)	
+
+while FindType(0x2258, -1, 'backpack'):
+	reward = GetReward(GetAlias('found'))
+
+	if (reward == "ASH30"):
+		MoveItem('found', 'ash30')
+	elif (reward == "ASH60"):
+		MoveItem('found', 'ash60')
+	else:
+		MoveItem('found', 'putbook')
 ```
