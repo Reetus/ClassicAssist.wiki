@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 17/05/2020 05:59:47  
-Versione: 0.2.80.141  
+Generato il 17/05/2020 07:40:34  
+Versione: 0.2.80.142  
 Tradotto da riin4  
   
 ## Abilità  
@@ -1128,7 +1128,23 @@ Descrizione:
 Esempio:  
   
 ```python  
-if InFriendsList("last"):  
+if InFriendList("last"):  
+```  
+  
+### InIgnoreList  
+  
+Sintassi del comando:  
+  
+**Boolean InIgnoreList(System.Object)**  
+  
+Descrizione:  
+  
+**Check whether the given serial / alias exists in the ignore list.**  
+  
+Esempio:  
+  
+```python  
+if InIgnoreList("mount"):  
 ```  
   
 ### Innocent  
@@ -2272,7 +2288,7 @@ Pause(1000)
   
 Sintassi del comando:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
   
 Descrizione:  
   
@@ -2288,7 +2304,7 @@ if Playing():
   
 Sintassi del comando:  
   
-**Boolean Playing(System.String)**  
+**Boolean Playing()**  
   
 Descrizione:  
   
@@ -2670,6 +2686,54 @@ Esempio:
   
 ```python  
 GetFriendListOnly(["Closest"])  
+```  
+  
+### SetEnemy  
+  
+Sintassi del comando:  
+  
+**Void SetEnemy(System.Object)**  
+  
+Descrizione:  
+  
+**Sets the enemy to the given serial/alias.**  
+  
+Esempio:  
+  
+```python  
+SetEnemy("mount")  
+```  
+  
+### SetFriend  
+  
+Sintassi del comando:  
+  
+**Void SetFriend(System.Object)**  
+  
+Descrizione:  
+  
+**Sets the friend to the given serial/alias.**  
+  
+Esempio:  
+  
+```python  
+SetFriend("mount")  
+```  
+  
+### SetLastTarget  
+  
+Sintassi del comando:  
+  
+**Void SetLastTarget(System.Object)**  
+  
+Descrizione:  
+  
+**Sets the last target to the given serial/alias.**  
+  
+Esempio:  
+  
+```python  
+SetLastTarget("mount")  
 ```  
   
 ### Target  

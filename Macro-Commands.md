@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/17/2020 5:59:47 AM  
-Version: 0.2.80.141  
+Generated on 5/17/2020 7:40:34 AM  
+Version: 0.2.80.142  
   
 ## Abilities  
 ### ClearAbility  
@@ -1127,7 +1127,23 @@ Description:
 Example:  
   
 ```python  
-if InFriendsList("last"):  
+if InFriendList("last"):  
+```  
+  
+### InIgnoreList  
+  
+Method Signature:  
+  
+**Boolean InIgnoreList(System.Object)**  
+  
+Description:  
+  
+**Check whether the given serial / alias exists in the ignore list.**  
+  
+Example:  
+  
+```python  
+if InIgnoreList("mount"):  
 ```  
   
 ### Innocent  
@@ -2059,7 +2075,7 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
   
 Description:  
   
@@ -2075,7 +2091,7 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
+**Boolean Playing()**  
   
 Description:  
   
@@ -2669,6 +2685,54 @@ Example:
   
 ```python  
 GetFriendListOnly(["Closest"])  
+```  
+  
+### SetEnemy  
+  
+Method Signature:  
+  
+**Void SetEnemy(System.Object)**  
+  
+Description:  
+  
+**Sets the enemy to the given serial/alias.**  
+  
+Example:  
+  
+```python  
+SetEnemy("mount")  
+```  
+  
+### SetFriend  
+  
+Method Signature:  
+  
+**Void SetFriend(System.Object)**  
+  
+Description:  
+  
+**Sets the friend to the given serial/alias.**  
+  
+Example:  
+  
+```python  
+SetFriend("mount")  
+```  
+  
+### SetLastTarget  
+  
+Method Signature:  
+  
+**Void SetLastTarget(System.Object)**  
+  
+Description:  
+  
+**Sets the last target to the given serial/alias.**  
+  
+Example:  
+  
+```python  
+SetLastTarget("mount")  
 ```  
   
 ### Target  
