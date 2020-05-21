@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 20/05/2020 11:56:21  
-Versione: 0.2.83.150  
+Generato il 21/05/2020 04:36:06  
+Versione: 0.2.84.151  
 Tradotto da riin4  
   
 ## Abilità  
@@ -2288,7 +2288,7 @@ Pause(1000)
   
 Sintassi del comando:  
   
-**Boolean Playing(System.String)**  
+**Boolean Playing()**  
   
 Descrizione:  
   
@@ -2304,7 +2304,7 @@ if Playing():
   
 Sintassi del comando:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
   
 Descrizione:  
   
@@ -2830,6 +2830,22 @@ Esempio:
   
 ```python  
 WaitForTarget(5000)  
+```  
+  
+### WaitForTargetOrFizzle  
+  
+Sintassi del comando:  
+  
+**Boolean WaitForTargetOrFizzle(Int32)**  
+  
+Descrizione:  
+  
+**Waits the specified timeout for target cursor whilst returning false if the spell is fizzled / uncastable beforehand.**  
+  
+Esempio:  
+  
+```python  
+WaitForTargetOrFizzle(5000)  
 ```  
   
 ### WaitingForTarget  

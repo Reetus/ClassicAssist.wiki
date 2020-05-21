@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/20/2020 11:56:21 AM  
-Version: 0.2.83.150  
+Generated on 5/21/2020 4:36:06 AM  
+Version: 0.2.84.151  
   
 ## Abilities  
 ### ClearAbility  
@@ -2575,7 +2575,7 @@ UseSkill("Hiding")
   
 Method Signature:  
   
-**Void Cast(System.String)**  
+**Boolean Cast(System.String, System.Object)**  
   
 Description:  
   
@@ -2591,7 +2591,7 @@ Cast("Recall", "runebook")
   
 Method Signature:  
   
-**Boolean Cast(System.String, System.Object)**  
+**Void Cast(System.String)**  
   
 Description:  
   
@@ -2829,6 +2829,22 @@ Example:
   
 ```python  
 WaitForTarget(5000)  
+```  
+  
+### WaitForTargetOrFizzle  
+  
+Method Signature:  
+  
+**Boolean WaitForTargetOrFizzle(Int32)**  
+  
+Description:  
+  
+**Waits the specified timeout for target cursor whilst returning false if the spell is fizzled / uncastable beforehand.**  
+  
+Example:  
+  
+```python  
+WaitForTargetOrFizzle(5000)  
 ```  
   
 ### WaitingForTarget  
