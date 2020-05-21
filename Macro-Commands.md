@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/21/2020 7:58:25 AM  
-Version: 0.2.84.153  
+Generated on 5/21/2020 1:01:11 PM  
+Version: 0.2.84.154  
   
 ## Abilities  
 ### ClearAbility  
@@ -2229,6 +2229,22 @@ Example:
 CancelPrompt()  
 ```  
   
+### ChatMsg  
+  
+Method Signature:  
+  
+**Void ChatMsg(System.String)**  
+  
+Description:  
+  
+**Sends a chat message.**  
+  
+Example:  
+  
+```python  
+ChatMsg("Mary had a little lamb")  
+```  
+  
 ### EmoteMsg  
   
 Method Signature:  
@@ -2585,7 +2601,7 @@ UseSkill("Hiding")
   
 Method Signature:  
   
-**Boolean Cast(System.String, System.Object)**  
+**Void Cast(System.String)**  
   
 Description:  
   
@@ -2601,7 +2617,7 @@ Cast("Recall", "runebook")
   
 Method Signature:  
   
-**Void Cast(System.String)**  
+**Boolean Cast(System.String, System.Object)**  
   
 Description:  
   

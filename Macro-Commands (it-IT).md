@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/05/2020 07:58:25  
-Versione: 0.2.84.153  
+Generato il 21/05/2020 13:01:11  
+Versione: 0.2.84.154  
 Tradotto da riin4  
   
 ## Abilità  
@@ -1979,6 +1979,22 @@ Esempio:
 CancelPrompt()  
 ```  
   
+### ChatMsg  
+  
+Sintassi del comando:  
+  
+**Void ChatMsg(System.String)**  
+  
+Descrizione:  
+  
+**Sends a chat message.**  
+  
+Esempio:  
+  
+```python  
+ChatMsg("Mary had a little lamb")  
+```  
+  
 ### EmoteMsg  
   
 Sintassi del comando:  
@@ -2295,7 +2311,7 @@ Pause(1000)
   
 Sintassi del comando:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
   
 Descrizione:  
   
@@ -2311,7 +2327,7 @@ if Playing():
   
 Sintassi del comando:  
   
-**Boolean Playing(System.String)**  
+**Boolean Playing()**  
   
 Descrizione:  
   
