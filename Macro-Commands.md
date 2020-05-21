@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/21/2020 6:40:40 AM  
-Version: 0.2.84.152  
+Generated on 5/21/2020 7:58:25 AM  
+Version: 0.2.84.153  
   
 ## Abilities  
 ### ClearAbility  
@@ -934,7 +934,14 @@ Description:
 Example:  
   
 ```python  
-FindObject("mount")  
+# Find on ground
+FindObject("mount")
+
+# Find on ground with range
+FindObject("mount", 10)
+
+# Find in container, must specify search level or -1
+FindObject("weapon", -1, "backpack")    
 ```  
   
 ### FindType  
@@ -2155,7 +2162,7 @@ SetQuietMode(True)
   
 Method Signature:  
   
-**Void SysMessage(System.String)**  
+**Void SysMessage(System.String, Int32)**  
   
 Description:  
   
@@ -2164,7 +2171,10 @@ Description:
 Example:  
   
 ```python  
-SysMessage("hello")  
+# default hue
+SysMessage("Hello")
+# specifying hue
+SysMessage("Hello", 35)  
 ```  
   
 ### WarMode  

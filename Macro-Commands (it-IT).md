@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/05/2020 06:40:40  
-Versione: 0.2.84.152  
+Generato il 21/05/2020 07:58:25  
+Versione: 0.2.84.153  
 Tradotto da riin4  
   
 ## Abilità  
@@ -935,7 +935,14 @@ Descrizione:
 Esempio:  
   
 ```python  
-FindObject("mount")  
+# Find on ground
+FindObject("mount")
+
+# Find on ground with range
+FindObject("mount", 10)
+
+# Find in container, must specify search level or -1
+FindObject("weapon", -1, "backpack")    
 ```  
   
 ### FindType  
@@ -2368,7 +2375,7 @@ SetQuietMode(True)
   
 Sintassi del comando:  
   
-**Void SysMessage(System.String)**  
+**Void SysMessage(System.String, Int32)**  
   
 Descrizione:  
   
@@ -2377,7 +2384,10 @@ Descrizione:
 Esempio:  
   
 ```python  
-SysMessage("hello")  
+# default hue
+SysMessage("Hello")
+# specifying hue
+SysMessage("Hello", 35)  
 ```  
   
 ### WarMode  
