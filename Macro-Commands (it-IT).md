@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/05/2020 13:01:11  
-Versione: 0.2.84.154  
+Generato il 22/05/2020 14:21:19  
+Versione: 0.2.85.155  
 Tradotto da riin4  
   
 ## Abilità  
@@ -42,6 +42,9 @@ Sintassi del comando:
   
 **Boolean Flying(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Se stai volando**  
@@ -74,6 +77,10 @@ Sintassi del comando:
   
 **Void SetAbility(System.String, System.String)**  
   
+#### Parameters  
+* ability: The name of the ability, "primary", "secondary", "stun" or "disarm".  
+* onoff: "on" or "off". (Optional)  
+  
 Descrizione:  
   
 **Attiva Weapon Ability Primaria/Secondaria**  
@@ -94,6 +101,9 @@ Sintassi del comando:
   
 **Int32 Counter(System.String)**  
   
+#### Parameters  
+* name: Agent entry name.  
+  
 Descrizione:  
   
 **Conta il numero di oggetti di uno specifico Agente Contatore**  
@@ -109,6 +119,9 @@ Counter("bm")
 Sintassi del comando:  
   
 **Void Dress(System.String)**  
+  
+#### Parameters  
+* name: Agent entry name. (Optional)  
   
 Descrizione:  
   
@@ -158,6 +171,11 @@ Sintassi del comando:
   
 **Void Organizer(System.String, System.Object, System.Object)**  
   
+#### Parameters  
+* name: Agent entry name.  
+* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Esegui un Agente Organizzatore**  
@@ -190,9 +208,12 @@ Sintassi del comando:
   
 **Void SetAutolootContainer(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
-**Sets the container for the Autoloot agent to put items into...**  
+**Imposta il contenitore per l'Autoloot Agent, dove mettere gli oggetti lotati.**  
   
 Esempio:  
   
@@ -205,6 +226,9 @@ SetAutolootContainer("backpack")
 Sintassi del comando:  
   
 **Void Undress(System.String)**  
+  
+#### Parameters  
+* name: Agent entry name.  
   
 Descrizione:  
   
@@ -226,6 +250,9 @@ Sintassi del comando:
   
 **Boolean FindAlias(System.String)**  
   
+#### Parameters  
+* aliasname: Alias name.  
+  
 Descrizione:  
   
 **Risulta se un dato alias puo' essere trovato sullo schermo**  
@@ -241,6 +268,9 @@ if FindAlias("mount"):
 Sintassi del comando:  
   
 **Int32 GetAlias(System.String)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
   
 Descrizione:  
   
@@ -258,6 +288,9 @@ Sintassi del comando:
   
 **Void PromptAlias(System.String)**  
   
+#### Parameters  
+* aliasname: Alias name.  
+  
 Descrizione:  
   
 **Richiedi con un cursore target nel gioco per creare/sostituire un alias**  
@@ -273,6 +306,10 @@ PromptAlias("mount")
 Sintassi del comando:  
   
 **Void SetAlias(System.String, System.Object)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
   
@@ -290,6 +327,10 @@ Sintassi del comando:
   
 **Void SetMacroAlias(System.String, System.Object)**  
   
+#### Parameters  
+* aliasname: Alias name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Crea/sostituisci un alias con un seriale specifico, l'alias è valido solo per lo script corrente**  
@@ -305,6 +346,9 @@ SetMacroAlias("mount", 0x40000001")
 Sintassi del comando:  
   
 **Void UnsetAlias(System.String)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
   
 Descrizione:  
   
@@ -325,6 +369,9 @@ UnsetAlias("mount")
 Sintassi del comando:  
   
 **Void Attack(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
   
@@ -358,6 +405,9 @@ Sintassi del comando:
   
 **Void ClearHands(System.String)**  
   
+#### Parameters  
+* hand: Hand - "left", "right", or "both". (Optional)  
+  
 Descrizione:  
   
 **Sposta nello zaino quello che si impugna (Left, Right, o Both)**  
@@ -390,6 +440,9 @@ Sintassi del comando:
   
 **Void ClickObject(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Clicca una volta su di un oggetto (seriale o alias)**  
@@ -406,6 +459,9 @@ Sintassi del comando:
   
 **Int32 Contents(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se in un contenitore ci sono un Tot di oggetti (seriale o alias)**  
@@ -420,7 +476,11 @@ if Contents("backpack") > 120:
   
 Sintassi del comando:  
   
-**Void ContextMenu(Int32, Int32)**  
+**Void ContextMenu(System.Object, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* entry: Context menu entry index number.  
   
 Descrizione:  
   
@@ -437,6 +497,10 @@ ContextMenu(0x00aabbcc, 1)
 Sintassi del comando:  
   
 **Void EquipItem(System.Object, System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
   
 Descrizione:  
   
@@ -470,6 +534,10 @@ Sintassi del comando:
   
 **Void EquipType(Int32, System.Object)**  
   
+#### Parameters  
+* id: ItemID / Graphic such as  0x3db.  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+  
 Descrizione:  
   
 **Dressa un Type specifico in un layer specifico. Usa il comando Ispeziona Oggetto per determinare il valore del layer**  
@@ -485,6 +553,12 @@ EquipType(0xff, "TwoHanded")
 Sintassi del comando:  
   
 **Void Feed(System.Object, Int32, Int32, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* graphic: ItemID / Graphic such as  0x3db.  
+* amount: Integer representing an amount, ie 10. (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Descrizione:  
   
@@ -502,6 +576,10 @@ Sintassi del comando:
   
 **Boolean FindLayer(System.Object, System.Object)**  
   
+#### Parameters  
+* layer: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: String representing a layer, such as "OneHanded" or "Talisman" etc. (Optional)  
+  
 Descrizione:  
   
 **Risulta e aggiorna l'alias trovato se esiste un elemento nel layer specificato, opzione seriale / alias per il controllo da mobile.**  
@@ -517,6 +595,10 @@ if FindLayer("OneHanded"):
 Sintassi del comando:  
   
 **Boolean InRegion(System.String, System.Object)**  
+  
+#### Parameters  
+* attribute: String value - See description for usage.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
   
@@ -550,6 +632,10 @@ Sintassi del comando:
   
 **Void Rename(System.Object, System.String)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* name: String representing a name, ie "Snoopy".  
+  
 Descrizione:  
   
 **Rinomina un alias rinominabile (tipo, un pet)**  
@@ -565,6 +651,9 @@ Rename("mount", "Snoopy")
 Sintassi del comando:  
   
 **Void ShowNames(System.String)**  
+  
+#### Parameters  
+* showtype: Show type - "mobiles" or "corpses".  
   
 Descrizione:  
   
@@ -598,6 +687,10 @@ Sintassi del comando:
   
 **Void UseObject(System.Object, Boolean)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* skipqueue: Not specified - See description for usage. (Optional)  
+  
 Descrizione:  
   
 **Utilizza un oggetto (seriale o alias)**  
@@ -613,6 +706,10 @@ UseObject("mount")
 Sintassi del comando:  
   
 **Boolean UseOnce(Int32, Int32)**  
+  
+#### Parameters  
+* graphic: ItemID / Graphic such as  0x3db.  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Descrizione:  
   
@@ -630,6 +727,11 @@ Sintassi del comando:
   
 **Void UseType(System.Object, Int32, System.Object)**  
   
+#### Parameters  
+* type: An entity serial in integer or hex format, or an alias string such as "self".  
+* hue: Item Hue or -1 for any. (Optional)  
+* container: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Usa un tipo specifico di oggetti (seriale grafico), parametri opzionali come contenitore e / o colore si possono scegliere (predefinito: zaino) (parametri possono essere seriali o alias).**  
@@ -646,6 +748,10 @@ Sintassi del comando:
   
 **Boolean WaitForContents(System.Object, Int32)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* timeout: Timeout specified in milliseconds. (Optional)  
+  
 Descrizione:  
   
 **Attendere che il contenuto del contenitore per un determinato contenitore sia caricato correttamente**  
@@ -661,6 +767,11 @@ WaitForContents("backpack", 5000)
 Sintassi del comando:  
   
 **Boolean WaitForContext(System.Object, Int32, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* entry: Context menu entry index number.  
+* timeout: Timeout specified in milliseconds.  
   
 Descrizione:  
   
@@ -682,6 +793,9 @@ Sintassi del comando:
   
 **Void AddFriend(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Aggiunge un mobile all'elenco amici, verra richiesto un target se nessun seriale è inserito**  
@@ -698,6 +812,9 @@ Sintassi del comando:
   
 **Boolean Ally(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se la notorietà del mobile è Ally**  
@@ -713,6 +830,9 @@ if Criminal("mount"):
 Sintassi del comando:  
   
 **Boolean BuffExists(System.String)**  
+  
+#### Parameters  
+* name: Buff name.  
   
 Descrizione:  
   
@@ -746,6 +866,11 @@ Sintassi del comando:
   
 **Int32 CountType(Int32, System.Object, Int32)**  
   
+#### Parameters  
+* graphic: ItemID / Graphic such as  0x3db.  
+* source: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
+  
 Descrizione:  
   
 **Conta gli oggetti in un continer (seriale grafico)**  
@@ -761,6 +886,11 @@ CountType(0xff, "backpack")
 Sintassi del comando:  
   
 **Int32 CountTypeGround(Int32, Int32, Int32)**  
+  
+#### Parameters  
+* graphic: ItemID / Graphic such as  0x3db.  
+* hue: Item Hue or -1 for any. (Optional)  
+* range: Range, ie 10. (Optional)  
   
 Descrizione:  
   
@@ -778,6 +908,9 @@ Sintassi del comando:
   
 **Boolean Criminal(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se la notorietà del mobile è Criminal**  
@@ -793,6 +926,9 @@ if Criminal("mount"):
 Sintassi del comando:  
   
 **Boolean Dead(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -826,6 +962,9 @@ Sintassi del comando:
   
 **Int32 DiffHits(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Risulta la differenza tra HP massimi e HP correnti**  
@@ -858,6 +997,9 @@ Sintassi del comando:
   
 **System.String DirectionTo(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Rivolge l'orientamento del giocatore verso l'alias desiderato**  
@@ -873,6 +1015,9 @@ Run(DirectionTo("enemy"))
 Sintassi del comando:  
   
 **Int32 Distance(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -890,6 +1035,9 @@ Sintassi del comando:
   
 **Boolean Enemy(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se la notorietà del mobile è Enemy**  
@@ -906,9 +1054,13 @@ Sintassi del comando:
   
 **Boolean EquipWand(System.String, Int32)**  
   
+#### Parameters  
+* wandname: Wand name.  
+* minimumcharges: Integer value - See description for usage. (Optional)  
+  
 Descrizione:  
   
-**Search for a wand inside your backpack and equip it**  
+**Cerca una Wand nel tuo Zaino e la Equippa**  
   
 Esempio:  
   
@@ -927,6 +1079,11 @@ if FindWand("fireball", "backpack", 5):
 Sintassi del comando:  
   
 **Boolean FindObject(System.Object, Int32, System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* range: Range, ie 10. (Optional)  
+* findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -950,6 +1107,12 @@ FindObject("weapon", -1, "backpack")
 Sintassi del comando:  
   
 **Boolean FindType(Int32, Int32, System.Object, Int32)**  
+  
+#### Parameters  
+* graphic: ItemID / Graphic such as  0x3db.  
+* range: Range, ie 10. (Optional)  
+* findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Descrizione:  
   
@@ -984,9 +1147,14 @@ Sintassi del comando:
   
 **Boolean FindWand(System.String, System.Object, Int32)**  
   
+#### Parameters  
+* wandname: Wand name.  
+* containersource: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* minimumcharges: Integer value - See description for usage. (Optional)  
+  
 Descrizione:  
   
-**Search for a wand and set alias "found".**  
+**Cerca una Want e la imposta come Alias "found"**  
   
 Esempio:  
   
@@ -1032,6 +1200,9 @@ Sintassi del comando:
   
 **Int32 Graphic(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Risulta seriale grafico di un oggetto (alias o seriale)**  
@@ -1047,6 +1218,9 @@ Graphic("mount")
 Sintassi del comando:  
   
 **Boolean Gray(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
   
@@ -1064,6 +1238,9 @@ Sintassi del comando:
   
 **Boolean Hidden(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Risulta se sei hiddato (se non specificato, predefinito: self)**  
@@ -1079,6 +1256,9 @@ if Hidden("self"):
 Sintassi del comando:  
   
 **Int32 Hits(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -1096,6 +1276,9 @@ Sintassi del comando:
   
 **Int32 Hue(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Risulta il colore di un oggetto (alias o seriale)**  
@@ -1111,6 +1294,9 @@ if Hue("mount") == 0:
 Sintassi del comando:  
   
 **Void IgnoreObject(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
   
@@ -1128,6 +1314,9 @@ Sintassi del comando:
   
 **Boolean InFriendList(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se il mobile è presente in FriendList**  
@@ -1144,9 +1333,12 @@ Sintassi del comando:
   
 **Boolean InIgnoreList(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
-**Check whether the given serial / alias exists in the ignore list.**  
+**Controlla se un Serial o un Alias è presente nella Ignore List**  
   
 Esempio:  
   
@@ -1159,6 +1351,9 @@ if InIgnoreList("mount"):
 Sintassi del comando:  
   
 **Boolean Innocent(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
   
@@ -1176,6 +1371,9 @@ Sintassi del comando:
   
 **Boolean InParty(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se il mobile è presente in Party**  
@@ -1191,6 +1389,10 @@ if InParty("friend"):
 Sintassi del comando:  
   
 **Boolean InRange(System.Object, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* distance: Distance.  
   
 Descrizione:  
   
@@ -1224,6 +1426,9 @@ Sintassi del comando:
   
 **Boolean Invulnerable(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta  se la notorietà del mobile è Invulnerable**  
@@ -1255,6 +1460,9 @@ if Luck() < 800:
 Sintassi del comando:  
   
 **Int32 Mana(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -1288,6 +1496,9 @@ Sintassi del comando:
   
 **Int32 MaxHits(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Risulta se gli HP del mobile sono al massimo**  
@@ -1304,6 +1515,9 @@ Sintassi del comando:
   
 **Int32 MaxMana(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Risulta se il mana del mobile è al massimo**  
@@ -1319,6 +1533,9 @@ mana = MaxMana("self")
 Sintassi del comando:  
   
 **Int32 MaxStam(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -1352,6 +1569,9 @@ Sintassi del comando:
   
 **Boolean Mounted(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se il mobile è montato**  
@@ -1367,6 +1587,13 @@ if Mounted("self"):
 Sintassi del comando:  
   
 **Void MoveItem(System.Object, System.Object, Int32, Int32, Int32)**  
+  
+#### Parameters  
+* item: An entity serial in integer or hex format, or an alias string such as "self".  
+* destination: An entity serial in integer or hex format, or an alias string such as "self".  
+* amount: Integer representing an amount, ie 10. (Optional)  
+* x: X Coordinate. (Optional)  
+* y: Y Coordinate. (Optional)  
   
 Descrizione:  
   
@@ -1384,6 +1611,13 @@ Sintassi del comando:
   
 **Void MoveItemOffset(System.Object, Int32, Int32, Int32, Int32)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* xoffset: X Coordinate offset.  
+* yoffset: Y Coordinate offset.  
+* zoffset: Z Coordinate offset.  
+* amount: Integer representing an amount, ie 10. (Optional)  
+  
 Descrizione:  
   
 **Muovi un alias/seriale in una posizione x,y,z specifica attorno a te.  Se nessuna (o -1) quantità è specificata, verra spostata l'intero stock dell'oggetto**  
@@ -1399,6 +1633,16 @@ MoveItemOffset("trashitem", 0, 1, 0, -1")
 Sintassi del comando:  
   
 **Void MoveType(Int32, System.Object, System.Object, Int32, Int32, Int32, Int32, Int32)**  
+  
+#### Parameters  
+* id: ItemID / Graphic such as  0x3db.  
+* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self".  
+* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self".  
+* x: X Coordinate. (Optional)  
+* y: Y Coordinate. (Optional)  
+* z: Z Coordinate. (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
+* amount: Integer representing an amount, ie 10. (Optional)  
   
 Descrizione:  
   
@@ -1425,6 +1669,14 @@ Sintassi del comando:
   
 **Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
   
+#### Parameters  
+* id: ItemID / Graphic such as  0x3db.  
+* findlocation: An entity serial in integer or hex format, or an alias string such as "self".  
+* xoffset: X Coordinate offset.  
+* yoffset: Y Coordinate offset.  
+* zoffset: Z Coordinate offset.  
+* amount: Integer representing an amount, ie 10. (Optional)  
+  
 Descrizione:  
   
 **Muovi un seriale grafico in una posizione x,y,z specifica attorno a te.  Se nessuna (o -1) quantità è specificata, verra spostata l'intero stock dell'oggetto**  
@@ -1440,6 +1692,9 @@ MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)
 Sintassi del comando:  
   
 **Boolean Murderer(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
   
@@ -1457,6 +1712,9 @@ Sintassi del comando:
   
 **System.String Name(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Risulta il nome di un mobile**  
@@ -1472,6 +1730,9 @@ if Name("self") == "Shmoo":
 Sintassi del comando:  
   
 **Boolean Paralyzed(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
   
@@ -1489,6 +1750,9 @@ Sintassi del comando:
   
 **Boolean Poisoned(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se un mobile è poisoned**  
@@ -1504,6 +1768,9 @@ if Poisoned("self"):
 Sintassi del comando:  
   
 **Void RemoveFriend(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -1521,6 +1788,9 @@ Sintassi del comando:
   
 **Boolean SpecialMoveExists(System.String)**  
   
+#### Parameters  
+* name: Special move name.  
+  
 Descrizione:  
   
 **Risulta se una Special Ability è attivata**  
@@ -1536,6 +1806,9 @@ if SpecialMoveExists("Death Strike"):
 Sintassi del comando:  
   
 **Int32 Stam(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -1585,6 +1858,9 @@ Sintassi del comando:
   
 **Boolean War(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se in War**  
@@ -1617,6 +1893,9 @@ Sintassi del comando:
   
 **Int32 X(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Risulta le cordinate X di un oggetto (alias o seriale)**  
@@ -1632,6 +1911,9 @@ x = X("self")
 Sintassi del comando:  
   
 **Int32 Y(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -1649,6 +1931,9 @@ Sintassi del comando:
   
 **Boolean YellowHits(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
 **Risulta se il mobile ha YellowHits**  
@@ -1664,6 +1949,9 @@ if YellowHits("self"):
 Sintassi del comando:  
   
 **Int32 Z(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -1684,6 +1972,9 @@ y = Y("self")
 Sintassi del comando:  
   
 **Void CloseGump(Int32)**  
+  
+#### Parameters  
+* serial: An entity serial such as 0xf00ff00f.  
   
 Descrizione:  
   
@@ -1717,6 +2008,10 @@ Sintassi del comando:
   
 **Boolean InGump(UInt32, System.String)**  
   
+#### Parameters  
+* gumpid: An entity serial in integer or hex format, or an alias string such as "self".  
+* text: String value - See description for usage.  
+  
 Descrizione:  
   
 **Cerca un determinato testo in un Gump**  
@@ -1733,6 +2028,10 @@ Sintassi del comando:
   
 **Void ReplyGump(UInt32, Int32)**  
   
+#### Parameters  
+* gumpid: ItemID / Graphic such as  0x3db.  
+* buttonid: Gump button ID.  
+  
 Descrizione:  
   
 **Seleziona un opzione nel Gump, i parametri sono gumpID e buttonID**  
@@ -1748,6 +2047,10 @@ ReplyGump(0xff, 0)
 Sintassi del comando:  
   
 **Boolean WaitForGump(UInt32, Int32)**  
+  
+#### Parameters  
+* gumpid: ItemID / Graphic such as  0x3db. (Optional)  
+* timeout: Timeout specified in milliseconds. (Optional)  
   
 Descrizione:  
   
@@ -1821,6 +2124,9 @@ Sintassi del comando:
   
 **Void ClearList(System.String)**  
   
+#### Parameters  
+* listname: List name.  
+  
 Descrizione:  
   
 **Pulisci la lista desiderata**  
@@ -1836,6 +2142,9 @@ ClearList("list")
 Sintassi del comando:  
   
 **Void CreateList(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
   
 Descrizione:  
   
@@ -1853,6 +2162,9 @@ Sintassi del comando:
   
 **Int32[] GetList(System.String)**  
   
+#### Parameters  
+* listname: List name.  
+  
 Descrizione:  
   
 **Risulta la matrice di tutte le voci di una lista, da utilizzare con For, Loop, etc.**  
@@ -1868,6 +2180,10 @@ GetList("list")
 Sintassi del comando:  
   
 **Boolean InList(System.String, Int32)**  
+  
+#### Parameters  
+* listname: List name.  
+* value: Integer value - See description for usage.  
   
 Descrizione:  
   
@@ -1885,6 +2201,9 @@ Sintassi del comando:
   
 **Int32 List(System.String)**  
   
+#### Parameters  
+* listname: List name.  
+  
 Descrizione:  
   
 **Risulta il numero degli elementi presenti in una lista**  
@@ -1900,6 +2219,9 @@ if List("list") < 5:
 Sintassi del comando:  
   
 **Boolean ListExists(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
   
 Descrizione:  
   
@@ -1917,6 +2239,10 @@ Sintassi del comando:
   
 **Void PushList(System.String, Int32)**  
   
+#### Parameters  
+* listname: List name.  
+* value: Integer value - See description for usage.  
+  
 Descrizione:  
   
 **Inserisce un valore alla fine di una lista, crea la lista se non esiste**  
@@ -1932,6 +2258,9 @@ PushList("list", 1)
 Sintassi del comando:  
   
 **Void RemoveList(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
   
 Descrizione:  
   
@@ -1952,6 +2281,9 @@ RemoveList("list")
 Sintassi del comando:  
   
 **Void AllyMsg(System.String)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
   
 Descrizione:  
   
@@ -1985,9 +2317,12 @@ Sintassi del comando:
   
 **Void ChatMsg(System.String)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+  
 Descrizione:  
   
-**Sends a chat message.**  
+**Invia un messaggio in chat.**  
   
 Esempio:  
   
@@ -2000,6 +2335,9 @@ ChatMsg("Mary had a little lamb")
 Sintassi del comando:  
   
 **Void EmoteMsg(System.String)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
   
 Descrizione:  
   
@@ -2017,6 +2355,9 @@ Sintassi del comando:
   
 **Void GuildMsg(System.String)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+  
 Descrizione:  
   
 **Invia un messaggio nella Chat Guild**  
@@ -2032,6 +2373,11 @@ GuildMsg("alert")
 Sintassi del comando:  
   
 **Void HeadMsg(System.String, System.Object, Int32)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Descrizione:  
   
@@ -2049,6 +2395,10 @@ Sintassi del comando:
   
 **Void Msg(System.String, Int32)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+* hue: Item Hue or -1 for any. (Optional)  
+  
 Descrizione:  
   
 **Scrivi in game**  
@@ -2064,6 +2414,9 @@ Msg("hi")
 Sintassi del comando:  
   
 **Void PartyMsg(System.String)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
   
 Descrizione:  
   
@@ -2081,6 +2434,9 @@ Sintassi del comando:
   
 **Void PromptMsg(System.String)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+  
 Descrizione:  
   
 **Rispondi automaticamente alle domande di sistema (per esempio: "Enter a new rune name..")**  
@@ -2096,6 +2452,9 @@ PromptMsg("hello")
 Sintassi del comando:  
   
 **Boolean WaitForPrompt(Int32)**  
+  
+#### Parameters  
+* timeout: Timeout specified in milliseconds.  
   
 Descrizione:  
   
@@ -2113,6 +2472,9 @@ Sintassi del comando:
   
 **Void WhisperMsg(System.String)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+  
 Descrizione:  
   
 **Invia un messaggio Whisper**  
@@ -2128,6 +2490,9 @@ WhisperMsg("hi")
 Sintassi del comando:  
   
 **Void YellMsg(System.String)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
   
 Descrizione:  
   
@@ -2148,6 +2513,9 @@ YellMsg("hi")
 Sintassi del comando:  
   
 **Boolean Run(System.String)**  
+  
+#### Parameters  
+* direction: Direction, ie "West".  
   
 Descrizione:  
   
@@ -2197,6 +2565,9 @@ Sintassi del comando:
   
 **Void Turn(System.String)**  
   
+#### Parameters  
+* direction: Direction, ie "West".  
+  
 Descrizione:  
   
 **Girati nella direzione desiderata**  
@@ -2212,6 +2583,9 @@ Turn("east")
 Sintassi del comando:  
   
 **Boolean Walk(System.String)**  
+  
+#### Parameters  
+* direction: Direction, ie "West".  
   
 Descrizione:  
   
@@ -2249,6 +2623,9 @@ Sintassi del comando:
   
 **Void Info(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Descrizione:  
   
 **Ispeziona Oggetto (seriale o alias. Altrimenti apre un Target)**  
@@ -2264,6 +2641,9 @@ Info("self")
 Sintassi del comando:  
   
 **Void InvokeVirtue(System.String)**  
+  
+#### Parameters  
+* virtue: String value - See description for usage.  
   
 Descrizione:  
   
@@ -2281,6 +2661,10 @@ Sintassi del comando:
   
 **Void MessageBox(System.String, System.String)**  
   
+#### Parameters  
+* title: String value - See description for usage.  
+* body: String value - See description for usage.  
+  
 Descrizione:  
   
 **Fai apparire un Box di avviso con titolo, testo, e tasto ok**  
@@ -2297,6 +2681,9 @@ Sintassi del comando:
   
 **Void Pause(Int32)**  
   
+#### Parameters  
+* milliseconds: Timeout specified in milliseconds.  
+  
 Descrizione:  
   
 **Pausa. In millisecondi**  
@@ -2312,6 +2699,9 @@ Pause(1000)
 Sintassi del comando:  
   
 **Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Descrizione:  
   
@@ -2377,6 +2767,9 @@ Sintassi del comando:
   
 **Void SetQuietMode(Boolean)**  
   
+#### Parameters  
+* onoff: "on" or "off".  
+  
 Descrizione:  
   
 **Abilita/Disabilita la modalita Script Silenziosi (riduce la quantita di avvisi che gli script producono)**  
@@ -2392,6 +2785,10 @@ SetQuietMode(True)
 Sintassi del comando:  
   
 **Void SysMessage(System.String, Int32)**  
+  
+#### Parameters  
+* text: String value - See description for usage.  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Descrizione:  
   
@@ -2411,6 +2808,9 @@ SysMessage("Hello", 35)
 Sintassi del comando:  
   
 **Void WarMode(System.String)**  
+  
+#### Parameters  
+* onoff: "on" or "off". (Optional)  
   
 Descrizione:  
   
@@ -2432,6 +2832,10 @@ Sintassi del comando:
   
 **Boolean Property(System.Object, System.String)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* value: String value - See description for usage.  
+  
 Descrizione:  
   
 **Risulta se la propietà desiderata è presente in un oggetto (alias)**  
@@ -2448,6 +2852,11 @@ Sintassi del comando:
   
 **T PropertyValue[T](System.Object, System.String, Int32)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* property: String value - See description for usage.  
+* argument: Integer value - See description for usage. (Optional)  
+  
 Descrizione:  
   
 **Risulta il valore della proprietà desiderata. Indice argomento opzionale (int, str).**  
@@ -2463,6 +2872,10 @@ val = PropertyValue[int]("backpack", "Contents")
 Sintassi del comando:  
   
 **Boolean WaitForProperties(System.Object, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* timeout: Timeout specified in milliseconds.  
   
 Descrizione:  
   
@@ -2484,6 +2897,9 @@ Sintassi del comando:
   
 **Void PlayMacro(System.String)**  
   
+#### Parameters  
+* name: Macro name.  
+  
 Descrizione:  
   
 **Avvia lo Script desiderato**  
@@ -2502,7 +2918,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Ripeti la Script corrente**  
+**Ripeti lo Script corrente**  
   
 Esempio:  
   
@@ -2536,6 +2952,10 @@ Sintassi del comando:
   
 **Void SetSkill(System.String, System.String)**  
   
+#### Parameters  
+* skill: Skill name.  
+* status: Lock Status - "up", "down", or "locked".  
+  
 Descrizione:  
   
 **Imposta lo stato di una Skill (locked, up, down)**  
@@ -2551,6 +2971,9 @@ SetSkill("hiding", "locked")
 Sintassi del comando:  
   
 **Double Skill(System.String)**  
+  
+#### Parameters  
+* name: Skill name.  
   
 Descrizione:  
   
@@ -2568,6 +2991,9 @@ Sintassi del comando:
   
 **System.String SkillState(System.String)**  
   
+#### Parameters  
+* name: Skill name.  
+  
 Descrizione:  
   
 **Risulta lo stato di una Skill (locked, up, down)**  
@@ -2583,6 +3009,9 @@ if SkillState("hiding') == "locked":
 Sintassi del comando:  
   
 **Void UseSkill(System.String)**  
+  
+#### Parameters  
+* skill: Skill name.  
   
 Descrizione:  
   
@@ -2604,6 +3033,9 @@ Sintassi del comando:
   
 **Void Cast(System.String)**  
   
+#### Parameters  
+* name: Spell name.  
+  
 Descrizione:  
   
 **Casta una Spell su di un alias**  
@@ -2619,6 +3051,10 @@ Cast("Recall", "runebook")
 Sintassi del comando:  
   
 **Boolean Cast(System.String, System.Object)**  
+  
+#### Parameters  
+* name: Spell name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
   
@@ -2658,7 +3094,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Pulisti in Target accodato corrente**  
+**Pulisti la Coda Target quando la Coda Target è abilitata**  
   
 Esempio:  
   
@@ -2720,9 +3156,12 @@ Sintassi del comando:
   
 **Void SetEnemy(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
-**Sets the enemy to the given serial/alias.**  
+**Imposta come Enemy un Serial o un Alias**  
   
 Esempio:  
   
@@ -2736,9 +3175,12 @@ Sintassi del comando:
   
 **Void SetFriend(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
-**Sets the friend to the given serial/alias.**  
+**Imposta come Friend un Serial o un Alias**  
   
 Esempio:  
   
@@ -2752,9 +3194,12 @@ Sintassi del comando:
   
 **Void SetLastTarget(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Descrizione:  
   
-**Sets the last target to the given serial/alias.**  
+**Imposta come Last Target un Serial o un Alias**  
   
 Esempio:  
   
@@ -2767,6 +3212,11 @@ SetLastTarget("mount")
 Sintassi del comando:  
   
 **Void Target(System.Object, Boolean, Boolean)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* checkrange: Not specified - See description for usage. (Optional)  
+* usequeue: Not specified - See description for usage. (Optional)  
   
 Descrizione:  
   
@@ -2784,6 +3234,9 @@ Sintassi del comando:
   
 **Boolean TargetExists(System.String)**  
   
+#### Parameters  
+* targetexiststype: Target type - "harmful", "beneficial", or "neutral". (Optional)  
+  
 Descrizione:  
   
 **Risulta se il Target è aperto. E' possibile specificare il tipo di target, se 'Any', 'Beneficial', 'Harmful' o 'Neutral'**  
@@ -2799,6 +3252,11 @@ if TargetExists("Harmful"):
 Sintassi del comando:  
   
 **Void TargetGround(System.Object, Int32, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* hue: Item Hue or -1 for any. (Optional)  
+* range: Range, ie 10. (Optional)  
   
 Descrizione:  
   
@@ -2816,6 +3274,11 @@ Sintassi del comando:
   
 **Void TargetTileRelative(System.Object, Int32, Boolean)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* distance: Not specified - See description for usage.  
+* reverse: Not specified - See description for usage. (Optional)  
+  
 Descrizione:  
   
 **Targetta un tile ad una distanza desiderata, relativa ad un alias o seriale. Boolean opzionale per modalità inversa.**  
@@ -2831,6 +3294,11 @@ TargetTileRelative("self", 1, False)
 Sintassi del comando:  
   
 **Void TargetType(System.Object, Int32, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* hue: Item Hue or -1 for any. (Optional)  
+* range: Range, ie 10. (Optional)  
   
 Descrizione:  
   
@@ -2848,6 +3316,9 @@ Sintassi del comando:
   
 **Boolean WaitForTarget(Int32)**  
   
+#### Parameters  
+* timeout: Timeout specified in milliseconds. (Optional)  
+  
 Descrizione:  
   
 **Attendi finche un Target aperto è disponibile (se non specificato, è a 5000)**  
@@ -2864,9 +3335,12 @@ Sintassi del comando:
   
 **Boolean WaitForTargetOrFizzle(Int32)**  
   
+#### Parameters  
+* timeout: Timeout specified in milliseconds.  
+  
 Descrizione:  
   
-**Waits the specified timeout for target cursor whilst returning false if the spell is fizzled / uncastable beforehand.**  
+**Attende un ammontare di tempo specifico che il Target si apra, interrompendo l'attesa in caso di flizz / impossibilità di cast.**  
   
 Esempio:  
   
@@ -2900,6 +3374,9 @@ Sintassi del comando:
   
 **Void CreateTimer(System.String)**  
   
+#### Parameters  
+* name: Timer name.  
+  
 Descrizione:  
   
 **Crea un timer**  
@@ -2915,6 +3392,9 @@ CreateTimer("shmoo")
 Sintassi del comando:  
   
 **Void RemoveTimer(System.String)**  
+  
+#### Parameters  
+* name: Timer name.  
   
 Descrizione:  
   
@@ -2932,6 +3412,10 @@ Sintassi del comando:
   
 **Void SetTimer(System.String, Int32)**  
   
+#### Parameters  
+* name: An entity serial in integer or hex format, or an alias string such as "self".  
+* milliseconds: Integer value - See description for usage. (Optional)  
+  
 Descrizione:  
   
 **Imposta il valore di un timer (millisecondi)**  
@@ -2947,6 +3431,9 @@ SetTimer("shmoo", 0)
 Sintassi del comando:  
   
 **Int64 Timer(System.String)**  
+  
+#### Parameters  
+* name: Timer name.  
   
 Descrizione:  
   
@@ -2964,6 +3451,9 @@ Sintassi del comando:
   
 **Boolean TimerExists(System.String)**  
   
+#### Parameters  
+* name: Timer name.  
+  
 Descrizione:  
   
 **Ritorna se un timer esiste**  
@@ -2979,6 +3469,9 @@ if TimerExists("shmoo"):
 Sintassi del comando:  
   
 **Void TimerMsg(System.String)**  
+  
+#### Parameters  
+* name: Timer name.  
   
 Descrizione:  
   

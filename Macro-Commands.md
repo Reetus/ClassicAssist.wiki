@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/21/2020 1:01:11 PM  
-Version: 0.2.84.154  
+Generated on 5/22/2020 2:21:19 PM  
+Version: 0.2.85.155  
   
 ## Abilities  
 ### ClearAbility  
@@ -41,6 +41,9 @@ Method Signature:
   
 **Boolean Flying(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if mobile is currently flying.**  
@@ -73,6 +76,10 @@ Method Signature:
   
 **Void SetAbility(System.String, System.String)**  
   
+#### Parameters  
+* ability: The name of the ability, "primary", "secondary", "stun" or "disarm".  
+* onoff: "on" or "off". (Optional)  
+  
 Description:  
   
 **Set weapon ability, parameter "primary" / "secondary".**  
@@ -92,6 +99,9 @@ SetAbility("primary")
 Method Signature:  
   
 **Void Attack(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -125,6 +135,9 @@ Method Signature:
   
 **Void ClearHands(System.String)**  
   
+#### Parameters  
+* hand: Hand - "left", "right", or "both". (Optional)  
+  
 Description:  
   
 **Clear hands, "left", "right", or "both"**  
@@ -157,6 +170,9 @@ Method Signature:
   
 **Void ClickObject(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Single click object (parameter can be serial or alias).**  
@@ -173,6 +189,9 @@ Method Signature:
   
 **Int32 Contents(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns the item count for given container.**  
@@ -187,7 +206,11 @@ if Contents("backpack") > 120:
   
 Method Signature:  
   
-**Void ContextMenu(Int32, Int32)**  
+**Void ContextMenu(System.Object, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* entry: Context menu entry index number.  
   
 Description:  
   
@@ -204,6 +227,10 @@ ContextMenu(0x00aabbcc, 1)
 Method Signature:  
   
 **Void EquipItem(System.Object, System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
   
 Description:  
   
@@ -237,6 +264,10 @@ Method Signature:
   
 **Void EquipType(Int32, System.Object)**  
   
+#### Parameters  
+* id: ItemID / Graphic such as  0x3db.  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+  
 Description:  
   
 **Equip a specific type into a given layer. Use object inspector to determine layer value.**  
@@ -252,6 +283,12 @@ EquipType(0xff, "TwoHanded")
 Method Signature:  
   
 **Void Feed(System.Object, Int32, Int32, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* graphic: ItemID / Graphic such as  0x3db.  
+* amount: Integer representing an amount, ie 10. (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Description:  
   
@@ -269,6 +306,10 @@ Method Signature:
   
 **Boolean FindLayer(System.Object, System.Object)**  
   
+#### Parameters  
+* layer: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: String representing a layer, such as "OneHanded" or "Talisman" etc. (Optional)  
+  
 Description:  
   
 **Returns true and updates found alias if an item exists in the specified layer, option serial/alias for mobile to check.**  
@@ -284,6 +325,10 @@ if FindLayer("OneHanded"):
 Method Signature:  
   
 **Boolean InRegion(System.String, System.Object)**  
+  
+#### Parameters  
+* attribute: String value - See description for usage.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -317,6 +362,10 @@ Method Signature:
   
 **Void Rename(System.Object, System.String)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* name: String representing a name, ie "Snoopy".  
+  
 Description:  
   
 **Sends rename request.**  
@@ -332,6 +381,9 @@ Rename("mount", "Snoopy")
 Method Signature:  
   
 **Void ShowNames(System.String)**  
+  
+#### Parameters  
+* showtype: Show type - "mobiles" or "corpses".  
   
 Description:  
   
@@ -365,6 +417,10 @@ Method Signature:
   
 **Void UseObject(System.Object, Boolean)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* skipqueue: Not specified - See description for usage. (Optional)  
+  
 Description:  
   
 **Sends use (doubleclick) request for given object (parameter can be serial or alias).**  
@@ -380,6 +436,10 @@ UseObject("mount")
 Method Signature:  
   
 **Boolean UseOnce(Int32, Int32)**  
+  
+#### Parameters  
+* graphic: ItemID / Graphic such as  0x3db.  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Description:  
   
@@ -397,6 +457,11 @@ Method Signature:
   
 **Void UseType(System.Object, Int32, System.Object)**  
   
+#### Parameters  
+* type: An entity serial in integer or hex format, or an alias string such as "self".  
+* hue: Item Hue or -1 for any. (Optional)  
+* container: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Sends use (doubleclick) request for given type, optional parameters of hue and container object (defaults to player backpack) (parameters can be serial or alias).**  
@@ -413,6 +478,10 @@ Method Signature:
   
 **Boolean WaitForContents(System.Object, Int32)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* timeout: Timeout specified in milliseconds. (Optional)  
+  
 Description:  
   
 **Wait for container contents for given container.**  
@@ -428,6 +497,11 @@ WaitForContents("backpack", 5000)
 Method Signature:  
   
 **Boolean WaitForContext(System.Object, Int32, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* entry: Context menu entry index number.  
+* timeout: Timeout specified in milliseconds.  
   
 Description:  
   
@@ -449,6 +523,9 @@ Method Signature:
   
 **Int32 Counter(System.String)**  
   
+#### Parameters  
+* name: Agent entry name.  
+  
 Description:  
   
 **Returns the count of the given counter agent.**  
@@ -464,6 +541,9 @@ Counter("bm")
 Method Signature:  
   
 **Void Dress(System.String)**  
+  
+#### Parameters  
+* name: Agent entry name. (Optional)  
   
 Description:  
   
@@ -513,6 +593,11 @@ Method Signature:
   
 **Void Organizer(System.String, System.Object, System.Object)**  
   
+#### Parameters  
+* name: Agent entry name.  
+* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Executes the named Organizer agent.**  
@@ -545,6 +630,9 @@ Method Signature:
   
 **Void SetAutolootContainer(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Sets the container for the Autoloot agent to put items into...**  
@@ -560,6 +648,9 @@ SetAutolootContainer("backpack")
 Method Signature:  
   
 **Void Undress(System.String)**  
+  
+#### Parameters  
+* name: Agent entry name.  
   
 Description:  
   
@@ -581,6 +672,9 @@ Method Signature:
   
 **Boolean FindAlias(System.String)**  
   
+#### Parameters  
+* aliasname: Alias name.  
+  
 Description:  
   
 **Returns true if alias serial can be found on screen, false if not.**  
@@ -596,6 +690,9 @@ if FindAlias("mount"):
 Method Signature:  
   
 **Int32 GetAlias(System.String)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
   
 Description:  
   
@@ -613,6 +710,9 @@ Method Signature:
   
 **Void PromptAlias(System.String)**  
   
+#### Parameters  
+* aliasname: Alias name.  
+  
 Description:  
   
 **Prompt with an in-game target cursor to supply value for given alias name.**  
@@ -628,6 +728,10 @@ PromptAlias("mount")
 Method Signature:  
   
 **Void SetAlias(System.String, System.Object)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -645,6 +749,10 @@ Method Signature:
   
 **Void SetMacroAlias(System.String, System.Object)**  
   
+#### Parameters  
+* aliasname: Alias name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Sets the value of the given alias name, alias is valid only in the current macro.**  
@@ -660,6 +768,9 @@ SetMacroAlias("mount", 0x40000001")
 Method Signature:  
   
 **Void UnsetAlias(System.String)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
   
 Description:  
   
@@ -681,6 +792,9 @@ Method Signature:
   
 **Void AddFriend(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Adds a mobile to friends list, will display target cursor if no serial/alias supplied.**  
@@ -697,6 +811,9 @@ Method Signature:
   
 **Boolean Ally(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if the mobile's notoriety is Ally**  
@@ -712,6 +829,9 @@ if Criminal("mount"):
 Method Signature:  
   
 **Boolean BuffExists(System.String)**  
+  
+#### Parameters  
+* name: Buff name.  
   
 Description:  
   
@@ -745,6 +865,11 @@ Method Signature:
   
 **Int32 CountType(Int32, System.Object, Int32)**  
   
+#### Parameters  
+* graphic: ItemID / Graphic such as  0x3db.  
+* source: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
+  
 Description:  
   
 **Amount comparison of item type inside a container.**  
@@ -760,6 +885,11 @@ CountType(0xff, "backpack")
 Method Signature:  
   
 **Int32 CountTypeGround(Int32, Int32, Int32)**  
+  
+#### Parameters  
+* graphic: ItemID / Graphic such as  0x3db.  
+* hue: Item Hue or -1 for any. (Optional)  
+* range: Range, ie 10. (Optional)  
   
 Description:  
   
@@ -777,6 +907,9 @@ Method Signature:
   
 **Boolean Criminal(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if the mobile's notoriety is Criminal**  
@@ -792,6 +925,9 @@ if Criminal("mount"):
 Method Signature:  
   
 **Boolean Dead(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -825,6 +961,9 @@ Method Signature:
   
 **Int32 DiffHits(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Returns the given mobiles difference between max and current hits, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
@@ -857,6 +996,9 @@ Method Signature:
   
 **System.String DirectionTo(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns the Direction the entity is in relative to the player.**  
@@ -872,6 +1014,9 @@ Run(DirectionTo("enemy"))
 Method Signature:  
   
 **Int32 Distance(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -889,6 +1034,9 @@ Method Signature:
   
 **Boolean Enemy(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if the mobile's notoriety is Enemy**  
@@ -904,6 +1052,10 @@ if Criminal("mount"):
 Method Signature:  
   
 **Boolean EquipWand(System.String, Int32)**  
+  
+#### Parameters  
+* wandname: Wand name.  
+* minimumcharges: Integer value - See description for usage. (Optional)  
   
 Description:  
   
@@ -927,6 +1079,11 @@ Method Signature:
   
 **Boolean FindObject(System.Object, Int32, System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* range: Range, ie 10. (Optional)  
+* findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Searches for entity by serial and sets found alias, defaults to ground if no source given.**  
@@ -949,6 +1106,12 @@ FindObject("weapon", -1, "backpack")
 Method Signature:  
   
 **Boolean FindType(Int32, Int32, System.Object, Int32)**  
+  
+#### Parameters  
+* graphic: ItemID / Graphic such as  0x3db.  
+* range: Range, ie 10. (Optional)  
+* findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Description:  
   
@@ -982,6 +1145,11 @@ for i in GetList("food"):
 Method Signature:  
   
 **Boolean FindWand(System.String, System.Object, Int32)**  
+  
+#### Parameters  
+* wandname: Wand name.  
+* containersource: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* minimumcharges: Integer value - See description for usage. (Optional)  
   
 Description:  
   
@@ -1031,6 +1199,9 @@ Method Signature:
   
 **Int32 Graphic(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Returns Item ID of given object (parameter can be serial or alias).**  
@@ -1046,6 +1217,9 @@ Graphic("mount")
 Method Signature:  
   
 **Boolean Gray(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -1063,6 +1237,9 @@ Method Signature:
   
 **Boolean Hidden(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Returns true if given mobile is hidden, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
@@ -1078,6 +1255,9 @@ if Hidden("self"):
 Method Signature:  
   
 **Int32 Hits(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -1095,6 +1275,9 @@ Method Signature:
   
 **Int32 Hue(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Returns Hue of given object (parameter can be serial or alias).**  
@@ -1110,6 +1293,9 @@ if Hue("mount") == 0:
 Method Signature:  
   
 **Void IgnoreObject(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -1127,6 +1313,9 @@ Method Signature:
   
 **Boolean InFriendList(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if supplied mobile exists in the friends list.**  
@@ -1142,6 +1331,9 @@ if InFriendList("last"):
 Method Signature:  
   
 **Boolean InIgnoreList(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -1159,6 +1351,9 @@ Method Signature:
   
 **Boolean Innocent(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if the mobile's notoriety is Innocent**  
@@ -1175,6 +1370,9 @@ Method Signature:
   
 **Boolean InParty(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Return the true if the given serial/alias is in party with you.**  
@@ -1190,6 +1388,10 @@ if InParty("friend"):
 Method Signature:  
   
 **Boolean InRange(System.Object, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* distance: Distance.  
   
 Description:  
   
@@ -1223,6 +1425,9 @@ Method Signature:
   
 **Boolean Invulnerable(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if the mobile's notoriety is Invulnerable**  
@@ -1254,6 +1459,9 @@ if Luck() < 800:
 Method Signature:  
   
 **Int32 Mana(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -1287,6 +1495,9 @@ Method Signature:
   
 **Int32 MaxHits(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Returns the given mobiles max hitpoints, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
@@ -1303,6 +1514,9 @@ Method Signature:
   
 **Int32 MaxMana(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Returns the given mobiles max mana, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
@@ -1318,6 +1532,9 @@ mana = MaxMana("self")
 Method Signature:  
   
 **Int32 MaxStam(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -1351,6 +1568,9 @@ Method Signature:
   
 **Boolean Mounted(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if the specified mobile is mounted.**  
@@ -1366,6 +1586,13 @@ if Mounted("self"):
 Method Signature:  
   
 **Void MoveItem(System.Object, System.Object, Int32, Int32, Int32)**  
+  
+#### Parameters  
+* item: An entity serial in integer or hex format, or an alias string such as "self".  
+* destination: An entity serial in integer or hex format, or an alias string such as "self".  
+* amount: Integer representing an amount, ie 10. (Optional)  
+* x: X Coordinate. (Optional)  
+* y: Y Coordinate. (Optional)  
   
 Description:  
   
@@ -1383,6 +1610,13 @@ Method Signature:
   
 **Void MoveItemOffset(System.Object, Int32, Int32, Int32, Int32)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* xoffset: X Coordinate offset.  
+* yoffset: Y Coordinate offset.  
+* zoffset: Z Coordinate offset.  
+* amount: Integer representing an amount, ie 10. (Optional)  
+  
 Description:  
   
 **Move the given serial/alias to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
@@ -1398,6 +1632,16 @@ MoveItemOffset("trashitem", 0, 1, 0, -1")
 Method Signature:  
   
 **Void MoveType(Int32, System.Object, System.Object, Int32, Int32, Int32, Int32, Int32)**  
+  
+#### Parameters  
+* id: ItemID / Graphic such as  0x3db.  
+* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self".  
+* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self".  
+* x: X Coordinate. (Optional)  
+* y: Y Coordinate. (Optional)  
+* z: Z Coordinate. (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
+* amount: Integer representing an amount, ie 10. (Optional)  
   
 Description:  
   
@@ -1424,6 +1668,14 @@ Method Signature:
   
 **Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
   
+#### Parameters  
+* id: ItemID / Graphic such as  0x3db.  
+* findlocation: An entity serial in integer or hex format, or an alias string such as "self".  
+* xoffset: X Coordinate offset.  
+* yoffset: Y Coordinate offset.  
+* zoffset: Z Coordinate offset.  
+* amount: Integer representing an amount, ie 10. (Optional)  
+  
 Description:  
   
 **Move the given type from the specified source container to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
@@ -1439,6 +1691,9 @@ MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)
 Method Signature:  
   
 **Boolean Murderer(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -1456,6 +1711,9 @@ Method Signature:
   
 **System.String Name(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Return the name of the given mobile.**  
@@ -1471,6 +1729,9 @@ if Name("self") == "Shmoo":
 Method Signature:  
   
 **Boolean Paralyzed(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -1488,6 +1749,9 @@ Method Signature:
   
 **Boolean Poisoned(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if the specified mobile is poisoned.**  
@@ -1503,6 +1767,9 @@ if Poisoned("self"):
 Method Signature:  
   
 **Void RemoveFriend(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -1520,6 +1787,9 @@ Method Signature:
   
 **Boolean SpecialMoveExists(System.String)**  
   
+#### Parameters  
+* name: Special move name.  
+  
 Description:  
   
 **Check for a specific special move**  
@@ -1535,6 +1805,9 @@ if SpecialMoveExists("Death Strike"):
 Method Signature:  
   
 **Int32 Stam(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -1584,6 +1857,9 @@ Method Signature:
   
 **Boolean War(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Checks whether a mobile is in war mode.**  
@@ -1616,6 +1892,9 @@ Method Signature:
   
 **Int32 X(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Returns X coordinate of given object (parameter can be serial or alias).**  
@@ -1631,6 +1910,9 @@ x = X("self")
 Method Signature:  
   
 **Int32 Y(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -1648,6 +1930,9 @@ Method Signature:
   
 **Boolean YellowHits(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Returns true if the specified mobile is yellowhits.**  
@@ -1663,6 +1948,9 @@ if YellowHits("self"):
 Method Signature:  
   
 **Int32 Z(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -1683,6 +1971,9 @@ y = Y("self")
 Method Signature:  
   
 **Void CloseGump(Int32)**  
+  
+#### Parameters  
+* serial: An entity serial such as 0xf00ff00f.  
   
 Description:  
   
@@ -1716,6 +2007,10 @@ Method Signature:
   
 **Boolean InGump(UInt32, System.String)**  
   
+#### Parameters  
+* gumpid: An entity serial in integer or hex format, or an alias string such as "self".  
+* text: String value - See description for usage.  
+  
 Description:  
   
 **Check for a text in gump.**  
@@ -1732,6 +2027,10 @@ Method Signature:
   
 **Void ReplyGump(UInt32, Int32)**  
   
+#### Parameters  
+* gumpid: ItemID / Graphic such as  0x3db.  
+* buttonid: Gump button ID.  
+  
 Description:  
   
 **Sends a button reply to server gump, parameters are gumpID and buttonID.**  
@@ -1747,6 +2046,10 @@ ReplyGump(0xff, 0)
 Method Signature:  
   
 **Boolean WaitForGump(UInt32, Int32)**  
+  
+#### Parameters  
+* gumpid: ItemID / Graphic such as  0x3db. (Optional)  
+* timeout: Timeout specified in milliseconds. (Optional)  
   
 Description:  
   
@@ -1820,6 +2123,9 @@ Method Signature:
   
 **Void ClearList(System.String)**  
   
+#### Parameters  
+* listname: List name.  
+  
 Description:  
   
 **Clear a list by name.**  
@@ -1835,6 +2141,9 @@ ClearList("list")
 Method Signature:  
   
 **Void CreateList(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
   
 Description:  
   
@@ -1852,6 +2161,9 @@ Method Signature:
   
 **Int32[] GetList(System.String)**  
   
+#### Parameters  
+* listname: List name.  
+  
 Description:  
   
 **Returns array of all entries in the list, for use with for loop etc.**  
@@ -1867,6 +2179,10 @@ GetList("list")
 Method Signature:  
   
 **Boolean InList(System.String, Int32)**  
+  
+#### Parameters  
+* listname: List name.  
+* value: Integer value - See description for usage.  
   
 Description:  
   
@@ -1884,6 +2200,9 @@ Method Signature:
   
 **Int32 List(System.String)**  
   
+#### Parameters  
+* listname: List name.  
+  
 Description:  
   
 **Returns the number of entries in the list.**  
@@ -1899,6 +2218,9 @@ if List("list") < 5:
 Method Signature:  
   
 **Boolean ListExists(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
   
 Description:  
   
@@ -1916,6 +2238,10 @@ Method Signature:
   
 **Void PushList(System.String, Int32)**  
   
+#### Parameters  
+* listname: List name.  
+* value: Integer value - See description for usage.  
+  
 Description:  
   
 **Pushes a value to the end of the list, will create list if it doesn't exist.**  
@@ -1931,6 +2257,9 @@ PushList("list", 1)
 Method Signature:  
   
 **Void RemoveList(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
   
 Description:  
   
@@ -1951,6 +2280,9 @@ RemoveList("list")
 Method Signature:  
   
 **Void PlayMacro(System.String)**  
+  
+#### Parameters  
+* name: Macro name.  
   
 Description:  
   
@@ -2020,6 +2352,9 @@ Method Signature:
   
 **Void Info(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
 Description:  
   
 **Show object inspector for supplied serial / alias, will prompt for target if no parameter given.**  
@@ -2035,6 +2370,9 @@ Info("self")
 Method Signature:  
   
 **Void InvokeVirtue(System.String)**  
+  
+#### Parameters  
+* virtue: String value - See description for usage.  
   
 Description:  
   
@@ -2052,6 +2390,10 @@ Method Signature:
   
 **Void MessageBox(System.String, System.String)**  
   
+#### Parameters  
+* title: String value - See description for usage.  
+* body: String value - See description for usage.  
+  
 Description:  
   
 **Show a simple message box with a custom title and body.**  
@@ -2068,6 +2410,9 @@ Method Signature:
   
 **Void Pause(Int32)**  
   
+#### Parameters  
+* milliseconds: Timeout specified in milliseconds.  
+  
 Description:  
   
 **Pauses execution for the given amount in milliseconds.**  
@@ -2083,6 +2428,9 @@ Pause(1000)
 Method Signature:  
   
 **Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Description:  
   
@@ -2148,6 +2496,9 @@ Method Signature:
   
 **Void SetQuietMode(Boolean)**  
   
+#### Parameters  
+* onoff: "on" or "off".  
+  
 Description:  
   
 **Set quiet mode True/False, True reduces the number of messages macro commands emit.**  
@@ -2163,6 +2514,10 @@ SetQuietMode(True)
 Method Signature:  
   
 **Void SysMessage(System.String, Int32)**  
+  
+#### Parameters  
+* text: String value - See description for usage.  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Description:  
   
@@ -2183,6 +2538,9 @@ Method Signature:
   
 **Void WarMode(System.String)**  
   
+#### Parameters  
+* onoff: "on" or "off". (Optional)  
+  
 Description:  
   
 **Sets war mode status, parameter on, off, or toggle, defaults to toggle if no parameter given.**  
@@ -2202,6 +2560,9 @@ WarMode("on")
 Method Signature:  
   
 **Void AllyMsg(System.String)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
   
 Description:  
   
@@ -2235,6 +2596,9 @@ Method Signature:
   
 **Void ChatMsg(System.String)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+  
 Description:  
   
 **Sends a chat message.**  
@@ -2250,6 +2614,9 @@ ChatMsg("Mary had a little lamb")
 Method Signature:  
   
 **Void EmoteMsg(System.String)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
   
 Description:  
   
@@ -2267,6 +2634,9 @@ Method Signature:
   
 **Void GuildMsg(System.String)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+  
 Description:  
   
 **Sends given message to guild chat.**  
@@ -2282,6 +2652,11 @@ GuildMsg("alert")
 Method Signature:  
   
 **Void HeadMsg(System.String, System.Object, Int32)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Description:  
   
@@ -2299,6 +2674,10 @@ Method Signature:
   
 **Void Msg(System.String, Int32)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+* hue: Item Hue or -1 for any. (Optional)  
+  
 Description:  
   
 **Speaks the given message, Optional hue**  
@@ -2314,6 +2693,9 @@ Msg("hi")
 Method Signature:  
   
 **Void PartyMsg(System.String)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
   
 Description:  
   
@@ -2331,6 +2713,9 @@ Method Signature:
   
 **Void PromptMsg(System.String)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+  
 Description:  
   
 **Sends the specified message as a prompt response**  
@@ -2346,6 +2731,9 @@ PromptMsg("hello")
 Method Signature:  
   
 **Boolean WaitForPrompt(Int32)**  
+  
+#### Parameters  
+* timeout: Timeout specified in milliseconds.  
   
 Description:  
   
@@ -2363,6 +2751,9 @@ Method Signature:
   
 **Void WhisperMsg(System.String)**  
   
+#### Parameters  
+* message: String value - See description for usage.  
+  
 Description:  
   
 **Whispers the given message**  
@@ -2378,6 +2769,9 @@ WhisperMsg("hi")
 Method Signature:  
   
 **Void YellMsg(System.String)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
   
 Description:  
   
@@ -2398,6 +2792,9 @@ YellMsg("hi")
 Method Signature:  
   
 **Boolean Run(System.String)**  
+  
+#### Parameters  
+* direction: Direction, ie "West".  
   
 Description:  
   
@@ -2447,6 +2844,9 @@ Method Signature:
   
 **Void Turn(System.String)**  
   
+#### Parameters  
+* direction: Direction, ie "West".  
+  
 Description:  
   
 **Turn in the given direction.**  
@@ -2462,6 +2862,9 @@ Turn("east")
 Method Signature:  
   
 **Boolean Walk(System.String)**  
+  
+#### Parameters  
+* direction: Direction, ie "West".  
   
 Description:  
   
@@ -2483,6 +2886,10 @@ Method Signature:
   
 **Boolean Property(System.Object, System.String)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* value: String value - See description for usage.  
+  
 Description:  
   
 **Returns true if the given text appears in the items item properties.**  
@@ -2499,6 +2906,11 @@ Method Signature:
   
 **T PropertyValue[T](System.Object, System.String, Int32)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* property: String value - See description for usage.  
+* argument: Integer value - See description for usage. (Optional)  
+  
 Description:  
   
 **Returns the argument value of the given property name. Optional argument index.**  
@@ -2514,6 +2926,10 @@ val = PropertyValue[int]("backpack", "Contents")
 Method Signature:  
   
 **Boolean WaitForProperties(System.Object, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* timeout: Timeout specified in milliseconds.  
   
 Description:  
   
@@ -2535,6 +2951,10 @@ Method Signature:
   
 **Void SetSkill(System.String, System.String)**  
   
+#### Parameters  
+* skill: Skill name.  
+* status: Lock Status - "up", "down", or "locked".  
+  
 Description:  
   
 **Sets the lock state of the given skill, up, down or locked.**  
@@ -2550,6 +2970,9 @@ SetSkill("hiding", "locked")
 Method Signature:  
   
 **Double Skill(System.String)**  
+  
+#### Parameters  
+* name: Skill name.  
   
 Description:  
   
@@ -2567,6 +2990,9 @@ Method Signature:
   
 **System.String SkillState(System.String)**  
   
+#### Parameters  
+* name: Skill name.  
+  
 Description:  
   
 **Returns the lock status of the given skill, up, down, or locked.**  
@@ -2582,6 +3008,9 @@ if SkillState("hiding') == "locked":
 Method Signature:  
   
 **Void UseSkill(System.String)**  
+  
+#### Parameters  
+* skill: Skill name.  
   
 Description:  
   
@@ -2603,6 +3032,9 @@ Method Signature:
   
 **Void Cast(System.String)**  
   
+#### Parameters  
+* name: Spell name.  
+  
 Description:  
   
 **Cast the given named spell and automatically target given object.**  
@@ -2618,6 +3050,10 @@ Cast("Recall", "runebook")
 Method Signature:  
   
 **Boolean Cast(System.String, System.Object)**  
+  
+#### Parameters  
+* name: Spell name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -2719,6 +3155,9 @@ Method Signature:
   
 **Void SetEnemy(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Sets the enemy to the given serial/alias.**  
@@ -2734,6 +3173,9 @@ SetEnemy("mount")
 Method Signature:  
   
 **Void SetFriend(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -2751,6 +3193,9 @@ Method Signature:
   
 **Void SetLastTarget(System.Object)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
 Description:  
   
 **Sets the last target to the given serial/alias.**  
@@ -2766,6 +3211,11 @@ SetLastTarget("mount")
 Method Signature:  
   
 **Void Target(System.Object, Boolean, Boolean)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* checkrange: Not specified - See description for usage. (Optional)  
+* usequeue: Not specified - See description for usage. (Optional)  
   
 Description:  
   
@@ -2783,6 +3233,9 @@ Method Signature:
   
 **Boolean TargetExists(System.String)**  
   
+#### Parameters  
+* targetexiststype: Target type - "harmful", "beneficial", or "neutral". (Optional)  
+  
 Description:  
   
 **Returns true if a target cursor is displayed and the notoriety matches the supplied value, defaults to 'Any', options are 'Any', 'Beneficial', 'Harmful' or 'Neutral'**  
@@ -2798,6 +3251,11 @@ if TargetExists("Harmful"):
 Method Signature:  
   
 **Void TargetGround(System.Object, Int32, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* hue: Item Hue or -1 for any. (Optional)  
+* range: Range, ie 10. (Optional)  
   
 Description:  
   
@@ -2815,6 +3273,11 @@ Method Signature:
   
 **Void TargetTileRelative(System.Object, Int32, Boolean)**  
   
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* distance: Not specified - See description for usage.  
+* reverse: Not specified - See description for usage. (Optional)  
+  
 Description:  
   
 **Target tile the given distance relative to the specified alias/serial, optional boolean for reverse mode.**  
@@ -2830,6 +3293,11 @@ TargetTileRelative("self", 1, False)
 Method Signature:  
   
 **Void TargetType(System.Object, Int32, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* hue: Item Hue or -1 for any. (Optional)  
+* range: Range, ie 10. (Optional)  
   
 Description:  
   
@@ -2847,6 +3315,9 @@ Method Signature:
   
 **Boolean WaitForTarget(Int32)**  
   
+#### Parameters  
+* timeout: Timeout specified in milliseconds. (Optional)  
+  
 Description:  
   
 **Wait for target packet from server, optional timeout parameter (default 5000 milliseconds).**  
@@ -2862,6 +3333,9 @@ WaitForTarget(5000)
 Method Signature:  
   
 **Boolean WaitForTargetOrFizzle(Int32)**  
+  
+#### Parameters  
+* timeout: Timeout specified in milliseconds.  
   
 Description:  
   
@@ -2899,6 +3373,9 @@ Method Signature:
   
 **Void CreateTimer(System.String)**  
   
+#### Parameters  
+* name: Timer name.  
+  
 Description:  
   
 **Create a new named timer.**  
@@ -2914,6 +3391,9 @@ CreateTimer("shmoo")
 Method Signature:  
   
 **Void RemoveTimer(System.String)**  
+  
+#### Parameters  
+* name: Timer name.  
   
 Description:  
   
@@ -2931,6 +3411,10 @@ Method Signature:
   
 **Void SetTimer(System.String, Int32)**  
   
+#### Parameters  
+* name: An entity serial in integer or hex format, or an alias string such as "self".  
+* milliseconds: Integer value - See description for usage. (Optional)  
+  
 Description:  
   
 **Set a timer value and create in case it does not exist.**  
@@ -2946,6 +3430,9 @@ SetTimer("shmoo", 0)
 Method Signature:  
   
 **Int64 Timer(System.String)**  
+  
+#### Parameters  
+* name: Timer name.  
   
 Description:  
   
@@ -2963,6 +3450,9 @@ Method Signature:
   
 **Boolean TimerExists(System.String)**  
   
+#### Parameters  
+* name: Timer name.  
+  
 Description:  
   
 **Returns true if the timer exists.**  
@@ -2978,6 +3468,9 @@ if TimerExists("shmoo"):
 Method Signature:  
   
 **Void TimerMsg(System.String)**  
+  
+#### Parameters  
+* name: Timer name.  
   
 Description:  
   
