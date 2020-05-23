@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 22/05/2020 14:21:19  
-Versione: 0.2.85.155  
+Generato il 23/05/2020 14:49:31  
+Versione: 0.2.86.156  
 Tradotto da riin4  
   
 ## Abilità  
@@ -577,8 +577,8 @@ Sintassi del comando:
 **Boolean FindLayer(System.Object, System.Object)**  
   
 #### Parameters  
-* layer: An entity serial in integer or hex format, or an alias string such as "self".  
-* obj: String representing a layer, such as "OneHanded" or "Talisman" etc. (Optional)  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
   
@@ -1625,7 +1625,7 @@ Descrizione:
 Esempio:  
   
 ```python  
-MoveItemOffset("trashitem", 0, 1, 0, -1")  
+MoveItemOffset("trashitem", 0, 1, 0, -1)  
 ```  
   
 ### MoveType  

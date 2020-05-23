@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/22/2020 2:21:19 PM  
-Version: 0.2.85.155  
+Generated on 5/23/2020 2:49:31 PM  
+Version: 0.2.86.156  
   
 ## Abilities  
 ### ClearAbility  
@@ -307,8 +307,8 @@ Method Signature:
 **Boolean FindLayer(System.Object, System.Object)**  
   
 #### Parameters  
-* layer: An entity serial in integer or hex format, or an alias string such as "self".  
-* obj: String representing a layer, such as "OneHanded" or "Talisman" etc. (Optional)  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Description:  
   
@@ -740,7 +740,7 @@ Description:
 Example:  
   
 ```python  
-SetAlias("mount", 0x40000001")  
+SetAlias("mount", 0x40000001)  
 ```  
   
 ### SetMacroAlias  
@@ -760,7 +760,7 @@ Description:
 Example:  
   
 ```python  
-SetMacroAlias("mount", 0x40000001")  
+SetMacroAlias("mount", 0x40000001)  
 ```  
   
 ### UnsetAlias  
@@ -1624,7 +1624,7 @@ Description:
 Example:  
   
 ```python  
-MoveItemOffset("trashitem", 0, 1, 0, -1")  
+MoveItemOffset("trashitem", 0, 1, 0, -1)  
 ```  
   
 ### MoveType  
@@ -2897,7 +2897,7 @@ Description:
 Example:  
   
 ```python  
-if Property("item", "Defense Chance Increase")  
+if Property("item", "Defense Chance Increase"):  
 ```  
   
 ### PropertyValue  
