@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/05/2020 01:06:47  
-Versione: 0.2.87.157  
+Generato il 24/05/2020 19:39:33  
+Versione: 0.2.87.158  
 Tradotto da riin4  
   
 ## Abilità  
@@ -2022,15 +2022,67 @@ Esempio:
 if InGump(0xf00f, "lethal darts"):  
 ```  
   
+### OpenGuildGump  
+  
+Sintassi del comando:  
+  
+**Void OpenGuildGump()**  
+  
+Descrizione:  
+  
+**Opens the Guild gump**  
+  
+Esempio:  
+  
+```python  
+OpenGuildGump()  
+```  
+  
+### OpenQuestsGump  
+  
+Sintassi del comando:  
+  
+**Void OpenQuestsGump()**  
+  
+Descrizione:  
+  
+**Opens the Quests gump**  
+  
+Esempio:  
+  
+```python  
+OpenQuestsGump()  
+```  
+  
+### OpenVirtueGump  
+  
+Sintassi del comando:  
+  
+**Void OpenVirtueGump(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
+Descrizione:  
+  
+**Opens the Virtue gump of the given serial/alias (defaults to current player)**  
+  
+Esempio:  
+  
+```python  
+OpenVirtueGump("enemy")  
+```  
+  
 ### ReplyGump  
   
 Sintassi del comando:  
   
-**Void ReplyGump(UInt32, Int32)**  
+**Void ReplyGump(UInt32, Int32, Int32[])**  
   
 #### Parameters  
 * gumpid: ItemID / Graphic such as  0x3db.  
 * buttonid: Gump button ID.  
+* switches: Integer value - See description for usage. (Optional)  
   
 Descrizione:  
   
@@ -2698,10 +2750,7 @@ Pause(1000)
   
 Sintassi del comando:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Descrizione:  
   
@@ -2717,7 +2766,10 @@ if Playing():
   
 Sintassi del comando:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Descrizione:  
   
@@ -3121,7 +3173,12 @@ Descrizione:
 Esempio:  
   
 ```python  
-GetEnemy(["Murderer"])  
+#get murderer
+GetEnemy(['Murderer'])
+#get closest murderer, any body type
+GetEnemy(['Murderer'], 'Any', 'Closest')
+#get next any notoriety, humanoid or transformation - unmounted
+GetEnemy(['Any'], 'Both', 'Next', 'Unmounted')  
 ```  
   
 ### GetFriend  
@@ -3592,6 +3649,7 @@ TimerMsg("shmoo")
 * Mortaled  
 * Paralyzed  
 * Dead  
+* Unmounted  
   
 ### TargetNotoriety  
 * None  

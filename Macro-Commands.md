@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/24/2020 1:06:47 AM  
-Version: 0.2.87.157  
+Generated on 5/24/2020 7:39:33 PM  
+Version: 0.2.87.158  
   
 ## Abilities  
 ### ClearAbility  
@@ -2021,15 +2021,67 @@ Example:
 if InGump(0xf00f, "lethal darts"):  
 ```  
   
+### OpenGuildGump  
+  
+Method Signature:  
+  
+**Void OpenGuildGump()**  
+  
+Description:  
+  
+**Opens the Guild gump**  
+  
+Example:  
+  
+```python  
+OpenGuildGump()  
+```  
+  
+### OpenQuestsGump  
+  
+Method Signature:  
+  
+**Void OpenQuestsGump()**  
+  
+Description:  
+  
+**Opens the Quests gump**  
+  
+Example:  
+  
+```python  
+OpenQuestsGump()  
+```  
+  
+### OpenVirtueGump  
+  
+Method Signature:  
+  
+**Void OpenVirtueGump(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
+Description:  
+  
+**Opens the Virtue gump of the given serial/alias (defaults to current player)**  
+  
+Example:  
+  
+```python  
+OpenVirtueGump("enemy")  
+```  
+  
 ### ReplyGump  
   
 Method Signature:  
   
-**Void ReplyGump(UInt32, Int32)**  
+**Void ReplyGump(UInt32, Int32, Int32[])**  
   
 #### Parameters  
 * gumpid: ItemID / Graphic such as  0x3db.  
 * buttonid: Gump button ID.  
+* switches: Integer value - See description for usage. (Optional)  
   
 Description:  
   
@@ -2427,10 +2479,7 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Description:  
   
@@ -2446,7 +2495,10 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Description:  
   
@@ -3030,10 +3082,11 @@ UseSkill("Hiding")
   
 Method Signature:  
   
-**Void Cast(System.String)**  
+**Boolean Cast(System.String, System.Object)**  
   
 #### Parameters  
 * name: Spell name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -3049,11 +3102,10 @@ Cast("Recall", "runebook")
   
 Method Signature:  
   
-**Boolean Cast(System.String, System.Object)**  
+**Void Cast(System.String)**  
   
 #### Parameters  
 * name: Spell name.  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -3120,7 +3172,12 @@ Description:
 Example:  
   
 ```python  
-GetEnemy(["Murderer"])  
+#get murderer
+GetEnemy(['Murderer'])
+#get closest murderer, any body type
+GetEnemy(['Murderer'], 'Any', 'Closest')
+#get next any notoriety, humanoid or transformation - unmounted
+GetEnemy(['Any'], 'Both', 'Next', 'Unmounted')  
 ```  
   
 ### GetFriend  
@@ -3591,6 +3648,7 @@ TimerMsg("shmoo")
 * Mortaled  
 * Paralyzed  
 * Dead  
+* Unmounted  
   
 ### TargetNotoriety  
 * None  
