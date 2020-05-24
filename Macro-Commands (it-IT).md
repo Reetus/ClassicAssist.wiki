@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 23/05/2020 14:49:31  
-Versione: 0.2.86.156  
+Generato il 24/05/2020 01:06:47  
+Versione: 0.2.87.157  
 Tradotto da riin4  
   
 ## Abilità  
@@ -500,7 +500,7 @@ Sintassi del comando:
   
 #### Parameters  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. See Also: [Layer](#Layer)  
   
 Descrizione:  
   
@@ -536,7 +536,7 @@ Sintassi del comando:
   
 #### Parameters  
 * id: ItemID / Graphic such as  0x3db.  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. See Also: [Layer](#Layer)  
   
 Descrizione:  
   
@@ -577,7 +577,7 @@ Sintassi del comando:
 **Boolean FindLayer(System.Object, System.Object)**  
   
 #### Parameters  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. See Also: [Layer](#Layer)  
 * obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
   
 Descrizione:  
@@ -597,7 +597,7 @@ Sintassi del comando:
 **Boolean InRegion(System.String, System.Object)**  
   
 #### Parameters  
-* attribute: String value - See description for usage.  
+* attribute: String value - See description for usage. See Also: [RegionAttributes](#RegionAttributes)  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Descrizione:  
@@ -653,7 +653,7 @@ Sintassi del comando:
 **Void ShowNames(System.String)**  
   
 #### Parameters  
-* showtype: Show type - "mobiles" or "corpses".  
+* showtype: Show type - "mobiles" or "corpses". See Also: [ShowNamesType](#ShowNamesType)  
   
 Descrizione:  
   
@@ -1055,7 +1055,7 @@ Sintassi del comando:
 **Boolean EquipWand(System.String, Int32)**  
   
 #### Parameters  
-* wandname: Wand name.  
+* wandname: Wand name. See Also: [WandTypes](#WandTypes)  
 * minimumcharges: Integer value - See description for usage. (Optional)  
   
 Descrizione:  
@@ -1148,7 +1148,7 @@ Sintassi del comando:
 **Boolean FindWand(System.String, System.Object, Int32)**  
   
 #### Parameters  
-* wandname: Wand name.  
+* wandname: Wand name. See Also: [WandTypes](#WandTypes)  
 * containersource: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
 * minimumcharges: Integer value - See description for usage. (Optional)  
   
@@ -2515,7 +2515,7 @@ Sintassi del comando:
 **Boolean Run(System.String)**  
   
 #### Parameters  
-* direction: Direction, ie "West".  
+* direction: Direction, ie "West". See Also: [Direction](#Direction)  
   
 Descrizione:  
   
@@ -2566,7 +2566,7 @@ Sintassi del comando:
 **Void Turn(System.String)**  
   
 #### Parameters  
-* direction: Direction, ie "West".  
+* direction: Direction, ie "West". See Also: [Direction](#Direction)  
   
 Descrizione:  
   
@@ -2643,7 +2643,7 @@ Sintassi del comando:
 **Void InvokeVirtue(System.String)**  
   
 #### Parameters  
-* virtue: String value - See description for usage.  
+* virtue: String value - See description for usage. See Also: [Virtues](#Virtues)  
   
 Descrizione:  
   
@@ -2954,7 +2954,7 @@ Sintassi del comando:
   
 #### Parameters  
 * skill: Skill name.  
-* status: Lock Status - "up", "down", or "locked".  
+* status: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
   
 Descrizione:  
   
@@ -3108,6 +3108,12 @@ Sintassi del comando:
   
 **Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
   
+#### Parameters  
+* notorieties:  . See Also: [TargetNotoriety](#TargetNotoriety)  
+* bodytype:  . (Optional) See Also: [TargetBodyType](#TargetBodyType)  
+* distance:  . (Optional) See Also: [TargetDistance](#TargetDistance)  
+* infliction:  . (Optional) See Also: [TargetInfliction](#TargetInfliction)  
+  
 Descrizione:  
   
 **Acquisisci un mobile e impostalo come Enemy**  
@@ -3123,6 +3129,12 @@ GetEnemy(["Murderer"])
 Sintassi del comando:  
   
 **Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+  
+#### Parameters  
+* notorieties:  . See Also: [TargetNotoriety](#TargetNotoriety)  
+* bodytype:  . (Optional) See Also: [TargetBodyType](#TargetBodyType)  
+* distance:  . (Optional) See Also: [TargetDistance](#TargetDistance)  
+* infliction:  . (Optional) See Also: [TargetInfliction](#TargetInfliction)  
   
 Descrizione:  
   
@@ -3140,6 +3152,11 @@ Sintassi del comando:
   
 **Boolean GetFriendListOnly(System.String, System.String, System.String)**  
   
+#### Parameters  
+* distance:  . (Optional) See Also: [TargetDistance](#TargetDistance)  
+* targetinfliction:  . (Optional) See Also: [TargetInfliction](#TargetInfliction)  
+* bodytype:  . (Optional) See Also: [TargetBodyType](#TargetBodyType)  
+  
 Descrizione:  
   
 **Acquisisci un Friend che è presente nella solo nella FriendList, parametri di distanza: 'Closest'/'Nearest'/'Next'**  
@@ -3147,7 +3164,7 @@ Descrizione:
 Esempio:  
   
 ```python  
-GetFriendListOnly(["Closest"])  
+GetFriendListOnly("Closest")  
 ```  
   
 ### SetEnemy  
@@ -3235,7 +3252,7 @@ Sintassi del comando:
 **Boolean TargetExists(System.String)**  
   
 #### Parameters  
-* targetexiststype: Target type - "harmful", "beneficial", or "neutral". (Optional)  
+* targetexiststype: Target type - "harmful", "beneficial", or "neutral". (Optional) See Also: [TargetExistsType](#TargetExistsType)  
   
 Descrizione:  
   
@@ -3486,3 +3503,127 @@ TimerMsg("shmoo")
 
 
 
+## Types  
+### Direction  
+* North  
+* Northeast  
+* East  
+* Southeast  
+* South  
+* Southwest  
+* West  
+* Northwest  
+* Invalid  
+  
+### Layer  
+* Invalid  
+* OneHanded  
+* TwoHanded  
+* Shoes  
+* Pants  
+* Shirt  
+* Helm  
+* Gloves  
+* Ring  
+* Talisman  
+* Neck  
+* Hair  
+* Waist  
+* InnerTorso  
+* Bracelet  
+* Unused_xF  
+* FacialHair  
+* MiddleTorso  
+* Earrings  
+* Arms  
+* Cloak  
+* Backpack  
+* OuterTorso  
+* OuterLegs  
+* InnerLegs  
+* Mount  
+* ShopBuy  
+* ShopResale  
+* ShopSell  
+* Bank  
+* LastValid  
+  
+### LockStatus  
+* Up  
+* Down  
+* Locked  
+  
+### RegionAttributes  
+* None  
+* Guarded  
+* Jail  
+* Wilderness  
+* Town  
+* Dungeon  
+* Special  
+* Default  
+  
+### ShowNamesType  
+* Mobiles  
+* Corpses  
+  
+### TargetBodyType  
+* Any  
+* Humanoid  
+* Transformation  
+* Both  
+  
+### TargetDistance  
+* Next  
+* Nearest  
+* Closest  
+* Previous  
+  
+### TargetExistsType  
+* Any  
+* Beneficial  
+* Harmful  
+* Neutral  
+  
+### TargetInfliction  
+* Any  
+* Lowest  
+* Poisoned  
+* Mortaled  
+* Paralyzed  
+* Dead  
+  
+### TargetNotoriety  
+* None  
+* Innocent  
+* Criminal  
+* Enemy  
+* Murderer  
+* Friend  
+* Gray  
+* Any  
+  
+### Virtues  
+* None  
+* Honor  
+* Sacrafice  
+* Valor  
+* Compassion  
+* Honesty  
+* Humility  
+* Justice  
+* Spirituality  
+  
+### WandTypes  
+* Clumsy  
+* Identification  
+* Heal  
+* Feeblemind  
+* Weaken  
+* Magic_Arrow  
+* Harm  
+* Fireball  
+* Greater_Heal  
+* Lightning  
+* Mana_Drain  
+  
