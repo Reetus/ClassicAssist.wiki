@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 26/05/2020 00:22:07  
-Versione: 0.2.89.159  
+Generato il 27/05/2020 01:08:53  
+Versione: 0.2.90.160  
 Tradotto da riin4  
   
 ## Abilità  
@@ -2750,7 +2750,10 @@ Pause(1000)
   
 Sintassi del comando:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Descrizione:  
   
@@ -2766,10 +2769,7 @@ if Playing():
   
 Sintassi del comando:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Descrizione:  
   
@@ -3382,6 +3382,27 @@ Esempio:
   
 ```python  
 UseType(0xff, 0, 3)  
+```  
+  
+### TargetXYZ  
+  
+Sintassi del comando:  
+  
+**Void TargetXYZ(Int32, Int32, Int32)**  
+  
+#### Parameters  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* z: Z Coordinate.  
+  
+Descrizione:  
+  
+**Targets the ground at the given coordinates.**  
+  
+Esempio:  
+  
+```python  
+TargetXYZ(1000, 1000, 0)  
 ```  
   
 ### WaitForTarget  

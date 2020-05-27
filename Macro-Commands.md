@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/26/2020 12:22:07 AM  
-Version: 0.2.89.159  
+Generated on 5/27/2020 1:08:53 AM  
+Version: 0.2.90.160  
   
 ## Abilities  
 ### ClearAbility  
@@ -3381,6 +3381,27 @@ Example:
   
 ```python  
 UseType(0xff, 0, 3)  
+```  
+  
+### TargetXYZ  
+  
+Method Signature:  
+  
+**Void TargetXYZ(Int32, Int32, Int32)**  
+  
+#### Parameters  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* z: Z Coordinate.  
+  
+Description:  
+  
+**Targets the ground at the given coordinates.**  
+  
+Example:  
+  
+```python  
+TargetXYZ(1000, 1000, 0)  
 ```  
   
 ### WaitForTarget  
