@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 27/05/2020 01:08:53  
-Versione: 0.2.90.160  
+Generato il 28/05/2020 10:43:40  
+Versione: 0.2.91.161  
 Tradotto da riin4  
   
 ## Abilità  
@@ -1761,6 +1761,26 @@ Esempio:
   
 ```python  
 if Poisoned("self"):  
+```  
+  
+### Rehue  
+  
+Sintassi del comando:  
+  
+**Void Rehue(System.Object, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* hue: Item Hue or -1 for any.  
+  
+Descrizione:  
+  
+**Rehue an item/mobile the specified hue value, set to 0 to remove. (Experimental)**  
+  
+Esempio:  
+  
+```python  
+Rehue("mount", 1176)  
 ```  
   
 ### RemoveFriend  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/27/2020 1:08:53 AM  
-Version: 0.2.90.160  
+Generated on 5/28/2020 10:43:39 AM  
+Version: 0.2.91.161  
   
 ## Abilities  
 ### ClearAbility  
@@ -1760,6 +1760,26 @@ Example:
   
 ```python  
 if Poisoned("self"):  
+```  
+  
+### Rehue  
+  
+Method Signature:  
+  
+**Void Rehue(System.Object, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* hue: Item Hue or -1 for any.  
+  
+Description:  
+  
+**Rehue an item/mobile the specified hue value, set to 0 to remove. (Experimental)**  
+  
+Example:  
+  
+```python  
+Rehue("mount", 1176)  
 ```  
   
 ### RemoveFriend  
