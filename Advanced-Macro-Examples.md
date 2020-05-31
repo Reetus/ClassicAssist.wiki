@@ -104,3 +104,18 @@ while FindType(0x2258, -1, 'backpack'):
 	else:
 		MoveItem('found', 'putbook')
 ```
+
+## Add a packet wait entry to play a sound when trade window is opened
+
+```py
+from Assistant import Engine
+from ClassicAssist.UO.Network.PacketFilter import *
+           
+pwe = Engine.PacketWaitEntries.Add(PacketFilterInfo(0x6F), PacketDirection.Incoming, True)
+
+pwe.Lock.WaitOne()
+
+while True:
+    PlaySound("Bike Horn.wav")
+    Pause(1000)
+```
