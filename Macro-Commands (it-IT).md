@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 30/05/2020 14:16:31  
-Versione: 0.2.93.166  
+Generato il 31/05/2020 00:16:12  
+Versione: 0.2.94.167  
 Tradotto da riin4  
   
 ## Abilità  
@@ -2770,10 +2770,7 @@ Pause(1000)
   
 Sintassi del comando:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Descrizione:  
   
@@ -2789,7 +2786,10 @@ if Playing():
   
 Sintassi del comando:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Descrizione:  
   
@@ -3014,6 +3014,22 @@ Esempio:
 Stop()  
 ```  
   
+### StopAll  
+  
+Sintassi del comando:  
+  
+**Void StopAll()**  
+  
+Descrizione:  
+  
+**Stops all running macros including background macros.**  
+  
+Esempio:  
+  
+```python  
+StopAll()  
+```  
+  
 
 
 
@@ -3036,6 +3052,26 @@ Esempio:
   
 ```python  
 SetSkill("hiding", "locked")  
+```  
+  
+### SetStatus  
+  
+Sintassi del comando:  
+  
+**Void SetStatus(System.String, System.String)**  
+  
+#### Parameters  
+* stat: String value - See description for usage. See Also: [StatType](#StatType)  
+* lockstatus: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+  
+Descrizione:  
+  
+**Sets the lock state of the given stat, up, down or locked.**  
+  
+Esempio:  
+  
+```python  
+SetStatus('str', 'locked')  
 ```  
   
 ### Skill  
@@ -3664,6 +3700,11 @@ TimerMsg("shmoo")
 ### ShowNamesType  
 * Mobiles  
 * Corpses  
+  
+### StatType  
+* Str  
+* Dex  
+* Int  
   
 ### TargetBodyType  
 * Any  

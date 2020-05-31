@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/30/2020 2:16:31 PM  
-Version: 0.2.93.166  
+Generated on 5/31/2020 12:16:12 AM  
+Version: 0.2.94.167  
   
 ## Abilities  
 ### ClearAbility  
@@ -2398,6 +2398,22 @@ Example:
 Stop()  
 ```  
   
+### StopAll  
+  
+Method Signature:  
+  
+**Void StopAll()**  
+  
+Description:  
+  
+**Stops all running macros including background macros.**  
+  
+Example:  
+  
+```python  
+StopAll()  
+```  
+  
 
 
 
@@ -2499,7 +2515,10 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Description:  
   
@@ -2515,10 +2534,7 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Description:  
   
@@ -3035,6 +3051,26 @@ Example:
   
 ```python  
 SetSkill("hiding", "locked")  
+```  
+  
+### SetStatus  
+  
+Method Signature:  
+  
+**Void SetStatus(System.String, System.String)**  
+  
+#### Parameters  
+* stat: String value - See description for usage. See Also: [StatType](#StatType)  
+* lockstatus: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+  
+Description:  
+  
+**Sets the lock state of the given stat, up, down or locked.**  
+  
+Example:  
+  
+```python  
+SetStatus('str', 'locked')  
 ```  
   
 ### Skill  
@@ -3663,6 +3699,11 @@ TimerMsg("shmoo")
 ### ShowNamesType  
 * Mobiles  
 * Corpses  
+  
+### StatType  
+* Str  
+* Dex  
+* Int  
   
 ### TargetBodyType  
 * Any  
