@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 01/06/2020 10:29:12  
-Versione: 0.2.95.169  
+Generato il 05/06/2020 04:22:51  
+Versione: 0.2.99.170  
 Tradotto da riin4  
   
 ## Abilità  
@@ -3396,6 +3396,28 @@ Esempio:
   
 ```python  
 TargetGround(0x190, -1, 10)  
+```  
+  
+### TargetTileOffset  
+  
+Sintassi del comando:  
+  
+**Void TargetTileOffset(Int32, Int32, Int32)**  
+  
+#### Parameters  
+* xoffset: X Coordinate offset.  
+* yoffset: Y Coordinate offset.  
+* zoffset: Y Coordinate offset.  
+  
+Descrizione:  
+  
+**Targets the tile at the given offsets relative to the player**  
+  
+Esempio:  
+  
+```python  
+#Targets the tile at the current Y coordinate + 1
+TargetTileOffset(0, 1, 0)  
 ```  
   
 ### TargetTileRelative  

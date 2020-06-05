@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/1/2020 10:29:12 AM  
-Version: 0.2.95.169  
+Generated on 6/5/2020 4:22:51 AM  
+Version: 0.2.99.170  
   
 ## Abilities  
 ### ClearAbility  
@@ -3395,6 +3395,28 @@ Example:
   
 ```python  
 TargetGround(0x190, -1, 10)  
+```  
+  
+### TargetTileOffset  
+  
+Method Signature:  
+  
+**Void TargetTileOffset(Int32, Int32, Int32)**  
+  
+#### Parameters  
+* xoffset: X Coordinate offset.  
+* yoffset: Y Coordinate offset.  
+* zoffset: Y Coordinate offset.  
+  
+Description:  
+  
+**Targets the tile at the given offsets relative to the player**  
+  
+Example:  
+  
+```python  
+#Targets the tile at the current Y coordinate + 1
+TargetTileOffset(0, 1, 0)  
 ```  
   
 ### TargetTileRelative  
