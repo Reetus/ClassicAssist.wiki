@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/5/2020 4:22:51 AM  
-Version: 0.2.99.170  
+Generated on 6/6/2020 2:56:36 AM  
+Version: 0.2.100.171  
   
 ## Abilities  
 ### ClearAbility  
@@ -841,6 +841,27 @@ Example:
   
 ```python  
 if BuffExists("Blood Oath"):  
+```  
+  
+### BuffTime  
+  
+Method Signature:  
+  
+**Double BuffTime(System.String)**  
+  
+#### Parameters  
+* name: Buff name.  
+  
+Description:  
+  
+**Returns milliseconds remaining for given buff name, or 0 if expired/not enabled.**  
+  
+Example:  
+  
+```python  
+if not BuffExists('Enemy Of One') or BuffTime('Enemy Of One') < 5000:
+    Cast('Enemy Of One')
+  
 ```  
   
 ### ClearIgnoreList  
@@ -3138,11 +3159,10 @@ UseSkill("Hiding")
   
 Method Signature:  
   
-**Boolean Cast(System.String, System.Object)**  
+**Void Cast(System.String)**  
   
 #### Parameters  
 * name: Spell name.  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -3158,10 +3178,11 @@ Cast("Recall", "runebook")
   
 Method Signature:  
   
-**Void Cast(System.String)**  
+**Boolean Cast(System.String, System.Object)**  
   
 #### Parameters  
 * name: Spell name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   

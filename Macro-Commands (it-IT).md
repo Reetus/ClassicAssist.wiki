@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/06/2020 04:22:51  
-Versione: 0.2.99.170  
+Generato il 06/06/2020 02:56:36  
+Versione: 0.2.100.171  
 Tradotto da riin4  
   
 ## Abilità  
@@ -842,6 +842,27 @@ Esempio:
   
 ```python  
 if BuffExists("Blood Oath"):  
+```  
+  
+### BuffTime  
+  
+Sintassi del comando:  
+  
+**Double BuffTime(System.String)**  
+  
+#### Parameters  
+* name: Buff name.  
+  
+Descrizione:  
+  
+**Returns milliseconds remaining for given buff name, or 0 if expired/not enabled.**  
+  
+Esempio:  
+  
+```python  
+if not BuffExists('Enemy Of One') or BuffTime('Enemy Of One') < 5000:
+    Cast('Enemy Of One')
+  
 ```  
   
 ### ClearIgnoreList  
