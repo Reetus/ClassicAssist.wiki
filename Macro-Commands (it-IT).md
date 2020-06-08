@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 06/06/2020 02:56:36  
-Versione: 0.2.100.171  
+Generato il 08/06/2020 06:01:28  
+Versione: 0.2.102.172  
 Tradotto da riin4  
   
 ## Abilità  
@@ -286,7 +286,7 @@ GetAlias("mount")
   
 Sintassi del comando:  
   
-**Void PromptAlias(System.String)**  
+**Int32 PromptAlias(System.String)**  
   
 #### Parameters  
 * aliasname: Alias name.  
@@ -3379,6 +3379,26 @@ Esempio:
 Target("self")  
 ```  
   
+### TargetByResource  
+  
+Sintassi del comando:  
+  
+**Void TargetByResource(System.Object, System.String)**  
+  
+#### Parameters  
+* toolobj: An entity serial in integer or hex format, or an alias string such as "self".  
+* resourcetype: String value - See description for usage. See Also: [TargetResourceType](#TargetResourceType)  
+  
+Descrizione:  
+  
+**Uses tool and targets specified resource type (Requires server support (OSI / ServUO))**  
+  
+Esempio:  
+  
+```python  
+TargetByResource('pickaxe', 'Ore')  
+```  
+  
 ### TargetExists  
   
 Sintassi del comando:  
@@ -3785,6 +3805,13 @@ TimerMsg("shmoo")
 * Friend  
 * Gray  
 * Any  
+  
+### TargetResourceType  
+* Ore  
+* Sand  
+* Wood  
+* Graves  
+* Red_Mushrooms  
   
 ### Virtues  
 * None  

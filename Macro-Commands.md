@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/6/2020 2:56:36 AM  
-Version: 0.2.100.171  
+Generated on 6/8/2020 6:01:28 AM  
+Version: 0.2.102.172  
   
 ## Abilities  
 ### ClearAbility  
@@ -708,7 +708,7 @@ GetAlias("mount")
   
 Method Signature:  
   
-**Void PromptAlias(System.String)**  
+**Int32 PromptAlias(System.String)**  
   
 #### Parameters  
 * aliasname: Alias name.  
@@ -3378,6 +3378,26 @@ Example:
 Target("self")  
 ```  
   
+### TargetByResource  
+  
+Method Signature:  
+  
+**Void TargetByResource(System.Object, System.String)**  
+  
+#### Parameters  
+* toolobj: An entity serial in integer or hex format, or an alias string such as "self".  
+* resourcetype: String value - See description for usage. See Also: [TargetResourceType](#TargetResourceType)  
+  
+Description:  
+  
+**Uses tool and targets specified resource type (Requires server support (OSI / ServUO))**  
+  
+Example:  
+  
+```python  
+TargetByResource('pickaxe', 'Ore')  
+```  
+  
 ### TargetExists  
   
 Method Signature:  
@@ -3784,6 +3804,13 @@ TimerMsg("shmoo")
 * Friend  
 * Gray  
 * Any  
+  
+### TargetResourceType  
+* Ore  
+* Sand  
+* Wood  
+* Graves  
+* Red_Mushrooms  
   
 ### Virtues  
 * None  
