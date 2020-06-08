@@ -1,0 +1,116 @@
+# ClassicAssist Macro Commands  
+Generated on 6/8/2020 10:24:26 PM  
+Version: 0.2.102.173  
+  
+## Skills  
+### SetSkill  
+  
+Method Signature:  
+  
+**Void SetSkill(System.String, System.String)**  
+  
+#### Parameters  
+* skill: Skill name.  
+* status: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+  
+Description:  
+  
+**Sets the lock state of the given skill, up, down or locked.**  
+  
+Example:  
+  
+```python  
+SetSkill("hiding", "locked")  
+```  
+  
+### SetStatus  
+  
+Method Signature:  
+  
+**Void SetStatus(System.String, System.String)**  
+  
+#### Parameters  
+* stat: String value - See description for usage. See Also: [StatType](#StatType)  
+* lockstatus: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+  
+Description:  
+  
+**Sets the lock state of the given stat, up, down or locked.**  
+  
+Example:  
+  
+```python  
+SetStatus('str', 'locked')  
+```  
+  
+### Skill  
+  
+Method Signature:  
+  
+**Double Skill(System.String)**  
+  
+#### Parameters  
+* name: Skill name.  
+  
+Description:  
+  
+**Returns the base value of the given skill name.**  
+  
+Example:  
+  
+```python  
+if Skill("hiding") < 100:  
+```  
+  
+### SkillState  
+  
+Method Signature:  
+  
+**System.String SkillState(System.String)**  
+  
+#### Parameters  
+* name: Skill name.  
+  
+Description:  
+  
+**Returns the lock status of the given skill, up, down, or locked.**  
+  
+Example:  
+  
+```python  
+if SkillState("hiding') == "locked":  
+```  
+  
+### UseSkill  
+  
+Method Signature:  
+  
+**Void UseSkill(System.String)**  
+  
+#### Parameters  
+* skill: Skill name.  
+  
+Description:  
+  
+**Invokes the given skill name.**  
+  
+Example:  
+  
+```python  
+UseSkill("Hiding")  
+```  
+  
+
+
+
+## Types  
+### LockStatus  
+* Up  
+* Down  
+* Locked  
+  
+### StatType  
+* Str  
+* Dex  
+* Int  
+  

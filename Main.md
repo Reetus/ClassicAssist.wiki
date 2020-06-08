@@ -1,0 +1,241 @@
+# ClassicAssist Macro Commands  
+Generated on 6/8/2020 10:24:26 PM  
+Version: 0.2.102.173  
+  
+## Main  
+### Hotkeys  
+  
+Method Signature:  
+  
+**Void Hotkeys()**  
+  
+Description:  
+  
+**Enable and disable hotkeys.**  
+  
+Example:  
+  
+```python  
+Hotkeys()  
+```  
+  
+### Info  
+  
+Method Signature:  
+  
+**Void Info(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
+Description:  
+  
+**Show object inspector for supplied serial / alias, will prompt for target if no parameter given.**  
+  
+Example:  
+  
+```python  
+Info("self")  
+```  
+  
+### InvokeVirtue  
+  
+Method Signature:  
+  
+**Void InvokeVirtue(System.String)**  
+  
+#### Parameters  
+* virtue: String value - See description for usage. See Also: [Virtues](#Virtues)  
+  
+Description:  
+  
+**Use a virtue by name.**  
+  
+Example:  
+  
+```python  
+InvokeVirtue("Honor")  
+```  
+  
+### MessageBox  
+  
+Method Signature:  
+  
+**Void MessageBox(System.String, System.String)**  
+  
+#### Parameters  
+* title: String value - See description for usage.  
+* body: String value - See description for usage.  
+  
+Description:  
+  
+**Show a simple message box with a custom title and body.**  
+  
+Example:  
+  
+```python  
+MessageBox("title", "message")  
+```  
+  
+### Pause  
+  
+Method Signature:  
+  
+**Void Pause(Int32)**  
+  
+#### Parameters  
+* milliseconds: Timeout specified in milliseconds.  
+  
+Description:  
+  
+**Pauses execution for the given amount in milliseconds.**  
+  
+Example:  
+  
+```python  
+Pause(1000)  
+```  
+  
+### Playing  
+  
+Method Signature:  
+  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
+  
+Description:  
+  
+**Returns true if there is a macro, use in background macros.**  
+  
+Example:  
+  
+```python  
+if Playing():  
+```  
+  
+### Playing  
+  
+Method Signature:  
+  
+**Boolean Playing()**  
+  
+Description:  
+  
+**Returns true if there is a macro, use in background macros.**  
+  
+Example:  
+  
+```python  
+if Playing():  
+```  
+  
+### PlaySound  
+  
+Method Signature:  
+  
+**Void PlaySound(System.Object)**  
+  
+Description:  
+  
+**Play sound by id or system .wav file.**  
+  
+Example:  
+  
+```python  
+PlaySound("Bike Horn.wav")  
+```  
+  
+### Resync  
+  
+Method Signature:  
+  
+**Void Resync()**  
+  
+Description:  
+  
+**Sends Resync request to server.**  
+  
+Example:  
+  
+```python  
+Resync()  
+```  
+  
+### SetQuietMode  
+  
+Method Signature:  
+  
+**Void SetQuietMode(Boolean)**  
+  
+#### Parameters  
+* onoff: "on" or "off".  
+  
+Description:  
+  
+**Set quiet mode True/False, True reduces the number of messages macro commands emit.**  
+  
+Example:  
+  
+```python  
+SetQuietMode(True)  
+```  
+  
+### SysMessage  
+  
+Method Signature:  
+  
+**Void SysMessage(System.String, Int32)**  
+  
+#### Parameters  
+* text: String value - See description for usage.  
+* hue: Item Hue or -1 for any. (Optional)  
+  
+Description:  
+  
+**Send a text message.**  
+  
+Example:  
+  
+```python  
+# default hue
+SysMessage("Hello")
+# specifying hue
+SysMessage("Hello", 35)  
+```  
+  
+### WarMode  
+  
+Method Signature:  
+  
+**Void WarMode(System.String)**  
+  
+#### Parameters  
+* onoff: "on" or "off". (Optional)  
+  
+Description:  
+  
+**Sets war mode status, parameter on, off, or toggle, defaults to toggle if no parameter given.**  
+  
+Example:  
+  
+```python  
+WarMode("on")  
+```  
+  
+
+
+
+## Types  
+### Virtues  
+* None  
+* Honor  
+* Sacrafice  
+* Valor  
+* Compassion  
+* Honesty  
+* Humility  
+* Justice  
+* Spirituality  
+  

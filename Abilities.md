@@ -1,0 +1,95 @@
+# ClassicAssist Macro Commands  
+Generated on 6/8/2020 10:24:26 PM  
+Version: 0.2.102.173  
+  
+## Abilities  
+### ClearAbility  
+  
+Method Signature:  
+  
+**Void ClearAbility()**  
+  
+Description:  
+  
+**Clear weapon ability.**  
+  
+Example:  
+  
+```python  
+ClearAbility()  
+```  
+  
+### Fly  
+  
+Method Signature:  
+  
+**Void Fly()**  
+  
+Description:  
+  
+**(Garoyle) Start flying if not already flying.**  
+  
+Example:  
+  
+```python  
+Fly()  
+```  
+  
+### Flying  
+  
+Method Signature:  
+  
+**Boolean Flying(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
+Description:  
+  
+**Returns true if mobile is currently flying.**  
+  
+Example:  
+  
+```python  
+if Flying("self"):  
+```  
+  
+### Land  
+  
+Method Signature:  
+  
+**Void Land()**  
+  
+Description:  
+  
+**(Garoyle) Stop flying if currently flying.**  
+  
+Example:  
+  
+```python  
+Land()  
+```  
+  
+### SetAbility  
+  
+Method Signature:  
+  
+**Void SetAbility(System.String, System.String)**  
+  
+#### Parameters  
+* ability: The name of the ability, "primary", "secondary", "stun" or "disarm".  
+* onoff: "on" or "off". (Optional)  
+  
+Description:  
+  
+**Set weapon ability, parameter "primary" / "secondary".**  
+  
+Example:  
+  
+```python  
+SetAbility("primary")  
+```  
+  
+
+
+

@@ -1,0 +1,162 @@
+# ClassicAssist Macro Commands  
+Generated on 6/8/2020 10:24:26 PM  
+Version: 0.2.102.173  
+  
+## Lists  
+### ClearList  
+  
+Method Signature:  
+  
+**Void ClearList(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
+  
+Description:  
+  
+**Clear a list by name.**  
+  
+Example:  
+  
+```python  
+ClearList("list")  
+```  
+  
+### CreateList  
+  
+Method Signature:  
+  
+**Void CreateList(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
+  
+Description:  
+  
+**Create list with given name, if list already exists, it is overwritten.**  
+  
+Example:  
+  
+```python  
+CreateList("list")  
+```  
+  
+### GetList  
+  
+Method Signature:  
+  
+**Int32[] GetList(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
+  
+Description:  
+  
+**Returns array of all entries in the list, for use with for loop etc.**  
+  
+Example:  
+  
+```python  
+GetList("list")  
+```  
+  
+### InList  
+  
+Method Signature:  
+  
+**Boolean InList(System.String, Int32)**  
+  
+#### Parameters  
+* listname: List name.  
+* value: Integer value - See description for usage.  
+  
+Description:  
+  
+**Checks whether a list contains a given element.**  
+  
+Example:  
+  
+```python  
+if InList("shmoo", 1):  
+```  
+  
+### List  
+  
+Method Signature:  
+  
+**Int32 List(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
+  
+Description:  
+  
+**Returns the number of entries in the list.**  
+  
+Example:  
+  
+```python  
+if List("list") < 5:  
+```  
+  
+### ListExists  
+  
+Method Signature:  
+  
+**Boolean ListExists(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
+  
+Description:  
+  
+**Returns true if list exist, or false if not.**  
+  
+Example:  
+  
+```python  
+if ListExists("list"):  
+```  
+  
+### PushList  
+  
+Method Signature:  
+  
+**Void PushList(System.String, Int32)**  
+  
+#### Parameters  
+* listname: List name.  
+* value: Integer value - See description for usage.  
+  
+Description:  
+  
+**Pushes a value to the end of the list, will create list if it doesn't exist.**  
+  
+Example:  
+  
+```python  
+PushList("list", 1)  
+```  
+  
+### RemoveList  
+  
+Method Signature:  
+  
+**Void RemoveList(System.String)**  
+  
+#### Parameters  
+* listname: List name.  
+  
+Description:  
+  
+**Removes the list with the given name.**  
+  
+Example:  
+  
+```python  
+RemoveList("list")  
+```  
+  
+
+
+
