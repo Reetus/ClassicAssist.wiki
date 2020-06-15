@@ -1,0 +1,117 @@
+# Lista komend makr  
+Utworzono na 15.06.2020 07:15:42  
+Wersja: 0.2.109.0  
+Aru (ŁCh)  
+  
+## Skille  
+### SetSkill  
+  
+Sygnatura metody:  
+  
+**Void SetSkill(System.String, System.String)**  
+  
+#### Parametry  
+* skill: Skill name.  
+* status: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+  
+Opis:  
+  
+**Ustawia tryb przyrostu danej umiejętności. Dopuszczalne wartości: "up", "down", "locked".**  
+  
+Przykład:  
+  
+```python  
+SetSkill("hiding", "locked")  
+```  
+  
+### SetStatus  
+  
+Sygnatura metody:  
+  
+**Void SetStatus(System.String, System.String)**  
+  
+#### Parametry  
+* stat: String value - See description for usage. See Also: [StatType](#StatType)  
+* lockstatus: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+  
+Opis:  
+  
+**Ustawia status przyrostu skilli. Możliwe wartości: "up", "down", "locked".**  
+  
+Przykład:  
+  
+```python  
+SetStatus('str', 'locked')  
+```  
+  
+### Skill  
+  
+Sygnatura metody:  
+  
+**Double Skill(System.String)**  
+  
+#### Parametry  
+* name: Skill name.  
+  
+Opis:  
+  
+**Zwraca bazową wartość umiejętności.**  
+  
+Przykład:  
+  
+```python  
+if Skill("hiding") < 100:  
+```  
+  
+### SkillState  
+  
+Sygnatura metody:  
+  
+**System.String SkillState(System.String)**  
+  
+#### Parametry  
+* name: Skill name.  
+  
+Opis:  
+  
+**Zwraca obecny status trybu przyrostu umiejętności. Dopuszczalne wartości zwracane: "up", "down", "locked".**  
+  
+Przykład:  
+  
+```python  
+if SkillState("hiding') == "locked":  
+```  
+  
+### UseSkill  
+  
+Sygnatura metody:  
+  
+**Void UseSkill(System.String)**  
+  
+#### Parametry  
+* skill: Skill name.  
+  
+Opis:  
+  
+**Używa wybraną umiejętność.**  
+  
+Przykład:  
+  
+```python  
+UseSkill("Hiding")  
+```  
+  
+
+
+
+## Types  
+### LockStatus  
+* Up  
+* Down  
+* Locked  
+  
+### StatType  
+* Str  
+* Dex  
+* Int  
+  

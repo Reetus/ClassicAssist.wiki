@@ -1,0 +1,237 @@
+# Lista komend makr  
+Utworzono na 15.06.2020 07:15:42  
+Wersja: 0.2.109.0  
+Aru (ŁCh)  
+  
+## Wiadomość  
+### AllyMsg  
+  
+Sygnatura metody:  
+  
+**Void AllyMsg(System.String)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+  
+Opis:  
+  
+**Wysyła wiadomość do sojuszników na czacie.**  
+  
+Przykład:  
+  
+```python  
+AllyMsg("alert")  
+```  
+  
+### CancelPrompt  
+  
+Sygnatura metody:  
+  
+**Void CancelPrompt()**  
+  
+Opis:  
+  
+**Anuluje prompt (np. podczas zapytania o wskazanie obiektu).**  
+  
+Przykład:  
+  
+```python  
+CancelPrompt()  
+```  
+  
+### ChatMsg  
+  
+Sygnatura metody:  
+  
+**Void ChatMsg(System.String)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+  
+Opis:  
+  
+**Wysyła wiadomość na chacie.**  
+  
+Przykład:  
+  
+```python  
+ChatMsg("Mary had a little lamb")  
+```  
+  
+### EmoteMsg  
+  
+Sygnatura metody:  
+  
+**Void EmoteMsg(System.String)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+  
+Opis:  
+  
+**Użycie emocji w grze.**  
+  
+Przykład:  
+  
+```python  
+EmoteMsg("hi")  
+```  
+  
+### GuildMsg  
+  
+Sygnatura metody:  
+  
+**Void GuildMsg(System.String)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+  
+Opis:  
+  
+**Wysyła wiadomość do czatu gildii.**  
+  
+Przykład:  
+  
+```python  
+GuildMsg("alert")  
+```  
+  
+### HeadMsg  
+  
+Sygnatura metody:  
+  
+**Void HeadMsg(System.String, System.Object, Int32)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* hue: Item Hue or -1 for any. (Opcjonalny)  
+  
+Opis:  
+  
+**Wyświetla wiadomość nad głową obiektu mobile lub nad przedmiotem.**  
+  
+Przykład:  
+  
+```python  
+HeadMsg("hi", "backpack")  
+```  
+  
+### Msg  
+  
+Sygnatura metody:  
+  
+**Void Msg(System.String, Int32)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+* hue: Item Hue or -1 for any. (Opcjonalny)  
+  
+Opis:  
+  
+**Używanie mówienia postaci. Opcjonalnie można podać kolor.**  
+  
+Przykład:  
+  
+```python  
+Msg("hi")  
+```  
+  
+### PartyMsg  
+  
+Sygnatura metody:  
+  
+**Void PartyMsg(System.String)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+  
+Opis:  
+  
+**Wysyła wiadomść do czatu sprzymieżeńców.**  
+  
+Przykład:  
+  
+```python  
+PartyMsg("alert")  
+```  
+  
+### PromptMsg  
+  
+Sygnatura metody:  
+  
+**Void PromptMsg(System.String)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+  
+Opis:  
+  
+**Sends the specified message as a prompt response**  
+  
+Przykład:  
+  
+```python  
+PromptMsg("hello")  
+```  
+  
+### WaitForPrompt  
+  
+Sygnatura metody:  
+  
+**Boolean WaitForPrompt(Int32)**  
+  
+#### Parametry  
+* timeout: Timeout specified in milliseconds.  
+  
+Opis:  
+  
+**Czeka określoną ilość czasu aż pojawi się pakiet z wybranym obiektem za pomocą wbudowanego narzędzia gry.**  
+  
+Przykład:  
+  
+```python  
+WaitForPrompt(5000)  
+```  
+  
+### WhisperMsg  
+  
+Sygnatura metody:  
+  
+**Void WhisperMsg(System.String)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+  
+Opis:  
+  
+**Szepcze postacią gracza dany tekst.**  
+  
+Przykład:  
+  
+```python  
+WhisperMsg("hi")  
+```  
+  
+### YellMsg  
+  
+Sygnatura metody:  
+  
+**Void YellMsg(System.String)**  
+  
+#### Parametry  
+* message: String value - See description for usage.  
+  
+Opis:  
+  
+**Wyrzykuje postacią gracza dany tekst.**  
+  
+Przykład:  
+  
+```python  
+YellMsg("hi")  
+```  
+  
+
+
+

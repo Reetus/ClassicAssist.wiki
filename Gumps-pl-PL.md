@@ -1,0 +1,156 @@
+# Lista komend makr  
+Utworzono na 15.06.2020 07:15:42  
+Wersja: 0.2.109.0  
+Aru (ŁCh)  
+  
+## Gumps  
+### CloseGump  
+  
+Sygnatura metody:  
+  
+**Void CloseGump(Int32)**  
+  
+#### Parametry  
+* serial: An entity serial such as 0xf00ff00f.  
+  
+Opis:  
+  
+**Zamyka podanego gumpa.**  
+  
+Przykład:  
+  
+```python  
+CloseGump(0x454ddef)  
+```  
+  
+### GumpExists  
+  
+Sygnatura metody:  
+  
+**Boolean GumpExists(UInt32)**  
+  
+Opis:  
+  
+**Sprawdza czy gump istnieje czy nie**  
+  
+Przykład:  
+  
+```python  
+if GumpExists(0xff):  
+```  
+  
+### InGump  
+  
+Sygnatura metody:  
+  
+**Boolean InGump(UInt32, System.String)**  
+  
+#### Parametry  
+* gumpid: An entity serial in integer or hex format, or an alias string such as "self".  
+* text: String value - See description for usage.  
+  
+Opis:  
+  
+**Sprawdza czy podany tekst występuje w gumpie**  
+  
+Przykład:  
+  
+```python  
+if InGump(0xf00f, "lethal darts"):  
+```  
+  
+### OpenGuildGump  
+  
+Sygnatura metody:  
+  
+**Void OpenGuildGump()**  
+  
+Opis:  
+  
+**Otwiera gump Gildii.**  
+  
+Przykład:  
+  
+```python  
+OpenGuildGump()  
+```  
+  
+### OpenQuestsGump  
+  
+Sygnatura metody:  
+  
+**Void OpenQuestsGump()**  
+  
+Opis:  
+  
+**Otwiera ugump Questów.**  
+  
+Przykład:  
+  
+```python  
+OpenQuestsGump()  
+```  
+  
+### OpenVirtueGump  
+  
+Sygnatura metody:  
+  
+**Void OpenVirtueGump(System.Object)**  
+  
+#### Parametry  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+  
+Opis:  
+  
+**Otwiera gump Cnót podanego serialu/aliasu (domyślnie wybrana jest postać gracza).**  
+  
+Przykład:  
+  
+```python  
+OpenVirtueGump("enemy")  
+```  
+  
+### ReplyGump  
+  
+Sygnatura metody:  
+  
+**Void ReplyGump(UInt32, Int32, Int32[])**  
+  
+#### Parametry  
+* gumpid: ItemID / Graphic such as  0x3db.  
+* buttonid: Gump button ID.  
+* switches: Integer value - See description for usage. (Opcjonalny)  
+  
+Opis:  
+  
+**Wysyła polecenie ponownego wciśnięcia przycisku. Parametrami są gumpID i buttonID**  
+  
+Przykład:  
+  
+```python  
+ReplyGump(0xff, 0)  
+```  
+  
+### WaitForGump  
+  
+Sygnatura metody:  
+  
+**Boolean WaitForGump(UInt32, Int32)**  
+  
+#### Parametry  
+* gumpid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
+* timeout: Timeout specified in milliseconds. (Opcjonalny)  
+  
+Opis:  
+  
+**Czeka na pakiet gumpa, opcjonalne parametry to gumpID oraz timeout.**  
+  
+Przykład:  
+  
+```python  
+WaitForGump(0xff, 5000)  
+```  
+  
+
+
+
