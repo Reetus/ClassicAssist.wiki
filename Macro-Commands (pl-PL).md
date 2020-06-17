@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 15.06.2020 07:24:57  
-Wersja: 0.2.109.178  
+Utworzono na 17.06.2020 13:59:37  
+Wersja: 0.2.111.179  
 Aru (ŁCh)  
   
 ## [Agenci](Agenci-pl-PL)  
@@ -175,6 +175,9 @@ Aru (ŁCh)
 [Replay](Makra-pl-PL#Replay)  
 [Stop](Makra-pl-PL#Stop)  
 [StopAll](Makra-pl-PL#StopAll)  
+## [Menu](Menu-pl-PL)  
+[ReplyMenu](Menu-pl-PL#ReplyMenu)  
+[WaitForMenu](Menu-pl-PL#WaitForMenu)  
 ## [Poruszanie](Poruszanie-pl-PL)  
 [Run](Poruszanie-pl-PL#Run)  
 [SetForceWalk](Poruszanie-pl-PL#SetForceWalk)  

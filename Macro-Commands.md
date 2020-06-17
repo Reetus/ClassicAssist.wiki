@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/15/2020 7:24:56 AM  
-Version: 0.2.109.178  
+Generated on 6/17/2020 1:59:37 PM  
+Version: 0.2.111.179  
   
 ## [Abilities](Abilities)  
 [ClearAbility](Abilities#ClearAbility)  
@@ -150,6 +150,9 @@ Version: 0.2.109.178
 [SetQuietMode](Main#SetQuietMode)  
 [SysMessage](Main#SysMessage)  
 [WarMode](Main#WarMode)  
+## [Menus](Menus)  
+[ReplyMenu](Menus#ReplyMenu)  
+[WaitForMenu](Menus#WaitForMenu)  
 ## [Messages](Messages)  
 [AllyMsg](Messages#AllyMsg)  
 [CancelPrompt](Messages#CancelPrompt)  
