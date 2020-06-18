@@ -1,9 +1,28 @@
 # Lista komend makr  
-Utworzono na 18.06.2020 01:23:02  
-Wersja: 0.2.112.180  
+Utworzono na 18.06.2020 08:07:47  
+Wersja: 0.2.112.181  
 Aru (ŁCh)  
   
 ## Menu  
+### CloseMenu  
+  
+Sygnatura metody:  
+  
+**Void CloseMenu(Int32)**  
+  
+#### Parametry  
+* gumpid: ItemID / Graphic such as  0x3db.  
+  
+Opis:  
+  
+**Closes the specified menu id**  
+  
+Przykład:  
+  
+```python  
+CloseMenu(0x1d1)  
+```  
+  
 ### InMenu  
   
 Sygnatura metody:  
@@ -24,11 +43,10 @@ Przykład:
 UseSkill('Tracking')
 WaitForMenu(0x1d0, 5000)
 ReplyMenu(0x1d0, 3, 0x2106, 0)
-# Pass False to allow the menu to be displayed
-WaitForMenu(0x1d1, 5000, False)
+WaitForMenu(0x1d1, 5000)
 if InMenu(0x1d1, 'Omar'):
  HeadMsg('Omar is in range', 'self')
-  
+CloseMenu(0x1d1)  
 ```  
   
 ### MenuExists  
@@ -73,12 +91,11 @@ ReplyMenu(0x1d0, 3, 0x2106, 0)
   
 Sygnatura metody:  
   
-**Boolean WaitForMenu(Int32, Int32, Boolean)**  
+**Boolean WaitForMenu(Int32, Int32)**  
   
 #### Parametry  
 * gumpid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
 * timeout: Timeout specified in milliseconds. (Opcjonalny)  
-* filter: True/False value, see description for usage. (Opcjonalny)  
   
 Opis:  
   
@@ -90,8 +107,7 @@ Przykład:
 UseSkill('Tracking')
 WaitForMenu(0x1d0, 5000)
 ReplyMenu(0x1d0, 3, 0x2106, 0)
-# Pass False to allow the menu to be displayed
-WaitForMenu(0x1d1, 5000, False)  
+WaitForMenu(0x1d1, 5000)  
 ```  
   
 

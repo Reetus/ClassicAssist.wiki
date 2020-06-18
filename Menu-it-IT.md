@@ -1,9 +1,28 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 18/06/2020 01:23:02  
-Versione: 0.2.112.180  
+Generato il 18/06/2020 08:07:47  
+Versione: 0.2.112.181  
 Tradotto da riin4  
   
 ## Menu  
+### CloseMenu  
+  
+Sintassi del comando:  
+  
+**Void CloseMenu(Int32)**  
+  
+#### Parameters  
+* gumpid: ItemID / Graphic such as  0x3db.  
+  
+Descrizione:  
+  
+**Closes the specified menu id**  
+  
+Esempio:  
+  
+```python  
+CloseMenu(0x1d1)  
+```  
+  
 ### InMenu  
   
 Sintassi del comando:  
@@ -24,11 +43,10 @@ Esempio:
 UseSkill('Tracking')
 WaitForMenu(0x1d0, 5000)
 ReplyMenu(0x1d0, 3, 0x2106, 0)
-# Pass False to allow the menu to be displayed
-WaitForMenu(0x1d1, 5000, False)
+WaitForMenu(0x1d1, 5000)
 if InMenu(0x1d1, 'Omar'):
  HeadMsg('Omar is in range', 'self')
-  
+CloseMenu(0x1d1)  
 ```  
   
 ### MenuExists  
@@ -73,12 +91,11 @@ ReplyMenu(0x1d0, 3, 0x2106, 0)
   
 Sintassi del comando:  
   
-**Boolean WaitForMenu(Int32, Int32, Boolean)**  
+**Boolean WaitForMenu(Int32, Int32)**  
   
 #### Parameters  
 * gumpid: ItemID / Graphic such as  0x3db. (Optional)  
 * timeout: Timeout specified in milliseconds. (Optional)  
-* filter: True/False value, see description for usage. (Optional)  
   
 Descrizione:  
   
@@ -90,8 +107,7 @@ Esempio:
 UseSkill('Tracking')
 WaitForMenu(0x1d0, 5000)
 ReplyMenu(0x1d0, 3, 0x2106, 0)
-# Pass False to allow the menu to be displayed
-WaitForMenu(0x1d1, 5000, False)  
+WaitForMenu(0x1d1, 5000)  
 ```  
   
 

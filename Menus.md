@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/18/2020 1:23:02 AM  
-Version: 0.2.112.180  
+Generated on 6/18/2020 8:07:47 AM  
+Version: 0.2.112.181  
   
 ## Menus  
 ### InMenu  
@@ -23,11 +23,10 @@ Example:
 UseSkill('Tracking')
 WaitForMenu(0x1d0, 5000)
 ReplyMenu(0x1d0, 3, 0x2106, 0)
-# Pass False to allow the menu to be displayed
-WaitForMenu(0x1d1, 5000, False)
+WaitForMenu(0x1d1, 5000)
 if InMenu(0x1d1, 'Omar'):
  HeadMsg('Omar is in range', 'self')
-  
+CloseMenu(0x1d1)  
 ```  
   
 ### MenuExists  
@@ -72,12 +71,11 @@ ReplyMenu(0x1d0, 3, 0x2106, 0)
   
 Method Signature:  
   
-**Boolean WaitForMenu(Int32, Int32, Boolean)**  
+**Boolean WaitForMenu(Int32, Int32)**  
   
 #### Parameters  
 * gumpid: ItemID / Graphic such as  0x3db. (Optional)  
 * timeout: Timeout specified in milliseconds. (Optional)  
-* filter: True/False value, see description for usage. (Optional)  
   
 Description:  
   
@@ -89,8 +87,7 @@ Example:
 UseSkill('Tracking')
 WaitForMenu(0x1d0, 5000)
 ReplyMenu(0x1d0, 3, 0x2106, 0)
-# Pass False to allow the menu to be displayed
-WaitForMenu(0x1d1, 5000, False)  
+WaitForMenu(0x1d1, 5000)  
 ```  
   
 
