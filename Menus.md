@@ -1,8 +1,51 @@
 # ClassicAssist Macro Commands  
-Generated on 6/17/2020 1:59:37 PM  
-Version: 0.2.111.179  
+Generated on 6/18/2020 1:23:02 AM  
+Version: 0.2.112.180  
   
 ## Menus  
+### InMenu  
+  
+Method Signature:  
+  
+**Boolean InMenu(Int32, System.String)**  
+  
+#### Parameters  
+* gumpid: ItemID / Graphic such as  0x3db.  
+* text: String value - See description for usage.  
+  
+Description:  
+  
+**Returns True if the menu title or entry titles contains the given text.**  
+  
+Example:  
+  
+```python  
+UseSkill('Tracking')
+WaitForMenu(0x1d0, 5000)
+ReplyMenu(0x1d0, 3, 0x2106, 0)
+# Pass False to allow the menu to be displayed
+WaitForMenu(0x1d1, 5000, False)
+if InMenu(0x1d1, 'Omar'):
+ HeadMsg('Omar is in range', 'self')
+  
+```  
+  
+### MenuExists  
+  
+Method Signature:  
+  
+**Boolean MenuExists(Int32)**  
+  
+Description:  
+  
+**Return true if the given menu id exists.**  
+  
+Example:  
+  
+```python  
+if MenuExists(0x1d1):  
+```  
+  
 ### ReplyMenu  
   
 Method Signature:  
@@ -22,18 +65,19 @@ Description:
 Example:  
   
 ```python  
-ReplyMenu(0xff, 0, 0xff, 0)  
+ReplyMenu(0x1d0, 3, 0x2106, 0)  
 ```  
   
 ### WaitForMenu  
   
 Method Signature:  
   
-**Boolean WaitForMenu(Int32, Int32)**  
+**Boolean WaitForMenu(Int32, Int32, Boolean)**  
   
 #### Parameters  
 * gumpid: ItemID / Graphic such as  0x3db. (Optional)  
 * timeout: Timeout specified in milliseconds. (Optional)  
+* filter: True/False value, see description for usage. (Optional)  
   
 Description:  
   
@@ -42,7 +86,11 @@ Description:
 Example:  
   
 ```python  
-WaitForMenu(0xff, 5000)  
+UseSkill('Tracking')
+WaitForMenu(0x1d0, 5000)
+ReplyMenu(0x1d0, 3, 0x2106, 0)
+# Pass False to allow the menu to be displayed
+WaitForMenu(0x1d1, 5000, False)  
 ```  
   
 

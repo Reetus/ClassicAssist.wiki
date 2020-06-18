@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.06.2020 13:59:37  
-Wersja: 0.2.111.179  
+Utworzono na 18.06.2020 01:23:02  
+Wersja: 0.2.112.180  
 Aru (ŁCh)  
   
 ## [Agenci](Agenci-pl-PL)  
@@ -176,6 +176,8 @@ Aru (ŁCh)
 [Stop](Makra-pl-PL#Stop)  
 [StopAll](Makra-pl-PL#StopAll)  
 ## [Menu](Menu-pl-PL)  
+[InMenu](Menu-pl-PL#InMenu)  
+[MenuExists](Menu-pl-PL#MenuExists)  
 [ReplyMenu](Menu-pl-PL#ReplyMenu)  
 [WaitForMenu](Menu-pl-PL#WaitForMenu)  
 ## [Poruszanie](Poruszanie-pl-PL)  

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 17/06/2020 13:59:37  
-Versione: 0.2.111.179  
+Generato il 18/06/2020 01:23:02  
+Versione: 0.2.112.180  
 Tradotto da riin4  
   
 ## [Abilità](Abilita-it-IT)  
@@ -134,6 +134,8 @@ Tradotto da riin4
 [PushList](Liste-it-IT#PushList)  
 [RemoveList](Liste-it-IT#RemoveList)  
 ## [Menu](Menu-it-IT)  
+[InMenu](Menu-it-IT#InMenu)  
+[MenuExists](Menu-it-IT#MenuExists)  
 [ReplyMenu](Menu-it-IT#ReplyMenu)  
 [WaitForMenu](Menu-it-IT#WaitForMenu)  
 ## [Messaggi](Messaggi-it-IT)  
