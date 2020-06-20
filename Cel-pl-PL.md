@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 20.06.2020 00:07:34  
-Wersja: 0.2.114.183  
+Utworzono na 20.06.2020 04:32:16  
+Wersja: 0.2.114.184  
 Aru (ŁCh)  
   
 ## Cel  
@@ -248,12 +248,13 @@ TargetGround(0x190, -1, 10)
   
 Sygnatura metody:  
   
-**Void TargetTileOffset(Int32, Int32, Int32)**  
+**Void TargetTileOffset(Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
 * xoffset: X Coordinate offset.  
 * yoffset: Y Coordinate offset.  
 * zoffset: Y Coordinate offset.  
+* itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
   
 Opis:  
   
@@ -270,12 +271,13 @@ TargetTileOffset(0, 1, 0)
   
 Sygnatura metody:  
   
-**Void TargetTileRelative(System.Object, Int32, Boolean)**  
+**Void TargetTileRelative(System.Object, Int32, Boolean, Int32)**  
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* distance: Not specified - See description for usage.  
-* reverse: Not specified - See description for usage. (Opcjonalny)  
+* distance: Integer value - See description for usage.  
+* reverse: True/False value, see description for usage. (Opcjonalny)  
+* itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
   
 Opis:  
   
@@ -312,12 +314,13 @@ UseType(0xff, 0, 3)
   
 Sygnatura metody:  
   
-**Void TargetXYZ(Int32, Int32, Int32)**  
+**Void TargetXYZ(Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
 * x: X Coordinate.  
 * y: Y Coordinate.  
 * z: Z Coordinate.  
+* itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
   
 Opis:  
   

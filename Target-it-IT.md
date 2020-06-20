@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 20/06/2020 00:07:34  
-Versione: 0.2.114.183  
+Generato il 20/06/2020 04:32:16  
+Versione: 0.2.114.184  
 Tradotto da riin4  
   
 ## Target  
@@ -248,12 +248,13 @@ TargetGround(0x190, -1, 10)
   
 Sintassi del comando:  
   
-**Void TargetTileOffset(Int32, Int32, Int32)**  
+**Void TargetTileOffset(Int32, Int32, Int32, Int32)**  
   
 #### Parameters  
 * xoffset: X Coordinate offset.  
 * yoffset: Y Coordinate offset.  
 * zoffset: Y Coordinate offset.  
+* itemid: ItemID / Graphic such as  0x3db. (Optional)  
   
 Descrizione:  
   
@@ -270,12 +271,13 @@ TargetTileOffset(0, 1, 0)
   
 Sintassi del comando:  
   
-**Void TargetTileRelative(System.Object, Int32, Boolean)**  
+**Void TargetTileRelative(System.Object, Int32, Boolean, Int32)**  
   
 #### Parameters  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* distance: Not specified - See description for usage.  
-* reverse: Not specified - See description for usage. (Optional)  
+* distance: Integer value - See description for usage.  
+* reverse: True/False value, see description for usage. (Optional)  
+* itemid: ItemID / Graphic such as  0x3db. (Optional)  
   
 Descrizione:  
   
@@ -312,12 +314,13 @@ UseType(0xff, 0, 3)
   
 Sintassi del comando:  
   
-**Void TargetXYZ(Int32, Int32, Int32)**  
+**Void TargetXYZ(Int32, Int32, Int32, Int32)**  
   
 #### Parameters  
 * x: X Coordinate.  
 * y: Y Coordinate.  
 * z: Z Coordinate.  
+* itemid: ItemID / Graphic such as  0x3db. (Optional)  
   
 Descrizione:  
   

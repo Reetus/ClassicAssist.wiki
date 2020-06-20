@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/20/2020 12:07:34 AM  
-Version: 0.2.114.183  
+Generated on 6/20/2020 4:32:16 AM  
+Version: 0.2.114.184  
   
 ## Target  
 ### CancelTarget  
@@ -247,12 +247,13 @@ TargetGround(0x190, -1, 10)
   
 Method Signature:  
   
-**Void TargetTileOffset(Int32, Int32, Int32)**  
+**Void TargetTileOffset(Int32, Int32, Int32, Int32)**  
   
 #### Parameters  
 * xoffset: X Coordinate offset.  
 * yoffset: Y Coordinate offset.  
 * zoffset: Y Coordinate offset.  
+* itemid: ItemID / Graphic such as  0x3db. (Optional)  
   
 Description:  
   
@@ -269,12 +270,13 @@ TargetTileOffset(0, 1, 0)
   
 Method Signature:  
   
-**Void TargetTileRelative(System.Object, Int32, Boolean)**  
+**Void TargetTileRelative(System.Object, Int32, Boolean, Int32)**  
   
 #### Parameters  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* distance: Not specified - See description for usage.  
-* reverse: Not specified - See description for usage. (Optional)  
+* distance: Integer value - See description for usage.  
+* reverse: True/False value, see description for usage. (Optional)  
+* itemid: ItemID / Graphic such as  0x3db. (Optional)  
   
 Description:  
   
@@ -311,12 +313,13 @@ UseType(0xff, 0, 3)
   
 Method Signature:  
   
-**Void TargetXYZ(Int32, Int32, Int32)**  
+**Void TargetXYZ(Int32, Int32, Int32, Int32)**  
   
 #### Parameters  
 * x: X Coordinate.  
 * y: Y Coordinate.  
 * z: Z Coordinate.  
+* itemid: ItemID / Graphic such as  0x3db. (Optional)  
   
 Description:  
   
