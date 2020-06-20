@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 19/06/2020 15:21:59  
-Versione: 0.2.113.182  
+Generato il 20/06/2020 00:07:34  
+Versione: 0.2.114.183  
 Tradotto da riin4  
   
 ## Skills  
@@ -61,6 +61,25 @@ Esempio:
   
 ```python  
 if Skill("hiding") < 100:  
+```  
+  
+### SkillCap  
+  
+Sintassi del comando:  
+  
+**Double SkillCap(System.String)**  
+  
+#### Parameters  
+* name: Skill name.  
+  
+Descrizione:  
+  
+**Returns the skill cap for the specified skill**  
+  
+Esempio:  
+  
+```python  
+if SkillCap("Blacksmithy") == 120:  
 ```  
   
 ### SkillState  

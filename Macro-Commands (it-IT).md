@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 19/06/2020 15:21:59  
-Versione: 0.2.113.182  
+Generato il 20/06/2020 00:07:34  
+Versione: 0.2.114.183  
 Tradotto da riin4  
   
 ## [Abilità](Abilita-it-IT)  
@@ -184,6 +184,7 @@ Tradotto da riin4
 [SetSkill](Skills-it-IT#SetSkill)  
 [SetStatus](Skills-it-IT#SetStatus)  
 [Skill](Skills-it-IT#Skill)  
+[SkillCap](Skills-it-IT#SkillCap)  
 [SkillState](Skills-it-IT#SkillState)  
 [UseSkill](Skills-it-IT#UseSkill)  
 ## [Spells](Spells-it-IT)  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/19/2020 3:21:59 PM  
-Version: 0.2.113.182  
+Generated on 6/20/2020 12:07:34 AM  
+Version: 0.2.114.183  
   
 ## Skills  
 ### SetSkill  
@@ -60,6 +60,25 @@ Example:
   
 ```python  
 if Skill("hiding") < 100:  
+```  
+  
+### SkillCap  
+  
+Method Signature:  
+  
+**Double SkillCap(System.String)**  
+  
+#### Parameters  
+* name: Skill name.  
+  
+Description:  
+  
+**Returns the skill cap for the specified skill**  
+  
+Example:  
+  
+```python  
+if SkillCap("Blacksmithy") == 120:  
 ```  
   
 ### SkillState  

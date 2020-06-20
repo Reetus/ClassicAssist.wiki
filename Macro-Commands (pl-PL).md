@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 19.06.2020 15:21:59  
-Wersja: 0.2.113.182  
+Utworzono na 20.06.2020 00:07:34  
+Wersja: 0.2.114.183  
 Aru (ŁCh)  
   
 ## [Agenci](Agenci-pl-PL)  
@@ -191,6 +191,7 @@ Aru (ŁCh)
 [SetSkill](Skille-pl-PL#SetSkill)  
 [SetStatus](Skille-pl-PL#SetStatus)  
 [Skill](Skille-pl-PL#Skill)  
+[SkillCap](Skille-pl-PL#SkillCap)  
 [SkillState](Skille-pl-PL#SkillState)  
 [UseSkill](Skille-pl-PL#UseSkill)  
 ## [Umiejętności...](Umiejetnosci...-pl-PL)  
