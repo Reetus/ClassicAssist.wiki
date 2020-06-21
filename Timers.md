@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/21/2020 8:33:30 PM  
-Version: 0.2.115.186  
+Generated on 6/21/2020 11:15:02 PM  
+Version: 0.2.115.187  
   
 ## Timers  
 ### CreateTimer  
