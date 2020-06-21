@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/20/2020 8:24:20 AM  
-Version: 0.2.114.185  
+Generated on 6/21/2020 8:33:30 PM  
+Version: 0.2.115.186  
   
 ## Target  
 ### CancelTarget  
@@ -301,12 +301,12 @@ Method Signature:
   
 Description:  
   
-**Use specified type in player backpack, optional parameters for hue and search level.**  
+**Target specified type in player backpack, optional parameters for hue and search level.**  
   
 Example:  
   
 ```python  
-UseType(0xff, 0, 3)  
+TargetType(0xff, 0, 3)  
 ```  
   
 ### TargetXYZ  
