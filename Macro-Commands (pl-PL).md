@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.06.2020 23:15:02  
-Wersja: 0.2.115.187  
+Utworzono na 24.06.2020 10:25:36  
+Wersja: 0.2.118.188  
 Aru (ŁCh)  
   
 ## [Agenci](Agenci-pl-PL)  
@@ -147,6 +147,7 @@ Aru (ŁCh)
 [WarMode](Glowne-pl-PL#WarMode)  
 ## [Gumps](Gumps-pl-PL)  
 [CloseGump](Gumps-pl-PL#CloseGump)  
+[ConfirmPrompt](Gumps-pl-PL#ConfirmPrompt)  
 [GumpExists](Gumps-pl-PL#GumpExists)  
 [InGump](Gumps-pl-PL#InGump)  
 [OpenGuildGump](Gumps-pl-PL#OpenGuildGump)  

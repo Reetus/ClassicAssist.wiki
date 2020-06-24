@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/21/2020 11:15:02 PM  
-Version: 0.2.115.187  
+Generated on 6/24/2020 10:25:36 AM  
+Version: 0.2.118.188  
   
 ## Main  
 ### Hotkeys  
@@ -100,7 +100,10 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Description:  
   
@@ -116,10 +119,7 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Description:  
   

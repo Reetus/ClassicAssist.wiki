@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/21/2020 11:15:02 PM  
-Version: 0.2.115.187  
+Generated on 6/24/2020 10:25:36 AM  
+Version: 0.2.118.188  
   
 ## Gumps  
 ### CloseGump  
@@ -20,6 +20,25 @@ Example:
   
 ```python  
 CloseGump(0x454ddef)  
+```  
+  
+### ConfirmPrompt  
+  
+Method Signature:  
+  
+**Boolean ConfirmPrompt(System.String, Boolean)**  
+  
+Description:  
+  
+**Displays an ingame prompt with the specified message, returns True if Okay was press, False if not.**  
+  
+Example:  
+  
+```python  
+res = ConfirmPrompt("Play macro?")
+
+if res:
+ PlayMacro("Macro")  
 ```  
   
 ### GumpExists  

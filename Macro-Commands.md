@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 6/21/2020 11:15:02 PM  
-Version: 0.2.115.187  
+Generated on 6/24/2020 10:25:36 AM  
+Version: 0.2.118.188  
   
 ## [Abilities](Abilities)  
 [ClearAbility](Abilities#ClearAbility)  
@@ -112,6 +112,7 @@ Version: 0.2.115.187
 [Z](Entity#Z)  
 ## [Gumps](Gumps)  
 [CloseGump](Gumps#CloseGump)  
+[ConfirmPrompt](Gumps#ConfirmPrompt)  
 [GumpExists](Gumps#GumpExists)  
 [InGump](Gumps#InGump)  
 [OpenGuildGump](Gumps#OpenGuildGump)  

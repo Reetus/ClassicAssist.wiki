@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/06/2020 23:15:02  
-Versione: 0.2.115.187  
+Generato il 24/06/2020 10:25:36  
+Versione: 0.2.118.188  
 Tradotto da riin4  
   
 ## Gumps  
@@ -21,6 +21,25 @@ Esempio:
   
 ```python  
 CloseGump(0x454ddef)  
+```  
+  
+### ConfirmPrompt  
+  
+Sintassi del comando:  
+  
+**Boolean ConfirmPrompt(System.String, Boolean)**  
+  
+Descrizione:  
+  
+**Displays an ingame prompt with the specified message, returns True if Okay was press, False if not.**  
+  
+Esempio:  
+  
+```python  
+res = ConfirmPrompt("Play macro?")
+
+if res:
+ PlayMacro("Macro")  
 ```  
   
 ### GumpExists  

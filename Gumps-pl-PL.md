@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.06.2020 23:15:02  
-Wersja: 0.2.115.187  
+Utworzono na 24.06.2020 10:25:36  
+Wersja: 0.2.118.188  
 Aru (ŁCh)  
   
 ## Gumps  
@@ -21,6 +21,25 @@ Przykład:
   
 ```python  
 CloseGump(0x454ddef)  
+```  
+  
+### ConfirmPrompt  
+  
+Sygnatura metody:  
+  
+**Boolean ConfirmPrompt(System.String, Boolean)**  
+  
+Opis:  
+  
+**Displays an ingame prompt with the specified message, returns True if Okay was press, False if not.**  
+  
+Przykład:  
+  
+```python  
+res = ConfirmPrompt("Play macro?")
+
+if res:
+ PlayMacro("Macro")  
 ```  
   
 ### GumpExists  
