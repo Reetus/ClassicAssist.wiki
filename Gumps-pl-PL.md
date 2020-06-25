@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 24.06.2020 10:25:36  
-Wersja: 0.2.118.188  
+Utworzono na 25.06.2020 01:23:00  
+Wersja: 0.2.119.189  
 Aru (ŁCh)  
   
 ## Gumps  
@@ -31,7 +31,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Displays an ingame prompt with the specified message, returns True if Okay was press, False if not.**  
+**Displays an ingame prompt with the specified message, returns True if Okay was pressed, False if not.**  
   
 Przykład:  
   

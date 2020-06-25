@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Agenti  
@@ -10,8 +10,8 @@ Sintassi del comando:
   
 **Int32 Counter(System.String)**  
   
-#### Parameters  
-* name: Agent entry name.  
+#### Parametri  
+* name: Nome Agent.  
   
 Descrizione:  
   
@@ -29,8 +29,8 @@ Sintassi del comando:
   
 **Void Dress(System.String)**  
   
-#### Parameters  
-* name: Agent entry name. (Optional)  
+#### Parametri  
+* name: Nome Agent. (Opzionale)  
   
 Descrizione:  
   
@@ -80,10 +80,10 @@ Sintassi del comando:
   
 **Void Organizer(System.String, System.Object, System.Object)**  
   
-#### Parameters  
-* name: Agent entry name.  
-* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
-* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* name: Nome Agent.  
+* sourcecontainer: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+* destinationcontainer: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -117,8 +117,8 @@ Sintassi del comando:
   
 **Void SetAutolootContainer(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -136,8 +136,8 @@ Sintassi del comando:
   
 **Void Undress(System.String)**  
   
-#### Parameters  
-* name: Agent entry name.  
+#### Parametri  
+* name: Nome Agent.  
   
 Descrizione:  
   

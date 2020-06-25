@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Alias  
@@ -10,8 +10,8 @@ Sintassi del comando:
   
 **Boolean FindAlias(System.String)**  
   
-#### Parameters  
-* aliasname: Alias name.  
+#### Parametri  
+* aliasname: Nome Alias.  
   
 Descrizione:  
   
@@ -29,8 +29,8 @@ Sintassi del comando:
   
 **Int32 GetAlias(System.String)**  
   
-#### Parameters  
-* aliasname: Alias name.  
+#### Parametri  
+* aliasname: Nome Alias.  
   
 Descrizione:  
   
@@ -48,8 +48,8 @@ Sintassi del comando:
   
 **Int32 PromptAlias(System.String)**  
   
-#### Parameters  
-* aliasname: Alias name.  
+#### Parametri  
+* aliasname: Nome Alias.  
   
 Descrizione:  
   
@@ -67,9 +67,9 @@ Sintassi del comando:
   
 **Void SetAlias(System.String, System.Object)**  
   
-#### Parameters  
-* aliasname: Alias name.  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* aliasname: Nome Alias.  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -87,9 +87,9 @@ Sintassi del comando:
   
 **Void SetMacroAlias(System.String, System.Object)**  
   
-#### Parameters  
-* aliasname: Alias name.  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* aliasname: Nome Alias.  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -107,8 +107,8 @@ Sintassi del comando:
   
 **Void UnsetAlias(System.String)**  
   
-#### Parameters  
-* aliasname: Alias name.  
+#### Parametri  
+* aliasname: Nome Alias.  
   
 Descrizione:  
   

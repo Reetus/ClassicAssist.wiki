@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Timers  
@@ -10,8 +10,8 @@ Sintassi del comando:
   
 **Void CreateTimer(System.String)**  
   
-#### Parameters  
-* name: Timer name.  
+#### Parametri  
+* name: Nome Timer.  
   
 Descrizione:  
   
@@ -29,8 +29,8 @@ Sintassi del comando:
   
 **Void RemoveTimer(System.String)**  
   
-#### Parameters  
-* name: Timer name.  
+#### Parametri  
+* name: Nome Timer.  
   
 Descrizione:  
   
@@ -48,9 +48,9 @@ Sintassi del comando:
   
 **Void SetTimer(System.String, Int32)**  
   
-#### Parameters  
-* name: An entity serial in integer or hex format, or an alias string such as "self".  
-* milliseconds: Integer value - See description for usage. (Optional)  
+#### Parametri  
+* name: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* milliseconds: Valore intero: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
@@ -68,8 +68,8 @@ Sintassi del comando:
   
 **Int64 Timer(System.String)**  
   
-#### Parameters  
-* name: Timer name.  
+#### Parametri  
+* name: Nome Timer.  
   
 Descrizione:  
   
@@ -87,8 +87,8 @@ Sintassi del comando:
   
 **Boolean TimerExists(System.String)**  
   
-#### Parameters  
-* name: Timer name.  
+#### Parametri  
+* name: Nome Timer.  
   
 Descrizione:  
   
@@ -106,8 +106,8 @@ Sintassi del comando:
   
 **Void TimerMsg(System.String)**  
   
-#### Parameters  
-* name: Timer name.  
+#### Parametri  
+* name: Nome Timer.  
   
 Descrizione:  
   

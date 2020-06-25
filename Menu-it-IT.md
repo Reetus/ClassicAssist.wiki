@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Menu  
@@ -10,8 +10,8 @@ Sintassi del comando:
   
 **Void CloseMenu(Int32)**  
   
-#### Parameters  
-* gumpid: ItemID / Graphic such as  0x3db.  
+#### Parametri  
+* gumpid: ID oggetto o ID grafico tipo 0x3db.  
   
 Descrizione:  
   
@@ -29,9 +29,9 @@ Sintassi del comando:
   
 **Boolean InMenu(Int32, System.String)**  
   
-#### Parameters  
-* gumpid: ItemID / Graphic such as  0x3db.  
-* text: String value - See description for usage.  
+#### Parametri  
+* gumpid: ID oggetto o ID grafico tipo 0x3db.  
+* text: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -71,11 +71,11 @@ Sintassi del comando:
   
 **Void ReplyMenu(Int32, Int32, Int32, Int32)**  
   
-#### Parameters  
-* gumpid: ItemID / Graphic such as  0x3db.  
-* buttonid: Gump button ID.  
-* itemid: ItemID / Graphic such as  0x3db. (Optional)  
-* hue: Item Hue or -1 for any. (Optional)  
+#### Parametri  
+* gumpid: ID oggetto o ID grafico tipo 0x3db.  
+* buttonid: ID tasto Gump.  
+* itemid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   
@@ -93,9 +93,9 @@ Sintassi del comando:
   
 **Boolean WaitForMenu(Int32, Int32)**  
   
-#### Parameters  
-* gumpid: ItemID / Graphic such as  0x3db. (Optional)  
-* timeout: Timeout specified in milliseconds. (Optional)  
+#### Parametri  
+* gumpid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
+* timeout: Timeout specificato in millisecondi. (Opzionale)  
   
 Descrizione:  
   

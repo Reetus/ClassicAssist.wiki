@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Azioni  
@@ -10,8 +10,8 @@ Sintassi del comando:
   
 **Void Attack(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -45,8 +45,8 @@ Sintassi del comando:
   
 **Void ClearHands(System.String)**  
   
-#### Parameters  
-* hand: Hand - "left", "right", or "both". (Optional)  
+#### Parametri  
+* hand: Equippa - "left", "right", o "both". (Opzionale)  
   
 Descrizione:  
   
@@ -80,8 +80,8 @@ Sintassi del comando:
   
 **Void ClickObject(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -99,8 +99,8 @@ Sintassi del comando:
   
 **Int32 Contents(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -118,9 +118,9 @@ Sintassi del comando:
   
 **Void ContextMenu(System.Object, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* entry: Context menu entry index number.  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* entry: Numero indice del menu contestuale.  
   
 Descrizione:  
   
@@ -138,9 +138,9 @@ Sintassi del comando:
   
 **Void EquipItem(System.Object, System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. See Also: [Layer](#Layer)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* layer: Stringa che rappresenta un layer, tipo "OneHanded" o "Talisman" etc. Guarda anche: [Layer](#Layer)  
   
 Descrizione:  
   
@@ -174,9 +174,9 @@ Sintassi del comando:
   
 **Void EquipType(Int32, System.Object)**  
   
-#### Parameters  
-* id: ItemID / Graphic such as  0x3db.  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. See Also: [Layer](#Layer)  
+#### Parametri  
+* id: ID oggetto o ID grafico tipo 0x3db.  
+* layer: Stringa che rappresenta un layer, tipo "OneHanded" o "Talisman" etc. Guarda anche: [Layer](#Layer)  
   
 Descrizione:  
   
@@ -194,11 +194,11 @@ Sintassi del comando:
   
 **Void Feed(System.Object, Int32, Int32, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* graphic: ItemID / Graphic such as  0x3db.  
-* amount: Integer representing an amount, ie 10. (Optional)  
-* hue: Item Hue or -1 for any. (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   
@@ -216,9 +216,9 @@ Sintassi del comando:
   
 **Boolean FindLayer(System.Object, System.Object)**  
   
-#### Parameters  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. See Also: [Layer](#Layer)  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* layer: Stringa che rappresenta un layer, tipo "OneHanded" o "Talisman" etc. Guarda anche: [Layer](#Layer)  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -236,9 +236,9 @@ Sintassi del comando:
   
 **Boolean InRegion(System.String, System.Object)**  
   
-#### Parameters  
-* attribute: String value - See description for usage. See Also: [RegionAttributes](#RegionAttributes)  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* attribute: Valore stringa: vedere la descrizione per l'utilizzo. Guarda anche: [RegionAttributes](#RegionAttributes)  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -272,9 +272,9 @@ Sintassi del comando:
   
 **Void Rename(System.Object, System.String)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* name: String representing a name, ie "Snoopy".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* name: Stringa che rappresenta un nome. Tipo "Snoopy".  
   
 Descrizione:  
   
@@ -292,8 +292,8 @@ Sintassi del comando:
   
 **Void ShowNames(System.String)**  
   
-#### Parameters  
-* showtype: Show type - "mobiles" or "corpses". See Also: [ShowNamesType](#ShowNamesType)  
+#### Parametri  
+* showtype: Mostra type - "mobiles" o "corpses". Guarda anche: [ShowNamesType](#ShowNamesType)  
   
 Descrizione:  
   
@@ -327,9 +327,9 @@ Sintassi del comando:
   
 **Void UseObject(System.Object, Boolean)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* skipqueue: Not specified - See description for usage. (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* skipqueue: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
@@ -347,9 +347,9 @@ Sintassi del comando:
   
 **Boolean UseOnce(Int32, Int32)**  
   
-#### Parameters  
-* graphic: ItemID / Graphic such as  0x3db.  
-* hue: Item Hue or -1 for any. (Optional)  
+#### Parametri  
+* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   
@@ -367,10 +367,10 @@ Sintassi del comando:
   
 **Void UseType(System.Object, Int32, System.Object)**  
   
-#### Parameters  
-* type: An entity serial in integer or hex format, or an alias string such as "self".  
-* hue: Item Hue or -1 for any. (Optional)  
-* container: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* type: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+* container: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -388,9 +388,9 @@ Sintassi del comando:
   
 **Boolean WaitForContents(System.Object, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* timeout: Timeout specified in milliseconds. (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* timeout: Timeout specificato in millisecondi. (Opzionale)  
   
 Descrizione:  
   
@@ -408,10 +408,10 @@ Sintassi del comando:
   
 **Boolean WaitForContext(System.Object, Int32, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* entry: Context menu entry index number.  
-* timeout: Timeout specified in milliseconds.  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* entry: Numero indice del menu contestuale.  
+* timeout: Timeout specificato in millisecondi.  
   
 Descrizione:  
   
@@ -426,7 +426,7 @@ WaitForContext(0x00aabbcc, 1, 5000)
 
 
 
-## Types  
+## Tipi  
 ### Layer  
 * Invalid  
 * OneHanded  

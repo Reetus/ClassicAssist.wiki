@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Gumps  
@@ -10,8 +10,8 @@ Sintassi del comando:
   
 **Void CloseGump(Int32)**  
   
-#### Parameters  
-* serial: An entity serial such as 0xf00ff00f.  
+#### Parametri  
+* serial: Un Seriale, per esempio 0xgfoijhd.  
   
 Descrizione:  
   
@@ -31,7 +31,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Displays an ingame prompt with the specified message, returns True if Okay was press, False if not.**  
+**Displays an ingame prompt with the specified message, returns True if Okay was pressed, False if not.**  
   
 Esempio:  
   
@@ -64,9 +64,9 @@ Sintassi del comando:
   
 **Boolean InGump(UInt32, System.String)**  
   
-#### Parameters  
-* gumpid: An entity serial in integer or hex format, or an alias string such as "self".  
-* text: String value - See description for usage.  
+#### Parametri  
+* gumpid: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* text: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -116,8 +116,8 @@ Sintassi del comando:
   
 **Void OpenVirtueGump(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -135,10 +135,10 @@ Sintassi del comando:
   
 **Void ReplyGump(UInt32, Int32, Int32[])**  
   
-#### Parameters  
-* gumpid: ItemID / Graphic such as  0x3db.  
-* buttonid: Gump button ID.  
-* switches: Integer value - See description for usage. (Optional)  
+#### Parametri  
+* gumpid: ID oggetto o ID grafico tipo 0x3db.  
+* buttonid: ID tasto Gump.  
+* switches: Valore intero: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
@@ -156,9 +156,9 @@ Sintassi del comando:
   
 **Boolean WaitForGump(UInt32, Int32)**  
   
-#### Parameters  
-* gumpid: ItemID / Graphic such as  0x3db. (Optional)  
-* timeout: Timeout specified in milliseconds. (Optional)  
+#### Parametri  
+* gumpid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
+* timeout: Timeout specificato in millisecondi. (Opzionale)  
   
 Descrizione:  
   

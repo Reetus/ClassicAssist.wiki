@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Target  
@@ -42,11 +42,11 @@ Sintassi del comando:
   
 **Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
   
-#### Parameters  
-* notorieties:  . See Also: [TargetNotoriety](#TargetNotoriety)  
-* bodytype:  . (Optional) See Also: [TargetBodyType](#TargetBodyType)  
-* distance:  . (Optional) See Also: [TargetDistance](#TargetDistance)  
-* infliction:  . (Optional) See Also: [TargetInfliction](#TargetInfliction)  
+#### Parametri  
+* notorieties:  . Guarda anche: [TargetNotoriety](#TargetNotoriety)  
+* bodytype:  . (Opzionale) Guarda anche: [TargetBodyType](#TargetBodyType)  
+* distance:  . (Opzionale) Guarda anche: [TargetDistance](#TargetDistance)  
+* infliction:  . (Opzionale) Guarda anche: [TargetInfliction](#TargetInfliction)  
   
 Descrizione:  
   
@@ -69,11 +69,11 @@ Sintassi del comando:
   
 **Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
   
-#### Parameters  
-* notorieties:  . See Also: [TargetNotoriety](#TargetNotoriety)  
-* bodytype:  . (Optional) See Also: [TargetBodyType](#TargetBodyType)  
-* distance:  . (Optional) See Also: [TargetDistance](#TargetDistance)  
-* infliction:  . (Optional) See Also: [TargetInfliction](#TargetInfliction)  
+#### Parametri  
+* notorieties:  . Guarda anche: [TargetNotoriety](#TargetNotoriety)  
+* bodytype:  . (Opzionale) Guarda anche: [TargetBodyType](#TargetBodyType)  
+* distance:  . (Opzionale) Guarda anche: [TargetDistance](#TargetDistance)  
+* infliction:  . (Opzionale) Guarda anche: [TargetInfliction](#TargetInfliction)  
   
 Descrizione:  
   
@@ -91,10 +91,10 @@ Sintassi del comando:
   
 **Boolean GetFriendListOnly(System.String, System.String, System.String)**  
   
-#### Parameters  
-* distance:  . (Optional) See Also: [TargetDistance](#TargetDistance)  
-* targetinfliction:  . (Optional) See Also: [TargetInfliction](#TargetInfliction)  
-* bodytype:  . (Optional) See Also: [TargetBodyType](#TargetBodyType)  
+#### Parametri  
+* distance:  . (Opzionale) Guarda anche: [TargetDistance](#TargetDistance)  
+* targetinfliction:  . (Opzionale) Guarda anche: [TargetInfliction](#TargetInfliction)  
+* bodytype:  . (Opzionale) Guarda anche: [TargetBodyType](#TargetBodyType)  
   
 Descrizione:  
   
@@ -112,8 +112,8 @@ Sintassi del comando:
   
 **Void SetEnemy(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -131,8 +131,8 @@ Sintassi del comando:
   
 **Void SetFriend(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -150,8 +150,8 @@ Sintassi del comando:
   
 **Void SetLastTarget(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -169,10 +169,10 @@ Sintassi del comando:
   
 **Void Target(System.Object, Boolean, Boolean)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* checkrange: Not specified - See description for usage. (Optional)  
-* usequeue: Not specified - See description for usage. (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* checkrange: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
+* usequeue: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
@@ -190,9 +190,9 @@ Sintassi del comando:
   
 **Void TargetByResource(System.Object, System.String)**  
   
-#### Parameters  
-* toolobj: An entity serial in integer or hex format, or an alias string such as "self".  
-* resourcetype: String value - See description for usage. See Also: [TargetResourceType](#TargetResourceType)  
+#### Parametri  
+* toolobj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* resourcetype: Valore stringa: vedere la descrizione per l'utilizzo. Guarda anche: [TargetResourceType](#TargetResourceType)  
   
 Descrizione:  
   
@@ -210,8 +210,8 @@ Sintassi del comando:
   
 **Boolean TargetExists(System.String)**  
   
-#### Parameters  
-* targetexiststype: Target type - "harmful", "beneficial", or "neutral". (Optional) See Also: [TargetExistsType](#TargetExistsType)  
+#### Parametri  
+* targetexiststype: Tipo Target - "harmful", "beneficial", o "neutral". (Opzionale) Guarda anche: [TargetExistsType](#TargetExistsType)  
   
 Descrizione:  
   
@@ -229,10 +229,10 @@ Sintassi del comando:
   
 **Void TargetGround(System.Object, Int32, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* hue: Item Hue or -1 for any. (Optional)  
-* range: Range, ie 10. (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+* range: Raggio, per esempio 10. (Opzionale)  
   
 Descrizione:  
   
@@ -250,11 +250,11 @@ Sintassi del comando:
   
 **Void TargetTileOffset(Int32, Int32, Int32, Int32)**  
   
-#### Parameters  
+#### Parametri  
 * xoffset: X Coordinate offset.  
 * yoffset: Y Coordinate offset.  
 * zoffset: Y Coordinate offset.  
-* itemid: ItemID / Graphic such as  0x3db. (Optional)  
+* itemid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
   
 Descrizione:  
   
@@ -273,11 +273,11 @@ Sintassi del comando:
   
 **Void TargetTileRelative(System.Object, Int32, Boolean, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* distance: Integer value - See description for usage.  
-* reverse: True/False value, see description for usage. (Optional)  
-* itemid: ItemID / Graphic such as  0x3db. (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* distance: Valore intero: vedere la descrizione per l'utilizzo.  
+* reverse: Valore True/False, vedere la descrizione per l'uso. (Opzionale)  
+* itemid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
   
 Descrizione:  
   
@@ -295,10 +295,10 @@ Sintassi del comando:
   
 **Void TargetType(System.Object, Int32, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* hue: Item Hue or -1 for any. (Optional)  
-* range: Range, ie 10. (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+* range: Raggio, per esempio 10. (Opzionale)  
   
 Descrizione:  
   
@@ -316,11 +316,11 @@ Sintassi del comando:
   
 **Void TargetXYZ(Int32, Int32, Int32, Int32)**  
   
-#### Parameters  
+#### Parametri  
 * x: X Coordinate.  
 * y: Y Coordinate.  
 * z: Z Coordinate.  
-* itemid: ItemID / Graphic such as  0x3db. (Optional)  
+* itemid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
   
 Descrizione:  
   
@@ -338,8 +338,8 @@ Sintassi del comando:
   
 **Boolean WaitForTarget(Int32)**  
   
-#### Parameters  
-* timeout: Timeout specified in milliseconds. (Optional)  
+#### Parametri  
+* timeout: Timeout specificato in millisecondi. (Opzionale)  
   
 Descrizione:  
   
@@ -357,8 +357,8 @@ Sintassi del comando:
   
 **Boolean WaitForTargetOrFizzle(Int32)**  
   
-#### Parameters  
-* timeout: Timeout specified in milliseconds.  
+#### Parametri  
+* timeout: Timeout specificato in millisecondi.  
   
 Descrizione:  
   
@@ -389,7 +389,7 @@ if WaitingForTarget():
 
 
 
-## Types  
+## Tipi  
 ### TargetBodyType  
 * Any  
 * Humanoid  

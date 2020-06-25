@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Skills  
@@ -10,9 +10,9 @@ Sintassi del comando:
   
 **Void SetSkill(System.String, System.String)**  
   
-#### Parameters  
-* skill: Skill name.  
-* status: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+#### Parametri  
+* skill: Nome Skill.  
+* status: Lock Status - "up", "down", o "locked". Guarda anche: [LockStatus](#LockStatus)  
   
 Descrizione:  
   
@@ -30,9 +30,9 @@ Sintassi del comando:
   
 **Void SetStatus(System.String, System.String)**  
   
-#### Parameters  
-* stat: String value - See description for usage. See Also: [StatType](#StatType)  
-* lockstatus: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+#### Parametri  
+* stat: Valore stringa: vedere la descrizione per l'utilizzo. Guarda anche: [StatType](#StatType)  
+* lockstatus: Lock Status - "up", "down", o "locked". Guarda anche: [LockStatus](#LockStatus)  
   
 Descrizione:  
   
@@ -50,8 +50,8 @@ Sintassi del comando:
   
 **Double Skill(System.String)**  
   
-#### Parameters  
-* name: Skill name.  
+#### Parametri  
+* name: Nome Skill.  
   
 Descrizione:  
   
@@ -69,8 +69,8 @@ Sintassi del comando:
   
 **Double SkillCap(System.String)**  
   
-#### Parameters  
-* name: Skill name.  
+#### Parametri  
+* name: Nome Skill.  
   
 Descrizione:  
   
@@ -88,8 +88,8 @@ Sintassi del comando:
   
 **System.String SkillState(System.String)**  
   
-#### Parameters  
-* name: Skill name.  
+#### Parametri  
+* name: Nome Skill.  
   
 Descrizione:  
   
@@ -107,8 +107,8 @@ Sintassi del comando:
   
 **Void UseSkill(System.String)**  
   
-#### Parameters  
-* skill: Skill name.  
+#### Parametri  
+* skill: Nome Skill.  
   
 Descrizione:  
   
@@ -123,7 +123,7 @@ UseSkill("Hiding")
 
 
 
-## Types  
+## Tipi  
 ### LockStatus  
 * Up  
 * Down  

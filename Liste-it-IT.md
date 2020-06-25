@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Liste  
@@ -10,8 +10,8 @@ Sintassi del comando:
   
 **Void ClearList(System.String)**  
   
-#### Parameters  
-* listname: List name.  
+#### Parametri  
+* listname: Nome Lista.  
   
 Descrizione:  
   
@@ -29,8 +29,8 @@ Sintassi del comando:
   
 **Void CreateList(System.String)**  
   
-#### Parameters  
-* listname: List name.  
+#### Parametri  
+* listname: Nome Lista.  
   
 Descrizione:  
   
@@ -48,8 +48,8 @@ Sintassi del comando:
   
 **Int32[] GetList(System.String)**  
   
-#### Parameters  
-* listname: List name.  
+#### Parametri  
+* listname: Nome Lista.  
   
 Descrizione:  
   
@@ -67,9 +67,9 @@ Sintassi del comando:
   
 **Boolean InList(System.String, Int32)**  
   
-#### Parameters  
-* listname: List name.  
-* value: Integer value - See description for usage.  
+#### Parametri  
+* listname: Nome Lista.  
+* value: Valore intero: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -87,8 +87,8 @@ Sintassi del comando:
   
 **Int32 List(System.String)**  
   
-#### Parameters  
-* listname: List name.  
+#### Parametri  
+* listname: Nome Lista.  
   
 Descrizione:  
   
@@ -106,8 +106,8 @@ Sintassi del comando:
   
 **Boolean ListExists(System.String)**  
   
-#### Parameters  
-* listname: List name.  
+#### Parametri  
+* listname: Nome Lista.  
   
 Descrizione:  
   
@@ -125,9 +125,9 @@ Sintassi del comando:
   
 **Void PushList(System.String, Int32)**  
   
-#### Parameters  
-* listname: List name.  
-* value: Integer value - See description for usage.  
+#### Parametri  
+* listname: Nome Lista.  
+* value: Valore intero: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -145,8 +145,8 @@ Sintassi del comando:
   
 **Void RemoveList(System.String)**  
   
-#### Parameters  
-* listname: List name.  
+#### Parametri  
+* listname: Nome Lista.  
   
 Descrizione:  
   

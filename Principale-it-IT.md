@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Principale  
@@ -26,8 +26,8 @@ Sintassi del comando:
   
 **Void Info(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -45,8 +45,8 @@ Sintassi del comando:
   
 **Void InvokeVirtue(System.String)**  
   
-#### Parameters  
-* virtue: String value - See description for usage. See Also: [Virtues](#Virtues)  
+#### Parametri  
+* virtue: Valore stringa: vedere la descrizione per l'utilizzo. Guarda anche: [Virtues](#Virtues)  
   
 Descrizione:  
   
@@ -64,9 +64,9 @@ Sintassi del comando:
   
 **Void MessageBox(System.String, System.String)**  
   
-#### Parameters  
-* title: String value - See description for usage.  
-* body: String value - See description for usage.  
+#### Parametri  
+* title: Valore stringa: vedere la descrizione per l'utilizzo.  
+* body: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -84,8 +84,8 @@ Sintassi del comando:
   
 **Void Pause(Int32)**  
   
-#### Parameters  
-* milliseconds: Timeout specified in milliseconds.  
+#### Parametri  
+* milliseconds: Timeout specificato in millisecondi.  
   
 Descrizione:  
   
@@ -103,8 +103,8 @@ Sintassi del comando:
   
 **Boolean Playing(System.String)**  
   
-#### Parameters  
-* macroname: Macro name.  
+#### Parametri  
+* macroname: Nome Script.  
   
 Descrizione:  
   
@@ -170,8 +170,8 @@ Sintassi del comando:
   
 **Void SetQuietMode(Boolean)**  
   
-#### Parameters  
-* onoff: "on" or "off".  
+#### Parametri  
+* onoff: "on" oppure "off".  
   
 Descrizione:  
   
@@ -189,9 +189,9 @@ Sintassi del comando:
   
 **Void SysMessage(System.String, Int32)**  
   
-#### Parameters  
-* text: String value - See description for usage.  
-* hue: Item Hue or -1 for any. (Optional)  
+#### Parametri  
+* text: Valore stringa: vedere la descrizione per l'utilizzo.  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   
@@ -212,8 +212,8 @@ Sintassi del comando:
   
 **Void WarMode(System.String)**  
   
-#### Parameters  
-* onoff: "on" or "off". (Optional)  
+#### Parametri  
+* onoff: "on" oppure "off". (Opzionale)  
   
 Descrizione:  
   
@@ -228,7 +228,7 @@ WarMode("on")
 
 
 
-## Types  
+## Tipi  
 ### Virtues  
 * None  
 * Honor  

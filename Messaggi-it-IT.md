@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Messaggi  
@@ -10,8 +10,8 @@ Sintassi del comando:
   
 **Void AllyMsg(System.String)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -45,8 +45,8 @@ Sintassi del comando:
   
 **Void ChatMsg(System.String)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -64,8 +64,8 @@ Sintassi del comando:
   
 **Void EmoteMsg(System.String)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -83,8 +83,8 @@ Sintassi del comando:
   
 **Void GuildMsg(System.String)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -102,10 +102,10 @@ Sintassi del comando:
   
 **Void HeadMsg(System.String, System.Object, Int32)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
-* hue: Item Hue or -1 for any. (Optional)  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   
@@ -123,9 +123,9 @@ Sintassi del comando:
   
 **Void Msg(System.String, Int32)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
-* hue: Item Hue or -1 for any. (Optional)  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   
@@ -143,8 +143,8 @@ Sintassi del comando:
   
 **Void PartyMsg(System.String)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -162,8 +162,8 @@ Sintassi del comando:
   
 **Void PromptMsg(System.String)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -181,8 +181,8 @@ Sintassi del comando:
   
 **Boolean WaitForPrompt(Int32)**  
   
-#### Parameters  
-* timeout: Timeout specified in milliseconds.  
+#### Parametri  
+* timeout: Timeout specificato in millisecondi.  
   
 Descrizione:  
   
@@ -200,8 +200,8 @@ Sintassi del comando:
   
 **Void WhisperMsg(System.String)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -219,8 +219,8 @@ Sintassi del comando:
   
 **Void YellMsg(System.String)**  
   
-#### Parameters  
-* message: String value - See description for usage.  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   

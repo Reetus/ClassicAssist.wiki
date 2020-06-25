@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Elemento  
@@ -10,8 +10,8 @@ Sintassi del comando:
   
 **Void AddFriend(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -29,8 +29,8 @@ Sintassi del comando:
   
 **Boolean Ally(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -48,8 +48,8 @@ Sintassi del comando:
   
 **Boolean BuffExists(System.String)**  
   
-#### Parameters  
-* name: Buff name.  
+#### Parametri  
+* name: Nome Vuff.  
   
 Descrizione:  
   
@@ -67,8 +67,8 @@ Sintassi del comando:
   
 **Double BuffTime(System.String)**  
   
-#### Parameters  
-* name: Buff name.  
+#### Parametri  
+* name: Nome Vuff.  
   
 Descrizione:  
   
@@ -104,10 +104,10 @@ Sintassi del comando:
   
 **Int32 CountType(Int32, System.Object, Int32)**  
   
-#### Parameters  
-* graphic: ItemID / Graphic such as  0x3db.  
-* source: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
-* hue: Item Hue or -1 for any. (Optional)  
+#### Parametri  
+* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* source: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   
@@ -125,10 +125,10 @@ Sintassi del comando:
   
 **Int32 CountTypeGround(Int32, Int32, Int32)**  
   
-#### Parameters  
-* graphic: ItemID / Graphic such as  0x3db.  
-* hue: Item Hue or -1 for any. (Optional)  
-* range: Range, ie 10. (Optional)  
+#### Parametri  
+* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+* range: Raggio, per esempio 10. (Opzionale)  
   
 Descrizione:  
   
@@ -146,8 +146,8 @@ Sintassi del comando:
   
 **Boolean Criminal(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -165,8 +165,8 @@ Sintassi del comando:
   
 **Boolean Dead(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -200,8 +200,8 @@ Sintassi del comando:
   
 **Int32 DiffHits(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -235,8 +235,8 @@ Sintassi del comando:
   
 **System.String DirectionTo(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -254,8 +254,8 @@ Sintassi del comando:
   
 **Int32 Distance(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -273,8 +273,8 @@ Sintassi del comando:
   
 **Boolean Enemy(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -292,9 +292,9 @@ Sintassi del comando:
   
 **Boolean EquipWand(System.String, Int32)**  
   
-#### Parameters  
-* wandname: Wand name. See Also: [WandTypes](#WandTypes)  
-* minimumcharges: Integer value - See description for usage. (Optional)  
+#### Parametri  
+* wandname: Nome Wand. Guarda anche: [WandTypes](#WandTypes)  
+* minimumcharges: Valore intero: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
@@ -318,10 +318,10 @@ Sintassi del comando:
   
 **Boolean FindObject(System.Object, Int32, System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* range: Range, ie 10. (Optional)  
-* findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* range: Raggio, per esempio 10. (Opzionale)  
+* findlocation: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -346,11 +346,11 @@ Sintassi del comando:
   
 **Boolean FindType(Int32, Int32, System.Object, Int32)**  
   
-#### Parameters  
-* graphic: ItemID / Graphic such as  0x3db.  
-* range: Range, ie 10. (Optional)  
-* findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
-* hue: Item Hue or -1 for any. (Optional)  
+#### Parametri  
+* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* range: Raggio, per esempio 10. (Opzionale)  
+* findlocation: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   
@@ -385,10 +385,10 @@ Sintassi del comando:
   
 **Boolean FindWand(System.String, System.Object, Int32)**  
   
-#### Parameters  
-* wandname: Wand name. See Also: [WandTypes](#WandTypes)  
-* containersource: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
-* minimumcharges: Integer value - See description for usage. (Optional)  
+#### Parametri  
+* wandname: Nome Wand. Guarda anche: [WandTypes](#WandTypes)  
+* containersource: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+* minimumcharges: Valore intero: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
@@ -438,8 +438,8 @@ Sintassi del comando:
   
 **Int32 Graphic(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -457,8 +457,8 @@ Sintassi del comando:
   
 **Boolean Gray(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -476,8 +476,8 @@ Sintassi del comando:
   
 **Boolean Hidden(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -495,8 +495,8 @@ Sintassi del comando:
   
 **Int32 Hits(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -514,8 +514,8 @@ Sintassi del comando:
   
 **Int32 Hue(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -533,8 +533,8 @@ Sintassi del comando:
   
 **Void IgnoreObject(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -552,8 +552,8 @@ Sintassi del comando:
   
 **Boolean InFriendList(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -571,8 +571,8 @@ Sintassi del comando:
   
 **Boolean InIgnoreList(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -590,8 +590,8 @@ Sintassi del comando:
   
 **Boolean Innocent(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -609,8 +609,8 @@ Sintassi del comando:
   
 **Boolean InParty(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -628,9 +628,9 @@ Sintassi del comando:
   
 **Boolean InRange(System.Object, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* distance: Distance.  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* distance: Distanza.  
   
 Descrizione:  
   
@@ -664,8 +664,8 @@ Sintassi del comando:
   
 **Boolean Invulnerable(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -699,8 +699,8 @@ Sintassi del comando:
   
 **Int32 Mana(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -734,8 +734,8 @@ Sintassi del comando:
   
 **Int32 MaxHits(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -753,8 +753,8 @@ Sintassi del comando:
   
 **Int32 MaxMana(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -772,8 +772,8 @@ Sintassi del comando:
   
 **Int32 MaxStam(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -807,8 +807,8 @@ Sintassi del comando:
   
 **Boolean Mounted(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -826,12 +826,12 @@ Sintassi del comando:
   
 **Void MoveItem(System.Object, System.Object, Int32, Int32, Int32)**  
   
-#### Parameters  
-* item: An entity serial in integer or hex format, or an alias string such as "self".  
-* destination: An entity serial in integer or hex format, or an alias string such as "self".  
-* amount: Integer representing an amount, ie 10. (Optional)  
-* x: X Coordinate. (Optional)  
-* y: Y Coordinate. (Optional)  
+#### Parametri  
+* item: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* destination: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
+* x: X Coordinate. (Opzionale)  
+* y: Y Coordinate. (Opzionale)  
   
 Descrizione:  
   
@@ -849,12 +849,12 @@ Sintassi del comando:
   
 **Void MoveItemOffset(System.Object, Int32, Int32, Int32, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
 * xoffset: X Coordinate offset.  
 * yoffset: Y Coordinate offset.  
 * zoffset: Z Coordinate offset.  
-* amount: Integer representing an amount, ie 10. (Optional)  
+* amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
   
 Descrizione:  
   
@@ -872,15 +872,15 @@ Sintassi del comando:
   
 **Void MoveType(Int32, System.Object, System.Object, Int32, Int32, Int32, Int32, Int32)**  
   
-#### Parameters  
-* id: ItemID / Graphic such as  0x3db.  
-* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self".  
-* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self".  
-* x: X Coordinate. (Optional)  
-* y: Y Coordinate. (Optional)  
-* z: Z Coordinate. (Optional)  
-* hue: Item Hue or -1 for any. (Optional)  
-* amount: Integer representing an amount, ie 10. (Optional)  
+#### Parametri  
+* id: ID oggetto o ID grafico tipo 0x3db.  
+* sourcecontainer: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* destinationcontainer: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* x: X Coordinate. (Opzionale)  
+* y: Y Coordinate. (Opzionale)  
+* z: Z Coordinate. (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+* amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
   
 Descrizione:  
   
@@ -907,13 +907,13 @@ Sintassi del comando:
   
 **Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
   
-#### Parameters  
-* id: ItemID / Graphic such as  0x3db.  
-* findlocation: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* id: ID oggetto o ID grafico tipo 0x3db.  
+* findlocation: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
 * xoffset: X Coordinate offset.  
 * yoffset: Y Coordinate offset.  
 * zoffset: Z Coordinate offset.  
-* amount: Integer representing an amount, ie 10. (Optional)  
+* amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
   
 Descrizione:  
   
@@ -931,8 +931,8 @@ Sintassi del comando:
   
 **Boolean Murderer(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -950,8 +950,8 @@ Sintassi del comando:
   
 **System.String Name(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -969,8 +969,8 @@ Sintassi del comando:
   
 **Boolean Paralyzed(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -988,8 +988,8 @@ Sintassi del comando:
   
 **Boolean Poisoned(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -1007,9 +1007,9 @@ Sintassi del comando:
   
 **Void Rehue(System.Object, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* hue: Item Hue or -1 for any.  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* hue: ID colore oggetto o -1 per tutti.  
   
 Descrizione:  
   
@@ -1027,8 +1027,8 @@ Sintassi del comando:
   
 **Void RemoveFriend(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -1046,8 +1046,8 @@ Sintassi del comando:
   
 **Boolean SpecialMoveExists(System.String)**  
   
-#### Parameters  
-* name: Special move name.  
+#### Parametri  
+* name: Nome Special Ability.  
   
 Descrizione:  
   
@@ -1065,8 +1065,8 @@ Sintassi del comando:
   
 **Int32 Stam(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -1116,8 +1116,8 @@ Sintassi del comando:
   
 **Boolean War(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -1151,8 +1151,8 @@ Sintassi del comando:
   
 **Int32 X(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -1170,8 +1170,8 @@ Sintassi del comando:
   
 **Int32 Y(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -1189,8 +1189,8 @@ Sintassi del comando:
   
 **Boolean YellowHits(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -1208,8 +1208,8 @@ Sintassi del comando:
   
 **Int32 Z(System.Object)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
@@ -1224,7 +1224,7 @@ y = Y("self")
 
 
 
-## Types  
+## Tipi  
 ### WandTypes  
 * Clumsy  
 * Identification  

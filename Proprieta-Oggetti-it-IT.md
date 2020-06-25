@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/06/2020 10:25:36  
-Versione: 0.2.118.188  
+Generato il 25/06/2020 01:23:00  
+Versione: 0.2.119.189  
 Tradotto da riin4  
   
 ## Proprietà Oggetti  
@@ -10,9 +10,9 @@ Sintassi del comando:
   
 **Boolean Property(System.Object, System.String)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* value: String value - See description for usage.  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* value: Valore stringa: vedere la descrizione per l'utilizzo.  
   
 Descrizione:  
   
@@ -30,10 +30,10 @@ Sintassi del comando:
   
 **T PropertyValue[T](System.Object, System.String, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* property: String value - See description for usage.  
-* argument: Integer value - See description for usage. (Optional)  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* property: Valore stringa: vedere la descrizione per l'utilizzo.  
+* argument: Valore intero: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
@@ -51,9 +51,9 @@ Sintassi del comando:
   
 **Boolean WaitForProperties(System.Object, Int32)**  
   
-#### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* timeout: Timeout specified in milliseconds.  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* timeout: Timeout specificato in millisecondi.  
   
 Descrizione:  
   
