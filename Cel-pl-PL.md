@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Cel  
@@ -43,10 +43,10 @@ Sygnatura metody:
 **Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
   
 #### Parametry  
-* notorieties:  . See Also: [TargetNotoriety](#TargetNotoriety)  
-* bodytype:  . (Opcjonalny) See Also: [TargetBodyType](#TargetBodyType)  
-* distance:  . (Opcjonalny) See Also: [TargetDistance](#TargetDistance)  
-* infliction:  . (Opcjonalny) See Also: [TargetInfliction](#TargetInfliction)  
+* notorieties:  . Zobacz też: [TargetNotoriety](#TargetNotoriety)  
+* bodytype:  . (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
+* distance:  . (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
+* infliction:  . (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
   
 Opis:  
   
@@ -70,10 +70,10 @@ Sygnatura metody:
 **Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
   
 #### Parametry  
-* notorieties:  . See Also: [TargetNotoriety](#TargetNotoriety)  
-* bodytype:  . (Opcjonalny) See Also: [TargetBodyType](#TargetBodyType)  
-* distance:  . (Opcjonalny) See Also: [TargetDistance](#TargetDistance)  
-* infliction:  . (Opcjonalny) See Also: [TargetInfliction](#TargetInfliction)  
+* notorieties:  . Zobacz też: [TargetNotoriety](#TargetNotoriety)  
+* bodytype:  . (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
+* distance:  . (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
+* infliction:  . (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
   
 Opis:  
   
@@ -92,9 +92,9 @@ Sygnatura metody:
 **Boolean GetFriendListOnly(System.String, System.String, System.String)**  
   
 #### Parametry  
-* distance:  . (Opcjonalny) See Also: [TargetDistance](#TargetDistance)  
-* targetinfliction:  . (Opcjonalny) See Also: [TargetInfliction](#TargetInfliction)  
-* bodytype:  . (Opcjonalny) See Also: [TargetBodyType](#TargetBodyType)  
+* distance:  . (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
+* targetinfliction:  . (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
+* bodytype:  . (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
   
 Opis:  
   
@@ -171,8 +171,8 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* checkrange: Not specified - See description for usage. (Opcjonalny)  
-* usequeue: Not specified - See description for usage. (Opcjonalny)  
+* checkrange: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* usequeue: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   
@@ -192,7 +192,7 @@ Sygnatura metody:
   
 #### Parametry  
 * toolobj: An entity serial in integer or hex format, or an alias string such as "self".  
-* resourcetype: String value - See description for usage. See Also: [TargetResourceType](#TargetResourceType)  
+* resourcetype: Zmienna typu string - zobacz opis, aby zobaczyć użycie. Zobacz też: [TargetResourceType](#TargetResourceType)  
   
 Opis:  
   
@@ -211,7 +211,7 @@ Sygnatura metody:
 **Boolean TargetExists(System.String)**  
   
 #### Parametry  
-* targetexiststype: Target type - "harmful", "beneficial", or "neutral". (Opcjonalny) See Also: [TargetExistsType](#TargetExistsType)  
+* targetexiststype: Target type - "harmful", "beneficial", or "neutral". (Opcjonalny) Zobacz też: [TargetExistsType](#TargetExistsType)  
   
 Opis:  
   
@@ -232,7 +232,7 @@ Sygnatura metody:
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
 * hue: Item Hue or -1 for any. (Opcjonalny)  
-* range: Range, ie 10. (Opcjonalny)  
+* range: Odległość, np. 10. (Opcjonalny)  
   
 Opis:  
   
@@ -251,9 +251,9 @@ Sygnatura metody:
 **Void TargetTileOffset(Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
-* xoffset: X Coordinate offset.  
-* yoffset: Y Coordinate offset.  
-* zoffset: Y Coordinate offset.  
+* xoffset: Odstęp dla koordynaty X.  
+* yoffset: Odstęp dla koordynaty Y.  
+* zoffset: Odstęp dla koordynaty Y.  
 * itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
   
 Opis:  
@@ -275,8 +275,8 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* distance: Integer value - See description for usage.  
-* reverse: True/False value, see description for usage. (Opcjonalny)  
+* distance: Zmianna typu integer - zobacz opis, aby zobaczyć użycie.  
+* reverse: Wartość True/False - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
 * itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
   
 Opis:  
@@ -298,7 +298,7 @@ Sygnatura metody:
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
 * hue: Item Hue or -1 for any. (Opcjonalny)  
-* range: Range, ie 10. (Opcjonalny)  
+* range: Odległość, np. 10. (Opcjonalny)  
   
 Opis:  
   
@@ -317,9 +317,9 @@ Sygnatura metody:
 **Void TargetXYZ(Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
-* x: X Coordinate.  
-* y: Y Coordinate.  
-* z: Z Coordinate.  
+* x: Koordynata X.  
+* y: Koordynata Y.  
+* z: Koordynata Z.  
 * itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
   
 Opis:  
@@ -389,7 +389,7 @@ if WaitingForTarget():
 
 
 
-## Types  
+## Typy  
 ### TargetBodyType  
 * Any  
 * Humanoid  

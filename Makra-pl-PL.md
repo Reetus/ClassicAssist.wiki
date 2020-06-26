@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Makra  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Void PlayMacro(System.String)**  
   
 #### Parametry  
-* name: Macro name.  
+* name: Nazwa makra.  
   
 Opis:  
   

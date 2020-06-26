@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Menu  
@@ -31,7 +31,7 @@ Sygnatura metody:
   
 #### Parametry  
 * gumpid: ItemID / Graphic such as  0x3db.  
-* text: String value - See description for usage.  
+* text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -73,7 +73,7 @@ Sygnatura metody:
   
 #### Parametry  
 * gumpid: ItemID / Graphic such as  0x3db.  
-* buttonid: Gump button ID.  
+* buttonid: ID przycisku Gump.  
 * itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
 * hue: Item Hue or -1 for any. (Opcjonalny)  
   

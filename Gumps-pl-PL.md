@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Gumps  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Void CloseGump(Int32)**  
   
 #### Parametry  
-* serial: An entity serial such as 0xf00ff00f.  
+* serial: Numer serial dla entity, np. 0xf00f0x0.  
   
 Opis:  
   
@@ -66,7 +66,7 @@ Sygnatura metody:
   
 #### Parametry  
 * gumpid: An entity serial in integer or hex format, or an alias string such as "self".  
-* text: String value - See description for usage.  
+* text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -137,8 +137,8 @@ Sygnatura metody:
   
 #### Parametry  
 * gumpid: ItemID / Graphic such as  0x3db.  
-* buttonid: Gump button ID.  
-* switches: Integer value - See description for usage. (Opcjonalny)  
+* buttonid: ID przycisku Gump.  
+* switches: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   

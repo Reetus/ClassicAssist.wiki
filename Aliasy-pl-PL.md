@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Aliasy  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Boolean FindAlias(System.String)**  
   
 #### Parametry  
-* aliasname: Alias name.  
+* aliasname: Nazwa aliasu.  
   
 Opis:  
   
@@ -30,7 +30,7 @@ Sygnatura metody:
 **Int32 GetAlias(System.String)**  
   
 #### Parametry  
-* aliasname: Alias name.  
+* aliasname: Nazwa aliasu.  
   
 Opis:  
   
@@ -49,7 +49,7 @@ Sygnatura metody:
 **Int32 PromptAlias(System.String)**  
   
 #### Parametry  
-* aliasname: Alias name.  
+* aliasname: Nazwa aliasu.  
   
 Opis:  
   
@@ -68,7 +68,7 @@ Sygnatura metody:
 **Void SetAlias(System.String, System.Object)**  
   
 #### Parametry  
-* aliasname: Alias name.  
+* aliasname: Nazwa aliasu.  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Opis:  
@@ -88,7 +88,7 @@ Sygnatura metody:
 **Void SetMacroAlias(System.String, System.Object)**  
   
 #### Parametry  
-* aliasname: Alias name.  
+* aliasname: Nazwa aliasu.  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Opis:  
@@ -108,7 +108,7 @@ Sygnatura metody:
 **Void UnsetAlias(System.String)**  
   
 #### Parametry  
-* aliasname: Alias name.  
+* aliasname: Nazwa aliasu.  
   
 Opis:  
   

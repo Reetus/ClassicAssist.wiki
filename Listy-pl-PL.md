@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Listy  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Void ClearList(System.String)**  
   
 #### Parametry  
-* listname: List name.  
+* listname: Nazwa listy.  
   
 Opis:  
   
@@ -30,7 +30,7 @@ Sygnatura metody:
 **Void CreateList(System.String)**  
   
 #### Parametry  
-* listname: List name.  
+* listname: Nazwa listy.  
   
 Opis:  
   
@@ -49,7 +49,7 @@ Sygnatura metody:
 **Int32[] GetList(System.String)**  
   
 #### Parametry  
-* listname: List name.  
+* listname: Nazwa listy.  
   
 Opis:  
   
@@ -68,8 +68,8 @@ Sygnatura metody:
 **Boolean InList(System.String, Int32)**  
   
 #### Parametry  
-* listname: List name.  
-* value: Integer value - See description for usage.  
+* listname: Nazwa listy.  
+* value: Zmianna typu integer - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -88,7 +88,7 @@ Sygnatura metody:
 **Int32 List(System.String)**  
   
 #### Parametry  
-* listname: List name.  
+* listname: Nazwa listy.  
   
 Opis:  
   
@@ -107,7 +107,7 @@ Sygnatura metody:
 **Boolean ListExists(System.String)**  
   
 #### Parametry  
-* listname: List name.  
+* listname: Nazwa listy.  
   
 Opis:  
   
@@ -126,8 +126,8 @@ Sygnatura metody:
 **Void PushList(System.String, Int32)**  
   
 #### Parametry  
-* listname: List name.  
-* value: Integer value - See description for usage.  
+* listname: Nazwa listy.  
+* value: Zmianna typu integer - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -146,7 +146,7 @@ Sygnatura metody:
 **Void RemoveList(System.String)**  
   
 #### Parametry  
-* listname: List name.  
+* listname: Nazwa listy.  
   
 Opis:  
   

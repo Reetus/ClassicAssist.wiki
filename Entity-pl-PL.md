@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Entity  
@@ -49,7 +49,7 @@ Sygnatura metody:
 **Boolean BuffExists(System.String)**  
   
 #### Parametry  
-* name: Buff name.  
+* name: Nazwa buffu.  
   
 Opis:  
   
@@ -68,7 +68,7 @@ Sygnatura metody:
 **Double BuffTime(System.String)**  
   
 #### Parametry  
-* name: Buff name.  
+* name: Nazwa buffu.  
   
 Opis:  
   
@@ -128,7 +128,7 @@ Sygnatura metody:
 #### Parametry  
 * graphic: ItemID / Graphic such as  0x3db.  
 * hue: Item Hue or -1 for any. (Opcjonalny)  
-* range: Range, ie 10. (Opcjonalny)  
+* range: Odległość, np. 10. (Opcjonalny)  
   
 Opis:  
   
@@ -293,8 +293,8 @@ Sygnatura metody:
 **Boolean EquipWand(System.String, Int32)**  
   
 #### Parametry  
-* wandname: Wand name. See Also: [WandTypes](#WandTypes)  
-* minimumcharges: Integer value - See description for usage. (Opcjonalny)  
+* wandname: Nazwa różdżki. Zobacz też: [WandTypes](#WandTypes)  
+* minimumcharges: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   
@@ -320,7 +320,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* range: Range, ie 10. (Opcjonalny)  
+* range: Odległość, np. 10. (Opcjonalny)  
 * findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
   
 Opis:  
@@ -348,7 +348,7 @@ Sygnatura metody:
   
 #### Parametry  
 * graphic: ItemID / Graphic such as  0x3db.  
-* range: Range, ie 10. (Opcjonalny)  
+* range: Odległość, np. 10. (Opcjonalny)  
 * findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
 * hue: Item Hue or -1 for any. (Opcjonalny)  
   
@@ -386,9 +386,9 @@ Sygnatura metody:
 **Boolean FindWand(System.String, System.Object, Int32)**  
   
 #### Parametry  
-* wandname: Wand name. See Also: [WandTypes](#WandTypes)  
+* wandname: Nazwa różdżki. Zobacz też: [WandTypes](#WandTypes)  
 * containersource: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
-* minimumcharges: Integer value - See description for usage. (Opcjonalny)  
+* minimumcharges: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   
@@ -630,7 +630,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* distance: Distance.  
+* distance: Dystans.  
   
 Opis:  
   
@@ -830,8 +830,8 @@ Sygnatura metody:
 * item: An entity serial in integer or hex format, or an alias string such as "self".  
 * destination: An entity serial in integer or hex format, or an alias string such as "self".  
 * amount: Integer representing an amount, ie 10. (Opcjonalny)  
-* x: X Coordinate. (Opcjonalny)  
-* y: Y Coordinate. (Opcjonalny)  
+* x: Koordynata X. (Opcjonalny)  
+* y: Koordynata Y. (Opcjonalny)  
   
 Opis:  
   
@@ -851,9 +851,9 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* xoffset: X Coordinate offset.  
-* yoffset: Y Coordinate offset.  
-* zoffset: Z Coordinate offset.  
+* xoffset: Odstęp dla koordynaty X.  
+* yoffset: Odstęp dla koordynaty Y.  
+* zoffset: Odstęp dla koordynaty Z.  
 * amount: Integer representing an amount, ie 10. (Opcjonalny)  
   
 Opis:  
@@ -876,9 +876,9 @@ Sygnatura metody:
 * id: ItemID / Graphic such as  0x3db.  
 * sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self".  
 * destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self".  
-* x: X Coordinate. (Opcjonalny)  
-* y: Y Coordinate. (Opcjonalny)  
-* z: Z Coordinate. (Opcjonalny)  
+* x: Koordynata X. (Opcjonalny)  
+* y: Koordynata Y. (Opcjonalny)  
+* z: Koordynata Z. (Opcjonalny)  
 * hue: Item Hue or -1 for any. (Opcjonalny)  
 * amount: Integer representing an amount, ie 10. (Opcjonalny)  
   
@@ -910,9 +910,9 @@ Sygnatura metody:
 #### Parametry  
 * id: ItemID / Graphic such as  0x3db.  
 * findlocation: An entity serial in integer or hex format, or an alias string such as "self".  
-* xoffset: X Coordinate offset.  
-* yoffset: Y Coordinate offset.  
-* zoffset: Z Coordinate offset.  
+* xoffset: Odstęp dla koordynaty X.  
+* yoffset: Odstęp dla koordynaty Y.  
+* zoffset: Odstęp dla koordynaty Z.  
 * amount: Integer representing an amount, ie 10. (Opcjonalny)  
   
 Opis:  
@@ -1047,7 +1047,7 @@ Sygnatura metody:
 **Boolean SpecialMoveExists(System.String)**  
   
 #### Parametry  
-* name: Special move name.  
+* name: Nazwa specjalinego ruchu.  
   
 Opis:  
   
@@ -1224,7 +1224,7 @@ y = Y("self")
 
 
 
-## Types  
+## Typy  
 ### WandTypes  
 * Clumsy  
 * Identification  

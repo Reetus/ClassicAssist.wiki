@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Wiadomość  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Void AllyMsg(System.String)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -46,7 +46,7 @@ Sygnatura metody:
 **Void ChatMsg(System.String)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -65,7 +65,7 @@ Sygnatura metody:
 **Void EmoteMsg(System.String)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -84,7 +84,7 @@ Sygnatura metody:
 **Void GuildMsg(System.String)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -103,7 +103,7 @@ Sygnatura metody:
 **Void HeadMsg(System.String, System.Object, Int32)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
 * obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
 * hue: Item Hue or -1 for any. (Opcjonalny)  
   
@@ -124,7 +124,7 @@ Sygnatura metody:
 **Void Msg(System.String, Int32)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
 * hue: Item Hue or -1 for any. (Opcjonalny)  
   
 Opis:  
@@ -144,7 +144,7 @@ Sygnatura metody:
 **Void PartyMsg(System.String)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -163,7 +163,7 @@ Sygnatura metody:
 **Void PromptMsg(System.String)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -201,7 +201,7 @@ Sygnatura metody:
 **Void WhisperMsg(System.String)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -220,7 +220,7 @@ Sygnatura metody:
 **Void YellMsg(System.String)**  
   
 #### Parametry  
-* message: String value - See description for usage.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Właściwości  
@@ -12,7 +12,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* value: String value - See description for usage.  
+* value: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -32,8 +32,8 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* property: String value - See description for usage.  
-* argument: Integer value - See description for usage. (Opcjonalny)  
+* property: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* argument: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   

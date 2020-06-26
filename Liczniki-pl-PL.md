@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Liczniki  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Void CreateTimer(System.String)**  
   
 #### Parametry  
-* name: Timer name.  
+* name: Nazwa timera.  
   
 Opis:  
   
@@ -30,7 +30,7 @@ Sygnatura metody:
 **Void RemoveTimer(System.String)**  
   
 #### Parametry  
-* name: Timer name.  
+* name: Nazwa timera.  
   
 Opis:  
   
@@ -50,7 +50,7 @@ Sygnatura metody:
   
 #### Parametry  
 * name: An entity serial in integer or hex format, or an alias string such as "self".  
-* milliseconds: Integer value - See description for usage. (Opcjonalny)  
+* milliseconds: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   
@@ -69,7 +69,7 @@ Sygnatura metody:
 **Int64 Timer(System.String)**  
   
 #### Parametry  
-* name: Timer name.  
+* name: Nazwa timera.  
   
 Opis:  
   
@@ -88,7 +88,7 @@ Sygnatura metody:
 **Boolean TimerExists(System.String)**  
   
 #### Parametry  
-* name: Timer name.  
+* name: Nazwa timera.  
   
 Opis:  
   
@@ -107,7 +107,7 @@ Sygnatura metody:
 **Void TimerMsg(System.String)**  
   
 #### Parametry  
-* name: Timer name.  
+* name: Nazwa timera.  
   
 Opis:  
   

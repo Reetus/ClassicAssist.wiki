@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Skille  
@@ -11,8 +11,8 @@ Sygnatura metody:
 **Void SetSkill(System.String, System.String)**  
   
 #### Parametry  
-* skill: Skill name.  
-* status: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+* skill: Nazwa skilla.  
+* status: Status zablokowania skilla - "up", "down", "locked". Zobacz też: [LockStatus](#LockStatus)  
   
 Opis:  
   
@@ -31,8 +31,8 @@ Sygnatura metody:
 **Void SetStatus(System.String, System.String)**  
   
 #### Parametry  
-* stat: String value - See description for usage. See Also: [StatType](#StatType)  
-* lockstatus: Lock Status - "up", "down", or "locked". See Also: [LockStatus](#LockStatus)  
+* stat: Zmienna typu string - zobacz opis, aby zobaczyć użycie. Zobacz też: [StatType](#StatType)  
+* lockstatus: Status zablokowania skilla - "up", "down", "locked". Zobacz też: [LockStatus](#LockStatus)  
   
 Opis:  
   
@@ -51,7 +51,7 @@ Sygnatura metody:
 **Double Skill(System.String)**  
   
 #### Parametry  
-* name: Skill name.  
+* name: Nazwa skilla.  
   
 Opis:  
   
@@ -70,7 +70,7 @@ Sygnatura metody:
 **Double SkillCap(System.String)**  
   
 #### Parametry  
-* name: Skill name.  
+* name: Nazwa skilla.  
   
 Opis:  
   
@@ -89,7 +89,7 @@ Sygnatura metody:
 **System.String SkillState(System.String)**  
   
 #### Parametry  
-* name: Skill name.  
+* name: Nazwa skilla.  
   
 Opis:  
   
@@ -108,7 +108,7 @@ Sygnatura metody:
 **Void UseSkill(System.String)**  
   
 #### Parametry  
-* skill: Skill name.  
+* skill: Nazwa skilla.  
   
 Opis:  
   
@@ -123,7 +123,7 @@ UseSkill("Hiding")
 
 
 
-## Types  
+## Typy  
 ### LockStatus  
 * Up  
 * Down  

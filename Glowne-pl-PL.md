@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Główne  
@@ -46,7 +46,7 @@ Sygnatura metody:
 **Void InvokeVirtue(System.String)**  
   
 #### Parametry  
-* virtue: String value - See description for usage. See Also: [Virtues](#Virtues)  
+* virtue: Zmienna typu string - zobacz opis, aby zobaczyć użycie. Zobacz też: [Virtues](#Virtues)  
   
 Opis:  
   
@@ -65,8 +65,8 @@ Sygnatura metody:
 **Void MessageBox(System.String, System.String)**  
   
 #### Parametry  
-* title: String value - See description for usage.  
-* body: String value - See description for usage.  
+* title: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* body: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
@@ -104,7 +104,7 @@ Sygnatura metody:
 **Boolean Playing(System.String)**  
   
 #### Parametry  
-* macroname: Macro name.  
+* macroname: Nazwa makra.  
   
 Opis:  
   
@@ -190,7 +190,7 @@ Sygnatura metody:
 **Void SysMessage(System.String, Int32)**  
   
 #### Parametry  
-* text: String value - See description for usage.  
+* text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
 * hue: Item Hue or -1 for any. (Opcjonalny)  
   
 Opis:  
@@ -228,7 +228,7 @@ WarMode("on")
 
 
 
-## Types  
+## Typy  
 ### Virtues  
 * None  
 * Honor  

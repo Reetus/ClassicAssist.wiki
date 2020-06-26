@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Akcje  
@@ -140,7 +140,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. See Also: [Layer](#Layer)  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. Zobacz też: [Layer](#Layer)  
   
 Opis:  
   
@@ -176,7 +176,7 @@ Sygnatura metody:
   
 #### Parametry  
 * id: ItemID / Graphic such as  0x3db.  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. See Also: [Layer](#Layer)  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. Zobacz też: [Layer](#Layer)  
   
 Opis:  
   
@@ -217,7 +217,7 @@ Sygnatura metody:
 **Boolean FindLayer(System.Object, System.Object)**  
   
 #### Parametry  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. See Also: [Layer](#Layer)  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. Zobacz też: [Layer](#Layer)  
 * obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
   
 Opis:  
@@ -237,7 +237,7 @@ Sygnatura metody:
 **Boolean InRegion(System.String, System.Object)**  
   
 #### Parametry  
-* attribute: String value - See description for usage. See Also: [RegionAttributes](#RegionAttributes)  
+* attribute: Zmienna typu string - zobacz opis, aby zobaczyć użycie. Zobacz też: [RegionAttributes](#RegionAttributes)  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Opis:  
@@ -293,7 +293,7 @@ Sygnatura metody:
 **Void ShowNames(System.String)**  
   
 #### Parametry  
-* showtype: Show type - "mobiles" or "corpses". See Also: [ShowNamesType](#ShowNamesType)  
+* showtype: Show type - "mobiles" or "corpses". Zobacz też: [ShowNamesType](#ShowNamesType)  
   
 Opis:  
   
@@ -329,7 +329,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* skipqueue: Not specified - See description for usage. (Opcjonalny)  
+* skipqueue: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   
@@ -426,7 +426,7 @@ WaitForContext(0x00aabbcc, 1, 5000)
 
 
 
-## Types  
+## Typy  
 ### Layer  
 * Invalid  
 * OneHanded  

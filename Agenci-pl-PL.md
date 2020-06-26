@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Agenci  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Int32 Counter(System.String)**  
   
 #### Parametry  
-* name: Agent entry name.  
+* name: Nazwa agenta.  
   
 Opis:  
   
@@ -30,7 +30,7 @@ Sygnatura metody:
 **Void Dress(System.String)**  
   
 #### Parametry  
-* name: Agent entry name. (Opcjonalny)  
+* name: Nazwa agenta. (Opcjonalny)  
   
 Opis:  
   
@@ -81,7 +81,7 @@ Sygnatura metody:
 **Void Organizer(System.String, System.Object, System.Object)**  
   
 #### Parametry  
-* name: Agent entry name.  
+* name: Nazwa agenta.  
 * sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
 * destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
   
@@ -137,7 +137,7 @@ Sygnatura metody:
 **Void Undress(System.String)**  
   
 #### Parametry  
-* name: Agent entry name.  
+* name: Nazwa agenta.  
   
 Opis:  
   

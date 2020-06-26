@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.06.2020 13:31:52  
-Wersja: 0.2.120.190  
+Utworzono na 26.06.2020 21:07:32  
+Wersja: 0.2.120.191  
 Aru (ŁCh)  
   
 ## Poruszanie  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Boolean Run(System.String)**  
   
 #### Parametry  
-* direction: Direction, ie "West". See Also: [Direction](#Direction)  
+* direction: Kierunek, np. "West". Zobacz też: [Direction](#Direction)  
   
 Opis:  
   
@@ -62,7 +62,7 @@ Sygnatura metody:
 **Void Turn(System.String)**  
   
 #### Parametry  
-* direction: Direction, ie "West". See Also: [Direction](#Direction)  
+* direction: Kierunek, np. "West". Zobacz też: [Direction](#Direction)  
   
 Opis:  
   
@@ -81,7 +81,7 @@ Sygnatura metody:
 **Boolean Walk(System.String)**  
   
 #### Parametry  
-* direction: Direction, ie "West".  
+* direction: Kierunek, np. "West".  
   
 Opis:  
   
@@ -96,7 +96,7 @@ Walk("east")
 
 
 
-## Types  
+## Typy  
 ### Direction  
 * North  
 * Northeast  
