@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 02.07.2020 20:37:51  
-Wersja: 0.2.126.200  
+Utworzono na 02.07.2020 20:40:29  
+Wersja: 0.2.126.201  
 Aru (ŁCh)  
   
 ## Menu  
