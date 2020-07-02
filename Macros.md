@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/2/2020 9:28:29 AM  
-Version: 0.2.126.199  
+Generated on 7/2/2020 8:37:51 PM  
+Version: 0.2.126.200  
   
 ## Macros  
 ### PlayMacro  
@@ -42,7 +42,10 @@ Replay()
   
 Method Signature:  
   
-**Void Stop()**  
+**Void Stop(System.String)**  
+  
+#### Parameters  
+* name: String value - See description for usage. (Optional)  
   
 Description:  
   
@@ -51,7 +54,10 @@ Description:
 Example:  
   
 ```python  
-Stop()  
+# Stop the current macro
+Stop()
+# Stop a macro by name
+Stop("Background Macro")  
 ```  
   
 ### StopAll  

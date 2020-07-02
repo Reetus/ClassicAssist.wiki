@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 02.07.2020 09:28:29  
-Wersja: 0.2.126.199  
+Utworzono na 02.07.2020 20:37:51  
+Wersja: 0.2.126.200  
 Aru (ŁCh)  
   
 ## Makra  
@@ -43,7 +43,10 @@ Replay()
   
 Sygnatura metody:  
   
-**Void Stop()**  
+**Void Stop(System.String)**  
+  
+#### Parametry  
+* name: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   
@@ -52,7 +55,10 @@ Opis:
 Przykład:  
   
 ```python  
-Stop()  
+# Stop the current macro
+Stop()
+# Stop a macro by name
+Stop("Background Macro")  
 ```  
   
 ### StopAll  

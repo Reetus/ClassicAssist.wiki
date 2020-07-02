@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/2/2020 9:28:29 AM  
-Version: 0.2.126.199  
+Generated on 7/2/2020 8:37:51 PM  
+Version: 0.2.126.200  
   
 ## Skills  
 ### SetSkill  
