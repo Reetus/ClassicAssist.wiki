@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 02.07.2020 03:50:23  
-Wersja: 0.2.126.198  
+Utworzono na 02.07.2020 09:28:29  
+Wersja: 0.2.126.199  
 Aru (ŁCh)  
   
 ## Aliasy  
