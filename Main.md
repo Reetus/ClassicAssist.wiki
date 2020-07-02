@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/2/2020 3:25:07 AM  
-Version: 0.2.126.197  
+Generated on 7/2/2020 3:50:23 AM  
+Version: 0.2.126.198  
   
 ## Main  
 ### Hotkeys  
