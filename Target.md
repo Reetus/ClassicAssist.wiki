@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/2/2020 8:40:29 PM  
-Version: 0.2.126.201  
+Generated on 7/4/2020 1:18:49 AM  
+Version: 0.3.0.202  
   
 ## Target  
 ### CancelTarget  
@@ -264,6 +264,28 @@ Example:
 ```python  
 #Targets the tile at the current Y coordinate + 1
 TargetTileOffset(0, 1, 0)  
+```  
+  
+### TargetTileOffsetResource  
+  
+Method Signature:  
+  
+**Void TargetTileOffsetResource(Int32, Int32, Int32, Int32)**  
+  
+#### Parameters  
+* xoffset: X Coordinate offset.  
+* yoffset: Y Coordinate offset.  
+* zoffset: Y Coordinate offset.  
+* itemid: ItemID / Graphic such as  0x3db. (Optional)  
+  
+Description:  
+  
+**Targets the tile at the given offsets relative to the player (automatically targeting trees/cave tiles/water if present)**  
+  
+Example:  
+  
+```python  
+TargetTileOffsetResource(0, -1, 0)  
 ```  
   
 ### TargetTileRelative  

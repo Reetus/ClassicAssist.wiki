@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 02/07/2020 20:40:29  
-Versione: 0.2.126.201  
+Generato il 04/07/2020 01:18:49  
+Versione: 0.3.0.202  
 Tradotto da riin4  
   
 ## Target  
@@ -265,6 +265,28 @@ Esempio:
 ```python  
 #Targets the tile at the current Y coordinate + 1
 TargetTileOffset(0, 1, 0)  
+```  
+  
+### TargetTileOffsetResource  
+  
+Sintassi del comando:  
+  
+**Void TargetTileOffsetResource(Int32, Int32, Int32, Int32)**  
+  
+#### Parametri  
+* xoffset: X Coordinate offset.  
+* yoffset: Y Coordinate offset.  
+* zoffset: Y Coordinate offset.  
+* itemid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
+  
+Descrizione:  
+  
+**Targets the tile at the given offsets relative to the player (automatically targeting trees/cave tiles/water if present)**  
+  
+Esempio:  
+  
+```python  
+TargetTileOffsetResource(0, -1, 0)  
 ```  
   
 ### TargetTileRelative  

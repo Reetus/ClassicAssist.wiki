@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 02.07.2020 20:40:29  
-Wersja: 0.2.126.201  
+Utworzono na 04.07.2020 01:18:49  
+Wersja: 0.3.0.202  
 Aru (ŁCh)  
   
 ## [Agenci](Agenci-pl-PL)  
@@ -56,6 +56,7 @@ Aru (ŁCh)
 [TargetExists](Cel-pl-PL#TargetExists)  
 [TargetGround](Cel-pl-PL#TargetGround)  
 [TargetTileOffset](Cel-pl-PL#TargetTileOffset)  
+[TargetTileOffsetResource](Cel-pl-PL#TargetTileOffsetResource)  
 [TargetTileRelative](Cel-pl-PL#TargetTileRelative)  
 [TargetType](Cel-pl-PL#TargetType)  
 [TargetXYZ](Cel-pl-PL#TargetXYZ)  

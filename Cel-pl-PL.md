@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 02.07.2020 20:40:29  
-Wersja: 0.2.126.201  
+Utworzono na 04.07.2020 01:18:49  
+Wersja: 0.3.0.202  
 Aru (ŁCh)  
   
 ## Cel  
@@ -265,6 +265,28 @@ Przykład:
 ```python  
 #Targets the tile at the current Y coordinate + 1
 TargetTileOffset(0, 1, 0)  
+```  
+  
+### TargetTileOffsetResource  
+  
+Sygnatura metody:  
+  
+**Void TargetTileOffsetResource(Int32, Int32, Int32, Int32)**  
+  
+#### Parametry  
+* xoffset: Odstęp dla koordynaty X.  
+* yoffset: Odstęp dla koordynaty Y.  
+* zoffset: Odstęp dla koordynaty Y.  
+* itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
+  
+Opis:  
+  
+**Targets the tile at the given offsets relative to the player (automatically targeting trees/cave tiles/water if present)**  
+  
+Przykład:  
+  
+```python  
+TargetTileOffsetResource(0, -1, 0)  
 ```  
   
 ### TargetTileRelative  

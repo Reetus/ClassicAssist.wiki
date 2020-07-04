@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 02/07/2020 20:40:29  
-Versione: 0.2.126.201  
+Generato il 04/07/2020 01:18:49  
+Versione: 0.3.0.202  
 Tradotto da riin4  
   
 ## [Abilità](Abilita-it-IT)  
@@ -205,6 +205,7 @@ Tradotto da riin4
 [TargetExists](Target-it-IT#TargetExists)  
 [TargetGround](Target-it-IT#TargetGround)  
 [TargetTileOffset](Target-it-IT#TargetTileOffset)  
+[TargetTileOffsetResource](Target-it-IT#TargetTileOffsetResource)  
 [TargetTileRelative](Target-it-IT#TargetTileRelative)  
 [TargetType](Target-it-IT#TargetType)  
 [TargetXYZ](Target-it-IT#TargetXYZ)  
