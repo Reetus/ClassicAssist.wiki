@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 05.07.2020 01:20:27  
-Wersja: 0.3.1.203  
+Utworzono na 06.07.2020 06:28:41  
+Wersja: 0.3.2.204  
 Aru (ŁCh)  
   
 ## Entity  
@@ -8,7 +8,7 @@ Aru (ŁCh)
   
 Sygnatura metody:  
   
-**Void AddFriend(System.Object)**  
+**Int32 AddFriend(System.Object)**  
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  

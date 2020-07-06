@@ -1,13 +1,13 @@
 # ClassicAssist Macro Commands  
-Generated on 7/5/2020 1:20:27 AM  
-Version: 0.3.1.203  
+Generated on 7/6/2020 6:28:41 AM  
+Version: 0.3.2.204  
   
 ## Entity  
 ### AddFriend  
   
 Method Signature:  
   
-**Void AddFriend(System.Object)**  
+**Int32 AddFriend(System.Object)**  
   
 #### Parameters  
 * obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  

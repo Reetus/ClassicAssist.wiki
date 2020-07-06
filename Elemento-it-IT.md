@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/07/2020 01:20:27  
-Versione: 0.3.1.203  
+Generato il 06/07/2020 06:28:41  
+Versione: 0.3.2.204  
 Tradotto da riin4  
   
 ## Elemento  
@@ -8,7 +8,7 @@ Tradotto da riin4
   
 Sintassi del comando:  
   
-**Void AddFriend(System.Object)**  
+**Int32 AddFriend(System.Object)**  
   
 #### Parametri  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
