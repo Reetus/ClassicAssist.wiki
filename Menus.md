@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/6/2020 6:28:41 AM  
-Version: 0.3.2.204  
+Generated on 7/6/2020 7:49:10 AM  
+Version: 0.3.2.205  
   
 ## Menus  
 ### InMenu  
