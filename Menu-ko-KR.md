@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Closes the specified menu id**  
+**지정된 메뉴 ID를 닫습니다.**  
   
 예시:  
   
@@ -35,7 +35,7 @@ CloseMenu(0x1d1)
   
 설명:  
   
-**Returns True if the menu title or entry titles contains the given text.**  
+**메뉴 제목이나 항목 제목에 지정된 텍스트가 포함되어 있으면 동작합니다.**  
   
 예시:  
   
@@ -57,7 +57,7 @@ CloseMenu(0x1d1)
   
 설명:  
   
-**Return true if the given menu id exists.**  
+**주어진 메뉴 ID가 존재하면 동작합니다.**  
   
 예시:  
   
@@ -79,7 +79,7 @@ if MenuExists(0x1d1):
   
 설명:  
   
-**Sends a button reply to server menu**  
+**서버 메뉴에 회신 버튼을 보냅니다.**  
   
 예시:  
   
@@ -99,7 +99,7 @@ ReplyMenu(0x1d0, 3, 0x2106, 0)
   
 설명:  
   
-**Pauses until incoming menu packet is received, optional paramters of gump ID and timeout**  
+**메뉴 패킷이 수신 될 때까지 일시 중지 됩니다.**  
   
 예시:  
   

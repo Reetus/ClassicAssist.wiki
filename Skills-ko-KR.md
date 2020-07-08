@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -16,7 +16,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Sets the lock state of the given skill, up, down or locked.**  
+**스킬의 잠금 상태를 위, 아래 또는 잠금으로 설정합니다.**  
   
 예시:  
   
@@ -36,7 +36,7 @@ SetSkill("hiding", "locked")
   
 설명:  
   
-**Sets the lock state of the given stat, up, down or locked.**  
+**스텟을 잠급으로 설정합니다.**  
   
 예시:  
   
@@ -55,7 +55,7 @@ SetStatus('str', 'locked')
   
 설명:  
   
-**Returns the base value of the given skill name.**  
+**스킬 이름 기본 값으로 변경합니다.**  
   
 예시:  
   
@@ -74,7 +74,7 @@ if Skill("hiding") < 100:
   
 설명:  
   
-**Returns the skill cap for the specified skill**  
+**지정된 스킬의 스킬 캡을 지정합니다.**  
   
 예시:  
   
@@ -93,7 +93,7 @@ if SkillCap("Blacksmithy") == 120:
   
 설명:  
   
-**Returns the lock status of the given skill, up, down, or locked.**  
+**스킬의 잠금 상태, 위, 아래 또는 잠금으로 변경합니다.**  
   
 예시:  
   
@@ -112,7 +112,7 @@ if SkillState("hiding') == "locked":
   
 설명:  
   
-**Invokes the given skill name.**  
+**주어진 스킬 이름을 불러옵니다.**  
   
 예시:  
   

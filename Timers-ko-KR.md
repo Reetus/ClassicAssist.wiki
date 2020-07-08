@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Create a new named timer.**  
+**타이머를 새로 만듭니다.**  
   
 예시:  
   
@@ -34,7 +34,7 @@ CreateTimer("shmoo")
   
 설명:  
   
-**Removes the named timer.**  
+**타이머를 제거합니다.**  
   
 예시:  
   
@@ -54,7 +54,7 @@ RemoveTimer("shmoo")
   
 설명:  
   
-**Set a timer value and create in case it does not exist.**  
+**타이머 값을 설정하고 존재하지 않는 경우 생성합니다.**  
   
 예시:  
   
@@ -73,7 +73,7 @@ SetTimer("shmoo", 0)
   
 설명:  
   
-**Check for a named timer value.**  
+**타이머 값을 확인하십시오.**  
   
 예시:  
   
@@ -92,7 +92,7 @@ if Timer("shmoo") > 10000:
   
 설명:  
   
-**Returns true if the timer exists.**  
+**타이머가 존재하면 동작합니다.**  
   
 예시:  
   
@@ -111,7 +111,7 @@ if TimerExists("shmoo"):
   
 설명:  
   
-**Outputs the elapsed timer value as a SystemMessage**  
+**경과 된 타이머 값을 시스템 메세지로 축력합니다.**  
   
 예시:  
   

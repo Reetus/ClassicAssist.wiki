@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Plays the given macro name.**  
+**주어진 이름의 매크로를 재생합니다.**  
   
 예시:  
   
@@ -31,7 +31,7 @@ PlayMacro("beep")
   
 설명:  
   
-**Replay the current macro**  
+**현재 매크로 재생합니다.**  
   
 예시:  
   
@@ -50,7 +50,7 @@ Replay()
   
 설명:  
   
-**Stops the current macro.**  
+**현재 매크로를 중지합니다.**  
   
 예시:  
   
@@ -69,7 +69,7 @@ Stop("Background Macro")
   
 설명:  
   
-**Stops all running macros including background macros.**  
+**실행중인 모든 매크로를 중지합니다.**  
   
 예시:  
   

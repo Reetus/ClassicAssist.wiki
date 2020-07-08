@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -12,7 +12,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Clear weapon ability.**  
+**무기 특수기 취소**  
   
 예시:  
   
@@ -28,7 +28,7 @@ ClearAbility()
   
 설명:  
   
-**(Garoyle) Start flying if not already flying.**  
+**(가고일)아직 비행모드가 아니라면  비행모드가 시작됩니다.**  
   
 예시:  
   
@@ -47,7 +47,7 @@ Fly()
   
 설명:  
   
-**Returns true if mobile is currently flying.**  
+**모빌이 현재 비행모드라면 True 값을 갖습니다**  
   
 예시:  
   
@@ -63,7 +63,7 @@ if Flying("self"):
   
 설명:  
   
-**(Garoyle) Stop flying if currently flying.**  
+**(가고일)현재 비행모드라면 비행모드를 중지합니다.**  
   
 예시:  
   
@@ -83,7 +83,7 @@ Land()
   
 설명:  
   
-**Set weapon ability, parameter "primary" / "secondary".**  
+**무기 특수기 설정, 매개변수 "첫번째" / "두번째".**  
   
 예시:  
   

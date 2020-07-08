@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Sends given message to alliance chat.**  
+**메시지를 동맹 채팅에 보냅니다.**  
   
 예시:  
   
@@ -31,7 +31,7 @@ AllyMsg("alert")
   
 설명:  
   
-**Cancels the current prompt.**  
+**현재 프롬프트를 취소합니다.**  
   
 예시:  
   
@@ -50,7 +50,7 @@ CancelPrompt()
   
 설명:  
   
-**Sends a chat message.**  
+**메시지를 보냅니다.**  
   
 예시:  
   
@@ -69,7 +69,7 @@ ChatMsg("Mary had a little lamb")
   
 설명:  
   
-**Emotes the given message**  
+**메시지를 표현합니다**  
   
 예시:  
   
@@ -88,7 +88,7 @@ EmoteMsg("hi")
   
 설명:  
   
-**Sends given message to guild chat.**  
+**길드 채팅에 메시지를 보냅니다.**  
   
 예시:  
   
@@ -109,7 +109,7 @@ GuildMsg("alert")
   
 설명:  
   
-**Displays overhead message above given mobile / item.**  
+**지정된 대상에 위에 메시지를 표시합니다.**  
   
 예시:  
   
@@ -129,7 +129,7 @@ HeadMsg("hi", "backpack")
   
 설명:  
   
-**Speaks the given message, Optional hue**  
+**선택된 색상으로 메세지를 보냅니다.**  
   
 예시:  
   
@@ -148,7 +148,7 @@ Msg("hi")
   
 설명:  
   
-**Sends given message to party chat.**  
+**메시지를 파티 채팅으로 보냅니다.**  
   
 예시:  
   
@@ -167,7 +167,7 @@ PartyMsg("alert")
   
 설명:  
   
-**Sends the specified message as a prompt response**  
+**메시지를 프롬프트 응답으로 보냅니다.**  
   
 예시:  
   
@@ -186,7 +186,7 @@ PromptMsg("hello")
   
 설명:  
   
-**Wait the specified timeout for a prompt packet to be received**  
+**프롬프트 패킷이 수신 될 때까지 지정된 시간동안 대기합니다.**  
   
 예시:  
   
@@ -205,7 +205,7 @@ WaitForPrompt(5000)
   
 설명:  
   
-**Whispers the given message**  
+**메시지를 속삭입니다.**  
   
 예시:  
   
@@ -224,7 +224,7 @@ WhisperMsg("hi")
   
 설명:  
   
-**Yells the given message**  
+**메시지를 외칩니다**  
   
 예시:  
   

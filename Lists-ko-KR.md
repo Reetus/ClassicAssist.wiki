@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Clear a list by name.**  
+**목록에서 이름을 삭제합니다.**  
   
 예시:  
   
@@ -34,7 +34,7 @@ ClearList("list")
   
 설명:  
   
-**Create list with given name, if list already exists, it is overwritten.**  
+**이름으로 목록을 만듭니다. 목록이 이미 있으면 겹쳐 씁니다.**  
   
 예시:  
   
@@ -53,7 +53,7 @@ CreateList("list")
   
 설명:  
   
-**Returns array of all entries in the list, for use with for loop etc.**  
+**루프 등과 함께 사용하기 위해 목록에있는 모든 항목의 배열을 표시합니다.**  
   
 예시:  
   
@@ -73,7 +73,7 @@ GetList("list")
   
 설명:  
   
-**Checks whether a list contains a given element.**  
+**주어진 요소가 목록에 포함되어 있는지 확인합니다.**  
   
 예시:  
   
@@ -92,7 +92,7 @@ if InList("shmoo", 1):
   
 설명:  
   
-**Returns the number of entries in the list.**  
+**리스트 내의 엔트리 수를 보여줍니다.**  
   
 예시:  
   
@@ -111,7 +111,7 @@ if List("list") < 5:
   
 설명:  
   
-**Returns true if list exist, or false if not.**  
+**리스트가 존재하면 true, 그렇지 않으면 false.**  
   
 예시:  
   
@@ -131,7 +131,7 @@ if ListExists("list"):
   
 설명:  
   
-**Pushes a value to the end of the list, will create list if it doesn't exist.**  
+**목록의 끝을 보여주고, 목록이 없으면 목록을 만듭니다.**  
   
 예시:  
   
@@ -150,7 +150,7 @@ PushList("list", 1)
   
 설명:  
   
-**Removes the list with the given name.**  
+**주어진 이름의 목록을 제거합니다.**  
   
 예시:  
   

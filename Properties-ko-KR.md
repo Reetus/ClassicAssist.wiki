@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -16,7 +16,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Returns true if the given text appears in the items item properties.**  
+**텍스트가  항목 속성에 표시됩니다.**  
   
 예시:  
   
@@ -37,7 +37,7 @@ if Property("item", "Defense Chance Increase"):
   
 설명:  
   
-**Returns the argument value of the given property name. Optional argument index.**  
+**속성 이름의 값을 갖습니다.**  
   
 예시:  
   
@@ -57,7 +57,7 @@ val = PropertyValue[int]("backpack", "Contents")
   
 설명:  
   
-**Wait for item properties to be received for specified item.**  
+**항목 특성이 수신 될 때까지 기다립니다.**  
   
 예시:  
   

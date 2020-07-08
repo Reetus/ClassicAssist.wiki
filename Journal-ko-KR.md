@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -12,7 +12,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Clear all journal texts.**  
+**모든 저널 텍스트를 삭제합니다.**  
   
 예시:  
   
@@ -28,7 +28,7 @@ ClearJournal()
   
 설명:  
   
-**Check for a text in journal, optional source name.**  
+**저널의 텍스트 (선택적 소스 이름)를 확인합니다.**  
   
 예시:  
   
@@ -44,7 +44,7 @@ if InJournal("town guards", "system"):
   
 설명:  
   
-**Wait the given timeout for the journal text to appear.**  
+**저널 텍스트가 나타날 때까지 주어진 시간 종료를 기다리십시오.**  
   
 예시:  
   

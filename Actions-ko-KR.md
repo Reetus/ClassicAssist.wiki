@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Attack mobile (parameter can be serial or alias).**  
+**모빌 공격 (매개변수는 시리얼 또는 별칭일 수 있습니다).**  
   
 예시:  
   
@@ -31,7 +31,7 @@ Attack("last")
   
 설명:  
   
-**Applies a bandage to the player.**  
+**플레이어에게 붕대를 적용합니다.**  
   
 예시:  
   
@@ -50,7 +50,7 @@ BandageSelf()
   
 설명:  
   
-**Clear hands, "left", "right", or "both"**  
+**손 비우기, "왼손", "오른손" 또는 "양손"**  
   
 예시:  
   
@@ -66,7 +66,7 @@ ClearHands("both")
   
 설명:  
   
-**Clear UseOnce list.**  
+**UseOnce 리스트 지우기**  
   
 예시:  
   
@@ -85,7 +85,7 @@ ClearUseOnce()
   
 설명:  
   
-**Single click object (parameter can be serial or alias).**  
+**오브젝트 한번클릭 (매개변수는 시리얼 또는 별칭일 수 있습니다).**  
   
 예시:  
   
@@ -104,7 +104,7 @@ ClickObject("last")
   
 설명:  
   
-**Returns the item count for given container.**  
+**주어진 컨테이너의 아이템 카운트를 반환합니다**  
   
 예시:  
   
@@ -124,7 +124,7 @@ if Contents("backpack") > 120:
   
 설명:  
   
-**Request a context menu option.**  
+**Context 메뉴 옵션을 요청**  
   
 예시:  
   
@@ -144,7 +144,7 @@ ContextMenu(0x00aabbcc, 1)
   
 설명:  
   
-**Equip a specific item into a given layer. Use object inspector to determine layer value.**  
+**특정 아이템을 주어진 레이어에 장착하십시오. 오브젝트 인스펙터를 사용하여 레이어 값을 결정하십시오.**  
   
 예시:  
   
@@ -160,7 +160,7 @@ EquipItem("axe", "TwoHanded")
   
 설명:  
   
-**Send quick switch weapon packet (probably not supported on pre-AoS servers.**  
+**빠른 무기전환 패킷을 보냅니다 (AoS이전 서버에서는 지원되지 않을 수 있습니다).**  
   
 예시:  
   
@@ -180,7 +180,7 @@ EquipLastWeapon()
   
 설명:  
   
-**Equip a specific type into a given layer. Use object inspector to determine layer value.**  
+**특정 타입을 주어진 레이어에 장착하십시오. 오브젝트 인스펙터를 사용하여 레이어 값을 결정하십시오.**  
   
 예시:  
   
@@ -202,7 +202,7 @@ EquipType(0xff, "TwoHanded")
   
 설명:  
   
-**Feed a given alias or serial with graphic.**  
+**그래픽으로 설정된 별명 또는 시리어를 공급하십시오.**  
   
 예시:  
   
@@ -222,7 +222,7 @@ Feed("mount", 0xff)
   
 설명:  
   
-**Returns true and updates found alias if an item exists in the specified layer, option serial/alias for mobile to check.**  
+**만약 지정된 레이어에 아이템이 존재한다면 Ture 값을 갖고 별칭을 업데이트합니다, 모빌의 시리얼/별칭 옵션을 체크**  
   
 예시:  
   
@@ -242,7 +242,7 @@ if FindLayer("OneHanded"):
   
 설명:  
   
-**Returns true if the region of the target has the specified attribute.**  
+**타겟의 범위가 지정된 속성을 가진경우 True 값을 갖습니다**  
   
 예시:  
   
@@ -258,7 +258,7 @@ if InRegion("Guarded", "self")
   
 설명:  
   
-**Retrieve an approximated ping with server. -1 on failure.**  
+**서버의 근접한 핑을 검색합니다. 실패하면 -1 입니다.**  
   
 예시:  
   
@@ -278,7 +278,7 @@ Ping()
   
 설명:  
   
-**Sends rename request.**  
+**이름변경 요청을 보냅니다.**  
   
 예시:  
   
@@ -297,7 +297,7 @@ Rename("mount", "Snoopy")
   
 설명:  
   
-**Display corpses and/or mobiles names (parameter "mobiles" or "corpses".**  
+**시체 그리고/또는 모빌 이름 표시 (매개변수 "모빌" 또는 "시체".**  
   
 예시:  
   
@@ -313,7 +313,7 @@ ShowNames("corpses")
   
 설명:  
   
-**Unmounts if mounted, or mounts if unmounted, will prompt for mount if no "mount" alias.**  
+**말을 타고 있다면 말에서내리고, 또는 말을타고있지 않다면 말을타고, "마운트" 별칭이 없다면 마운트에 프롬프트를 활성화 합니다. **  
   
 예시:  
   
@@ -333,7 +333,7 @@ ToggleMounted()
   
 설명:  
   
-**Sends use (doubleclick) request for given object (parameter can be serial or alias).**  
+**지정된 오브젝트에 대한 사용(더블클릭) 요청을 보냅니다. (매개변수는 시리얼 또는 별칭일 수 있습니다.)**  
   
 예시:  
   
@@ -353,7 +353,7 @@ UseObject("mount")
   
 설명:  
   
-**Use a specific item type (graphic) from your backpack, only once**  
+**너의 백팩으로 부터 특정 아이템 타입(그래픽)을 한번만 사용합니다.**  
   
 예시:  
   
@@ -374,7 +374,7 @@ UseOnce(0xff)
   
 설명:  
   
-**Sends use (doubleclick) request for given type, optional parameters of hue and container object (defaults to player backpack) (parameters can be serial or alias).**  
+**주어진 타입에 대해서 사용(더블클릭) 요청을 보냅니다. HUE 및 컨테이너 오브젝트의 선택적 매개변수(기본값은 플레이어 백팩) (매개변수는 시리얼 및 별칭일 수 있습니다.)**  
   
 예시:  
   
@@ -394,7 +394,7 @@ UseType(0xff)
   
 설명:  
   
-**Wait for container contents for given container.**  
+**지정된 컨테이너의 내용을 기다립니다.**  
   
 예시:  
   
@@ -415,7 +415,7 @@ WaitForContents("backpack", 5000)
   
 설명:  
   
-**Request or wait for a context menu option.**  
+**CONTEXT 메뉴 옵션을 요청하거나 기다립니다.**  
   
 예시:  
   

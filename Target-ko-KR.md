@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -12,7 +12,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Cancel an existing cursor/target.**  
+**기존의 커서 / 대상을 취소하세요.**  
   
 예시:  
   
@@ -28,7 +28,7 @@ CancelTarget()
   
 설명:  
   
-**Clears the target queue when queue last target/target self is enabled.**  
+**마지막 대상이 사용 가능한 경우 대상 순서를 삭제합니다.**  
   
 예시:  
   
@@ -50,7 +50,7 @@ ClearTargetQueue()
   
 설명:  
   
-**Get mobile and set enemy alias.**  
+**적의 이름을 설정하세요.**  
   
 예시:  
   
@@ -77,7 +77,7 @@ GetEnemy(['Any'], 'Both', 'Next', 'Unmounted')
   
 설명:  
   
-**Get mobile and set friend alias.**  
+**친구의 이름을 설정하십시오.**  
   
 예시:  
   
@@ -98,7 +98,7 @@ GetFriend(["Murderer"])
   
 설명:  
   
-**Get friend that only exists in the friends list, parameter distance 'Closest'/'Nearest'/'Next'**  
+**친구 목록서 '가장 가까운'/ '가장 가까운'/ '다음'에 있는 친구를 설정합니다.**  
   
 예시:  
   
@@ -117,7 +117,7 @@ GetFriendListOnly("Closest")
   
 설명:  
   
-**Sets the enemy to the given serial/alias.**  
+**시리얼 / 이름으로 적을 설정합니다.**  
   
 예시:  
   
@@ -136,7 +136,7 @@ SetEnemy("mount")
   
 설명:  
   
-**Sets the friend to the given serial/alias.**  
+**친구를 시리얼 / 이름으로 설정합니다.**  
   
 예시:  
   
@@ -155,7 +155,7 @@ SetFriend("mount")
   
 설명:  
   
-**Sets the last target to the given serial/alias.**  
+**마지막 대상을  시리얼 / 이름으로 설정합니다.**  
   
 예시:  
   
@@ -176,7 +176,7 @@ SetLastTarget("mount")
   
 설명:  
   
-**Targets the given object (parameter can be serial or alias).**  
+**대상을 표시합니다. (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
@@ -196,7 +196,7 @@ Target("self")
   
 설명:  
   
-**Uses tool and targets specified resource type (Requires server support (OSI / ServUO))**  
+**도구를 사용하고 자원 대상으로합니다. (서버 지원 필요 (OSI / ServUO))**  
   
 예시:  
   
@@ -215,7 +215,7 @@ TargetByResource('pickaxe', 'Ore')
   
 설명:  
   
-**Returns true if a target cursor is displayed and the notoriety matches the supplied value, defaults to 'Any', options are 'Any', 'Beneficial', 'Harmful' or 'Neutral'**  
+**커서가 표시되면 제공된 값과 일치하는 '임의', 옵션은 '임의', '유익한', '유해한' 또는 '중립'인 경우 기본값으로 설정됩니다.**  
   
 예시:  
   
@@ -236,7 +236,7 @@ if TargetExists("Harmful"):
   
 설명:  
   
-**Target the specified type on the ground, optional parameters for hue and distance.**  
+**대상의 지면에 및 색조 및 거리에 대한 매개 변수를 표시합니다.**  
   
 예시:  
   
@@ -258,7 +258,7 @@ TargetGround(0x190, -1, 10)
   
 설명:  
   
-**Targets the tile at the given offsets relative to the player**  
+**플레이어를 기준으로 주어진 타일을 대상을 지정합니다.**  
   
 예시:  
   
@@ -303,7 +303,7 @@ TargetTileOffsetResource(0, -1, 0)
   
 설명:  
   
-**Target tile the given distance relative to the specified alias/serial, optional boolean for reverse mode.**  
+**시리얼/대상으로 주어진 거리를 목표 타일로 지정하고 역 모드의 경우 선택적으로 표시됩니다.**  
   
 예시:  
   
@@ -324,7 +324,7 @@ TargetTileRelative("self", 1, False)
   
 설명:  
   
-**Target specified type in player backpack, optional parameters for hue and search level.**  
+**플레이어 백팩의 유형, 색조 및 검색이 매개 변수로 표시됩니다.**  
   
 예시:  
   
@@ -346,7 +346,7 @@ TargetType(0xff, 0, 3)
   
 설명:  
   
-**Targets the ground at the given coordinates.**  
+**좌표로 지면을 지정합니다.**  
   
 예시:  
   
@@ -365,7 +365,7 @@ TargetXYZ(1000, 1000, 0)
   
 설명:  
   
-**Wait for target packet from server, optional timeout parameter (default 5000 milliseconds).**  
+**서버에서 대상의 패킷을 기다립니다. (선택적 시간 매개 변수는 본값 5000 milliseconds)**  
   
 예시:  
   
@@ -384,7 +384,7 @@ WaitForTarget(5000)
   
 설명:  
   
-**Waits the specified timeout for target cursor whilst returning false if the spell is fizzled / uncastable beforehand.**  
+**마법 시전이 실패 하거나 작동하지 않는 경우  일정 시간을 기다립니다.**  
   
 예시:  
   
@@ -400,7 +400,7 @@ WaitForTargetOrFizzle(5000)
   
 설명:  
   
-**Returns true whenever the core is internally waiting for a server target**  
+**코어에서 대상 서버를 기다리고있을 때 동작합니다.**  
   
 예시:  
   

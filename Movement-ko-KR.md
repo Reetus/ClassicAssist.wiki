@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Run in the given direction.**  
+**동쪽 방향으로 달린다.**  
   
 예시:  
   
@@ -31,7 +31,7 @@ Run("east")
   
 설명:  
   
-**Set force walk, True or False**  
+**포스 걷기 설정**  
   
 예시:  
   
@@ -47,7 +47,7 @@ SetForceWalk(True)
   
 설명:  
   
-**Toggle Force Walk**  
+**포스 걷기 토글**  
   
 예시:  
   
@@ -66,7 +66,7 @@ ToggleForceWalk()
   
 설명:  
   
-**Turn in the given direction.**  
+**동쪽 방향으로 돕니다.**  
   
 예시:  
   
@@ -85,7 +85,7 @@ Turn("east")
   
 설명:  
   
-**Walk in the given direction.**  
+**동쪽  방향으로 걷습니다.**  
   
 예시:  
   

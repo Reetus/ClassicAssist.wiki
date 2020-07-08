@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Returns true if alias serial can be found on screen, false if not.**  
+**지정된 시리얼을 찾는 것에 상관 없이 작동합니다.**  
   
 예시:  
   
@@ -34,7 +34,7 @@ if FindAlias("mount"):
   
 설명:  
   
-**Gets the value of the given alias name.**  
+**설정된 이름을 가져옵니다.**  
   
 예시:  
   
@@ -53,7 +53,7 @@ GetAlias("mount")
   
 설명:  
   
-**Prompt with an in-game target cursor to supply value for given alias name.**  
+**대상을 커서로 선택하여 이름을 정하세요.**  
   
 예시:  
   
@@ -73,7 +73,7 @@ PromptAlias("mount")
   
 설명:  
   
-**Sets the value of the given alias name.**  
+**이름을 설정합니다.**  
   
 예시:  
   
@@ -93,7 +93,7 @@ SetAlias("mount", 0x40000001)
   
 설명:  
   
-**Sets the value of the given alias name, alias is valid only in the current macro.**  
+**이름을 설정합니다. 설정된 이름은 현재 매크로에서만 유효합니다.**  
   
 예시:  
   
@@ -112,7 +112,7 @@ SetMacroAlias("mount", 0x40000001)
   
 설명:  
   
-**Removes the alias name given.**  
+**설정된 이름을 제거합니다.**  
   
 예시:  
   

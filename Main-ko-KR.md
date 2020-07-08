@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -12,7 +12,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Enable and disable hotkeys.**  
+**핫키를 활성화 / 비활성화합니다.**  
   
 예시:  
   
@@ -31,7 +31,7 @@ Hotkeys()
   
 설명:  
   
-**Show object inspector for supplied serial / alias, will prompt for target if no parameter given.**  
+**제공된 시리얼/이름에 대하여 검사기를 표시하고, 매개 변수가 없으면 대상을 묻는 메시지를 표시합니다.**  
   
 예시:  
   
@@ -50,7 +50,7 @@ Info("self")
   
 설명:  
   
-**Use a virtue by name.**  
+**미덕을 사용합니다.**  
   
 예시:  
   
@@ -70,7 +70,7 @@ InvokeVirtue("Honor")
   
 설명:  
   
-**Show a simple message box with a custom title and body.**  
+**제목과 본문이있는 간단한 메시지를 표시합니다.**  
   
 예시:  
   
@@ -89,7 +89,7 @@ MessageBox("title", "message")
   
 설명:  
   
-**Pauses execution for the given amount in milliseconds.**  
+**일정 시간 동안 실행을 일시 중지합니다.**  
   
 예시:  
   
@@ -108,7 +108,7 @@ Pause(1000)
   
 설명:  
   
-**Returns true if there is a macro, use in background macros.**  
+**매크로가 있으면 백그라운드에서 작동됩니다.**  
   
 예시:  
   
@@ -124,7 +124,7 @@ if Playing():
   
 설명:  
   
-**Returns true if there is a macro, use in background macros.**  
+**매크로가 있으면 백그라운드에서 작동됩니다.**  
   
 예시:  
   
@@ -140,7 +140,7 @@ if Playing():
   
 설명:  
   
-**Play sound by id or system .wav file.**  
+**ID 또는 시스템 .wav 파일로 사운드를 재생합니다.**  
   
 예시:  
   
@@ -156,7 +156,7 @@ PlaySound("Bike Horn.wav")
   
 설명:  
   
-**Sends Resync request to server.**  
+**서버에 재 동기화 요청을 보냅니다.**  
   
 예시:  
   
@@ -175,7 +175,7 @@ Resync()
   
 설명:  
   
-**Set quiet mode True/False, True reduces the number of messages macro commands emit.**  
+**무음 모드를 설정합니다.**  
   
 예시:  
   
@@ -195,7 +195,7 @@ SetQuietMode(True)
   
 설명:  
   
-**Send a text message.**  
+**메시지를 보냅니다.**  
   
 예시:  
   
@@ -217,7 +217,7 @@ SysMessage("Hello", 35)
   
 설명:  
   
-**Sets war mode status, parameter on, off, or toggle, defaults to toggle if no parameter given.**  
+**전쟁 모드 상태, 매개 변수 켜기, 끄기 또는 토글을 설정합니다. 매개 변수를 지정하지 않으면 토글(기본)됩니다.**  
   
 예시:  
   

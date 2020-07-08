@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -16,7 +16,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Cast the given named spell and automatically target given object.**  
+**주문을 대상에게 자동으로 시전합니다.**  
   
 예시:  
   
@@ -35,7 +35,7 @@ Cast("Recall", "runebook")
   
 설명:  
   
-**Cast the given named spell and automatically target given object.**  
+**주문을 대상에게 자동으로 시전합니다.**  
   
 예시:  
   

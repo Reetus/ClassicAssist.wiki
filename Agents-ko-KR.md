@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Returns the count of the given counter agent.**  
+**주어진 카운터 에이전트의 수를 반환합니다. **  
   
 예시:  
   
@@ -34,7 +34,7 @@ Counter("bm")
   
 설명:  
   
-**Dress all items in the specified dress agent.**  
+**특정된 드레스 에이전트의 모든 아이템을 입습니다.**  
   
 예시:  
   
@@ -50,7 +50,7 @@ Dress("Dress-1")
   
 설명:  
   
-**Adds all equipped items to a temporary list that isn't persisted on client close.**  
+**장착된 모든 아이템을 게임종료시 지속되지 않는 임시 목록에 추가**  
   
 예시:  
   
@@ -66,7 +66,7 @@ DressConfig()
   
 설명:  
   
-**Returns true if the Dress agent is currently dressing or undressing.**  
+**드레스 에이전트 장비장착 유무에 상관 없이 작동합니다.**  
   
 예시:  
   
@@ -87,7 +87,7 @@ if Dressing():
   
 설명:  
   
-**Executes the named Organizer agent.**  
+**오거나이저 에이전트를 실행합니다.**  
   
 예시:  
   
@@ -103,7 +103,7 @@ Organize("Organizer-1")
   
 설명:  
   
-**Returns true if currently running an organizer agent, or false if not.**  
+**오거나이저 에이전트가 작동 여부에 상관 없이 작동합니다.**  
   
 예시:  
   
@@ -122,7 +122,7 @@ if Organizing():
   
 설명:  
   
-**Sets the container for the Autoloot agent to put items into...**  
+**Autoloot 에이전트가 대상을 넣을 컨테이너를 지정합니다.**  
   
 예시:  
   
@@ -141,7 +141,7 @@ SetAutolootContainer("backpack")
   
 설명:  
   
-**Undress all items in the specified dress agent.**  
+**모든 장비를 장착 해지합니다.**  
   
 예시:  
   

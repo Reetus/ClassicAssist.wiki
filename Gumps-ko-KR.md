@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Close a specified gump serial**  
+**지정된 검프 시리얼 닫습니다.**  
   
 예시:  
   
@@ -31,7 +31,7 @@ CloseGump(0x454ddef)
   
 설명:  
   
-**Displays an ingame prompt with the specified message, returns True if Okay was pressed, False if not.**  
+**메시지와 함께 게임 내 프롬프트를 표시하고, Okay를 누르면 True로, 그렇지 않으면 False로 동작합니다.**  
   
 예시:  
   
@@ -50,7 +50,7 @@ if res:
   
 설명:  
   
-**Checks if a gump id exists or not.**  
+**검프 ID가 있는지 확인합니다.**  
   
 예시:  
   
@@ -70,7 +70,7 @@ if GumpExists(0xff):
   
 설명:  
   
-**Check for a text in gump.**  
+**검프 텍스트를 확인합니다.**  
   
 예시:  
   
@@ -86,7 +86,7 @@ if InGump(0xf00f, "lethal darts"):
   
 설명:  
   
-**Opens the Guild gump**  
+**길드 검프를 엽니다**  
   
 예시:  
   
@@ -102,7 +102,7 @@ OpenGuildGump()
   
 설명:  
   
-**Opens the Quests gump**  
+**퀘스트 검프를 엽니다**  
   
 예시:  
   
@@ -121,7 +121,7 @@ OpenQuestsGump()
   
 설명:  
   
-**Opens the Virtue gump of the given serial/alias (defaults to current player)**  
+**시리얼 / 이름의 미덕 검프를 엽니다. (기본값은 현재 플레이어)**  
   
 예시:  
   
@@ -142,7 +142,7 @@ OpenVirtueGump("enemy")
   
 설명:  
   
-**Sends a button reply to server gump, parameters are gumpID and buttonID.**  
+**서버 검프에에 버튼 응답을 보냅니다. 매개 변수는 검프ID 및 버튼ID입니다.**  
   
 예시:  
   
@@ -162,7 +162,7 @@ ReplyGump(0xff, 0)
   
 설명:  
   
-**Pauses until incoming gump packet is received, optional paramters of gump ID and timeout**  
+**검프 패킷이 수신 될 때까지 일시 정지 됩니다.**  
   
 예시:  
   

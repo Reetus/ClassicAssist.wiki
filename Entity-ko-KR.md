@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오전 6:55:53  
+생성된 2020-07-08 오전 7:00:50  
 버전: 0.3.5.0  
 Translated by Mark Hunt & Andy H.  
   
@@ -15,7 +15,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Adds a mobile to friends list, will display target cursor if no serial/alias supplied.**  
+**대상을 친구 목록에 추가. 시리얼 / 이름이 없으면, 타겟 커서가 표시됩니다.**  
   
 예시:  
   
@@ -34,7 +34,7 @@ AddFriend()
   
 설명:  
   
-**Returns true if the mobile's notoriety is Ally**  
+**대상이 동맹인 경우 작동합니다.**  
   
 예시:  
   
@@ -53,7 +53,7 @@ if Criminal("mount"):
   
 설명:  
   
-**Check for a specific buff**  
+**특정 버프를 확인합니다.**  
   
 예시:  
   
@@ -72,7 +72,7 @@ if BuffExists("Blood Oath"):
   
 설명:  
   
-**Returns milliseconds remaining for given buff name, or 0 if expired/not enabled.**  
+**버프 주문이 시전중이거나 만료 / 비활성화 된 경우 동작합니다.**  
   
 예시:  
   
@@ -90,7 +90,7 @@ if not BuffExists('Enemy Of One') or BuffTime('Enemy Of One') < 5000:
   
 설명:  
   
-**Clears the ignore list.**  
+**차단된 리스트를 초기화합니다.**  
   
 예시:  
   
@@ -111,7 +111,7 @@ ClearIgnoreList()
   
 설명:  
   
-**Amount comparison of item type inside a container.**  
+**컨테이너 안에 있는 물건의 수량을 비교합니다.**  
   
 예시:  
   
@@ -132,7 +132,7 @@ CountType(0xff, "backpack")
   
 설명:  
   
-**Amount comparison of item or mobile type on the ground.**  
+**지상에있는 탈것 또는 물건의 수량을 비교합니다.**  
   
 예시:  
   
@@ -151,7 +151,7 @@ if CountGround(0xff, 0, 10) < 1:
   
 설명:  
   
-**Returns true if the mobile's notoriety is Criminal**  
+**대상이 범죄자인 경우 작동합니다.**  
   
 예시:  
   
@@ -170,7 +170,7 @@ if Criminal("mount"):
   
 설명:  
   
-**Returns true if given mobile is dead, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**대상이 죽은 경우 true로, 그렇지 않은 경우 false로 동작하고, 매개 변수가 null 인 경우 플레이어에게 적용됩니다. (매개 변수는 시리얼 번호 또는 이름입니다.)**  
   
 예시:  
   
@@ -186,7 +186,7 @@ if Dead("self"):
   
 설명:  
   
-**Returns the dexterity of the player**  
+**플레이어의 덱스를 돌려줍니다.**  
   
 예시:  
   
@@ -205,7 +205,7 @@ if Str() < 100:
   
 설명:  
   
-**Returns the given mobiles difference between max and current hits, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**매개 변수가 null인 경우 최대 및 현재 타격의 차이를 적용하고, 다음 플레이어에서 동작합니다. (매개 변수는 시리얼 번호 또는 이름입니다.)**  
   
 예시:  
   
@@ -221,7 +221,7 @@ if DiffHits("self") > 50:
   
 설명:  
   
-**Returns the difference between max weight and weight.**  
+**최대로 소지할 수 있는 무게가 되었을때 작동합니다.**  
   
 예시:  
   
@@ -240,7 +240,7 @@ if DiffWeight() > 50:
   
 설명:  
   
-**Returns the Direction the entity is in relative to the player.**  
+**플레이어와 해당 개체의 방향으로 작동합니다.**  
   
 예시:  
   
@@ -259,7 +259,7 @@ Run(DirectionTo("enemy"))
   
 설명:  
   
-**Returns the distance to the given entity.**  
+**해당 개체와 정해진 거리가 되었을때 작동합니다.**  
   
 예시:  
   
@@ -278,7 +278,7 @@ if Distance("mount") < 4:
   
 설명:  
   
-**Returns true if the mobile's notoriety is Enemy**  
+**대상이 적일때 작동됩니다.**  
   
 예시:  
   
@@ -298,7 +298,7 @@ if Criminal("mount"):
   
 설명:  
   
-**Search for a wand inside your backpack and equip it**  
+**배낭 안에서 wand를 찾아서 착용합니다.**  
   
 예시:  
   
@@ -325,7 +325,7 @@ if FindWand("fireball", "backpack", 5):
   
 설명:  
   
-**Searches for entity by serial and sets found alias, defaults to ground if no source given.**  
+**개체에 대한 정보를 찾습니다. 해당 개체에 대한 정보가 없으면 기본 값으로 변경됩니다.**  
   
 예시:  
   
@@ -354,7 +354,7 @@ FindObject("weapon", -1, "backpack")
   
 설명:  
   
-**Searches for entity by graphic ID and sets found alias, defaults to ground if no source given.**  
+**개체에 대한 이미지 정보를 찾습니다.  해당 개체에 대한 정보가 없으면 기본 값으로 변경됩니다.**  
   
 예시:  
   
@@ -392,7 +392,7 @@ for i in GetList("food"):
   
 설명:  
   
-**Search for a wand and set alias "found".**  
+**wand를 검색하고 이름을 "found"로 설정합니다.**  
   
 예시:  
   
@@ -408,7 +408,7 @@ FindWand("fireball", "backpack", 10)
   
 설명:  
   
-**Returns the number of current followers as per status bar data.**  
+**상태 표시 줄에 현재 팔로워 수를 표시합니다.**  
   
 예시:  
   
@@ -424,7 +424,7 @@ if Followers() < 1:
   
 설명:  
   
-**Returns the gold value as per status bar data.**  
+**상태 표시 줄에 현재 골드양을 표시합니다.**  
   
 예시:  
   
@@ -443,7 +443,7 @@ if Gold() < 2000:
   
 설명:  
   
-**Returns Item ID of given object (parameter can be serial or alias).**  
+**주어진 객체의 아이템 ID를 표시합니다. (개체는 시리얼 번호 또는 이름입니다.)**  
   
 예시:  
   
@@ -462,7 +462,7 @@ Graphic("mount")
   
 설명:  
   
-**Returns true if the mobile's notoriety is Attackable**  
+**대상이 공격 가능한 경우 작동합니다.**  
   
 예시:  
   
@@ -481,7 +481,7 @@ if Criminal("mount"):
   
 설명:  
   
-**Returns true if given mobile is hidden, false if not, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**대상이 숨어 있으면 true로, 그렇지 않으면 false로 동작하고, 매개 변수가 null이면 플레이어에서 적용됩니다.  (매개 변수는 시리얼 번호 또는 이름입니다.)**  
   
 예시:  
   
@@ -500,7 +500,7 @@ if Hidden("self"):
   
 설명:  
   
-**Returns the given mobiles hitpoints, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**매개 변수가 null 인 경우 대상의 히트 포인트가 다음 플레이어에게 적용됩니다. (매개 변수는 시리얼 번호 또는 이름입니다.)**  
   
 예시:  
   
@@ -519,7 +519,7 @@ hits = Hits("self")
   
 설명:  
   
-**Returns Hue of given object (parameter can be serial or alias).**  
+**지정된 객체의 색상을 변경합니다. (매개 변수는 색상번호 또는 색상이름입니다.)**  
   
 예시:  
   
@@ -538,7 +538,7 @@ if Hue("mount") == 0:
   
 설명:  
   
-**Ignores the given object from find commands**  
+**찾기 명령에서 지정된 대상을 무시합니다.**  
   
 예시:  
   
@@ -557,7 +557,7 @@ IgnoreObject("self")
   
 설명:  
   
-**Returns true if supplied mobile exists in the friends list.**  
+**대상이 친구 목록에 있으면 작동합니다.**  
   
 예시:  
   
@@ -576,7 +576,7 @@ if InFriendList("last"):
   
 설명:  
   
-**Check whether the given serial / alias exists in the ignore list.**  
+**시리얼 / 이름이 무시 목록에 있는지 확인하세요.**  
   
 예시:  
   
@@ -595,7 +595,7 @@ if InIgnoreList("mount"):
   
 설명:  
   
-**Returns true if the mobile's notoriety is Innocent**  
+**대상이 무고한 상태일 경우 작동합니다.**  
   
 예시:  
   
@@ -614,7 +614,7 @@ if Criminal("mount"):
   
 설명:  
   
-**Return the true if the given serial/alias is in party with you.**  
+**주어진 시리얼 /  대상이 당신과 파티에 있다면 작동합니다.**  
   
 예시:  
   
@@ -634,7 +634,7 @@ if InParty("friend"):
   
 설명:  
   
-**Check for range between your character and another mobile or an item**  
+**캐릭터와 다른 대상 또는 아이템 사이의 거리를 확인하십시오.**  
   
 예시:  
   
@@ -650,7 +650,7 @@ if InRange("enemy", 10):
   
 설명:  
   
-**Returns the intelligence of the player**  
+**플레이어의 지능을 반환합니다.**  
   
 예시:  
   
@@ -669,7 +669,7 @@ if Str() < 100:
   
 설명:  
   
-**Returns true if the mobile's notoriety is Invulnerable**  
+**모바일의 무적이라면 작동합니다.**  
   
 예시:  
   
@@ -685,7 +685,7 @@ if Criminal("mount"):
   
 설명:  
   
-**Returns the luck value as per status bar data.**  
+**상태 표시 줄에 운 값이 표시합니다.**  
   
 예시:  
   
@@ -704,7 +704,7 @@ if Luck() < 800:
   
 설명:  
   
-**Returns the given mobiles mana, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**매개 변수가 null 인 경우 지정된 대상의 마나를 플레이어에게 반환합니다. (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
@@ -720,7 +720,7 @@ if Mana("self") < 25:
   
 설명:  
   
-**Returns the number of max followers as per status bar data.**  
+**상태 표시 줄에 최대 팔로워 수를 표시합니다.**  
   
 예시:  
   
@@ -739,7 +739,7 @@ if Followers() == MaxFollowers():
   
 설명:  
   
-**Returns the given mobiles max hitpoints, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**매개 변수가 null 인 경우 대상의 최대 히트 포인트를 플레이어에서 돌려줍니다.  (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
@@ -758,7 +758,7 @@ hits = MaxHits("self")
   
 설명:  
   
-**Returns the given mobiles max mana, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**매개 변수가 null 인 경우 대상의 최대 마나를 플레이어에서 돌려줍니다.  (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
@@ -777,7 +777,7 @@ mana = MaxMana("self")
   
 설명:  
   
-**Returns the given mobiles max stamina, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**매개 변수가 null 인 경우 지정된 대상의 최대 체력 플레이어에서 돌려줍니다. (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
@@ -793,7 +793,7 @@ stam = MaxStam("self")
   
 설명:  
   
-**Returns the max weight as per status bar data.**  
+**상태 막대 데이터에 따라 최대 무게를 반환합니다.**  
   
 예시:  
   
@@ -812,7 +812,7 @@ if MaxWeight() < 300:
   
 설명:  
   
-**Returns true if the specified mobile is mounted.**  
+**대상이 마운트 된 경우 작동합니다.**  
   
 예시:  
   
@@ -835,7 +835,7 @@ if Mounted("self"):
   
 설명:  
   
-**Move item to container (parameters can be serials or aliases).**  
+**아이템을 컨테이너로 옮깁니다. (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
@@ -858,7 +858,7 @@ MoveItem("source", "destination")
   
 설명:  
   
-**Move the given serial/alias to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
+**시리얼 / 이름을 플레이어의 해당 x, y, z 오프셋으로 이동 시키십시오. 지정된 것이 없거나 -1이면 전체 스택이 옮겨짐니다.**  
   
 예시:  
   
@@ -884,7 +884,7 @@ MoveItemOffset("trashitem", 0, 1, 0, -1)
   
 설명:  
   
-**Move a type from source to destintion.**  
+**소스에서 대상으로 이동합니다.**  
   
 예시:  
   
@@ -917,7 +917,7 @@ MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)
   
 설명:  
   
-**Move the given type from the specified source container to the specified x,y,z offset of the player, no amount specified or -1 will move the full stack.**  
+**대상을 지정된 소스 컨테이너에서 플레이어의 해당 x, y, z 오프셋으로 이동 시키십시오. 지정된 것이 없거나 -1이면 전체 스택이 옮겨짐니다.**  
   
 예시:  
   
@@ -936,7 +936,7 @@ MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)
   
 설명:  
   
-**Returns true if the mobile's notoriety is Murderer**  
+**대상이 살인자인 경우 작동합니다.**  
   
 예시:  
   
@@ -955,7 +955,7 @@ if Criminal("mount"):
   
 설명:  
   
-**Return the name of the given mobile.**  
+**대상의 이름을 표시합니다.**  
   
 예시:  
   
@@ -974,7 +974,7 @@ if Name("self") == "Shmoo":
   
 설명:  
   
-**Returns true if the specified mobile is frozen.**  
+**대상이 마비 된 경우 작동합니다.**  
   
 예시:  
   
@@ -993,7 +993,7 @@ if Paralyzed("self"):
   
 설명:  
   
-**Returns true if the specified mobile is poisoned.**  
+**대상이 중독 된 경우 작동합니다.**  
   
 예시:  
   
@@ -1013,7 +1013,7 @@ if Poisoned("self"):
   
 설명:  
   
-**Rehue an item/mobile the specified hue value, set to 0 to remove. (Experimental)**  
+**색조 값으로 아이템 / 대상을 변경합니다.  0이면 제거됩니다. (실험)**  
   
 예시:  
   
@@ -1032,7 +1032,7 @@ Rehue("mount", 1176)
   
 설명:  
   
-**Removes a mobile from the friends list, will display target cursor if no serial/alias supplied.**  
+**친구 목록에서 대상을 제거하고 시리얼 / 이름을 제공하지 않으면 대상 커서가 표시됩니다.**  
   
 예시:  
   
@@ -1051,7 +1051,7 @@ RemoveFriend()
   
 설명:  
   
-**Check for a specific special move**  
+**특정 특별 이동 확인합니다.**  
   
 예시:  
   
@@ -1070,7 +1070,7 @@ if SpecialMoveExists("Death Strike"):
   
 설명:  
   
-**Returns the given mobiles stamina, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**매개 변수가 null 인 경우 지정된 대상의 체력 플레이어에서 돌려줍니다. (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
@@ -1086,7 +1086,7 @@ if Stam("self") < 25:
   
 설명:  
   
-**Returns the strength of the player**  
+**플레이어의 힘을 돌려줍니다**  
   
 예시:  
   
@@ -1102,7 +1102,7 @@ if Str() < 100:
   
 설명:  
   
-**Returns the current players' tithing points.**  
+**현재 플레이어의 십일조 포인트를 반환합니다.**  
   
 예시:  
   
@@ -1121,7 +1121,7 @@ if TithingPoints() < 1000:
   
 설명:  
   
-**Checks whether a mobile is in war mode.**  
+**대상이 전쟁 모드인지 확인합니다.**  
   
 예시:  
   
@@ -1137,7 +1137,7 @@ if War("self"):
   
 설명:  
   
-**Returns the current weight as as per status bar data.**  
+**스텟창에 현재 무게를 표시합니다.**  
   
 예시:  
   
@@ -1156,7 +1156,7 @@ if Weight() > 300:
   
 설명:  
   
-**Returns X coordinate of given object (parameter can be serial or alias).**  
+**대상에 X 좌표를 표시합니다. (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
@@ -1175,7 +1175,7 @@ x = X("self")
   
 설명:  
   
-**Returns Y coordinate of given object (parameter can be serial or alias).**  
+**대상에 Y 좌표를 표시합니다. (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
@@ -1194,7 +1194,7 @@ y = Y("self")
   
 설명:  
   
-**Returns true if the specified mobile is yellowhits.**  
+**대상이 노랑색이면 작동합니다.**  
   
 예시:  
   
@@ -1213,7 +1213,7 @@ if YellowHits("self"):
   
 설명:  
   
-**Returns Z coordinate of given object (parameter can be serial or alias).**  
+**대상에 Z 좌표를 표시합니다. (매개 변수는 시리얼 또는 이름입니다.)**  
   
 예시:  
   
