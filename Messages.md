@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/8/2020 7:00:49 AM  
-Version: 0.3.5.0  
+Generated on 7/8/2020 7:36:39 AM  
+Version: 0.3.4.210  
   
 ## Messages  
 ### AllyMsg  
