@@ -1,9 +1,32 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 08/07/2020 14:33:40  
-Versione: 0.3.5.0  
+Generato il 10/07/2020 19:49:13  
+Versione: 0.3.6.211  
 Tradotto da riin4  
   
 ## Principale  
+### HideEntity  
+  
+Sintassi del comando:  
+  
+**Void HideEntity(System.Object)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+  
+Descrizione:  
+  
+**Remove an item/mobile from the screen**  
+  
+Esempio:  
+  
+```python  
+ClearIgnoreList()
+# Hide all corpses on screen
+while FindType(0x2006):
+ HideEntity('found')
+ IgnoreObject('found')  
+```  
+  
 ### Hotkeys  
   
 Sintassi del comando:  

@@ -1,9 +1,32 @@
 # Lista komend makr  
-Utworzono na 08.07.2020 14:33:40  
-Wersja: 0.3.5.0  
+Utworzono na 10.07.2020 19:49:13  
+Wersja: 0.3.6.211  
 Aru (ŁCh)  
   
 ## Główne  
+### HideEntity  
+  
+Sygnatura metody:  
+  
+**Void HideEntity(System.Object)**  
+  
+#### Parametry  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
+Opis:  
+  
+**Remove an item/mobile from the screen**  
+  
+Przykład:  
+  
+```python  
+ClearIgnoreList()
+# Hide all corpses on screen
+while FindType(0x2006):
+ HideEntity('found')
+ IgnoreObject('found')  
+```  
+  
 ### Hotkeys  
   
 Sygnatura metody:  
@@ -101,7 +124,10 @@ Pause(1000)
   
 Sygnatura metody:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parametry  
+* macroname: Nazwa makra.  
   
 Opis:  
   
@@ -117,10 +143,7 @@ if Playing():
   
 Sygnatura metody:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parametry  
-* macroname: Nazwa makra.  
+**Boolean Playing()**  
   
 Opis:  
   

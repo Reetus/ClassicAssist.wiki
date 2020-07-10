@@ -1,9 +1,32 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-08 오후 2:33:40  
-버전: 0.3.5.0  
+생성된 2020-07-10 오후 7:49:14  
+버전: 0.3.6.211  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
+### HideEntity  
+  
+메서드 시그니처:  
+  
+**Void HideEntity(System.Object)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+  
+설명:  
+  
+**Remove an item/mobile from the screen**  
+  
+예시:  
+  
+```python  
+ClearIgnoreList()
+# Hide all corpses on screen
+while FindType(0x2006):
+ HideEntity('found')
+ IgnoreObject('found')  
+```  
+  
 ### Hotkeys  
   
 메서드 시그니처:  
