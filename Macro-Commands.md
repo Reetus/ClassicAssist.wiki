@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/10/2020 7:49:13 PM  
-Version: 0.3.6.211  
+Generated on 7/11/2020 7:29:53 PM  
+Version: 0.3.7.212  
   
 ## [Abilities](Abilities)  
 [ClearAbility](Abilities#ClearAbility)  
@@ -28,6 +28,7 @@ Version: 0.3.6.211
 [ToggleMounted](Actions#ToggleMounted)  
 [UseObject](Actions#UseObject)  
 [UseOnce](Actions#UseOnce)  
+[UseTargetedItem](Actions#UseTargetedItem)  
 [UseType](Actions#UseType)  
 [WaitForContents](Actions#WaitForContents)  
 [WaitForContext](Actions#WaitForContext)  

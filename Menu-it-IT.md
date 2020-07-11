@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/07/2020 19:49:13  
-Versione: 0.3.6.211  
+Generato il 11/07/2020 19:29:53  
+Versione: 0.3.7.212  
 Tradotto da riin4  
   
 ## Menu  
@@ -15,7 +15,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Closes the specified menu id**  
+**Chiude uno specifico menu (ID)**  
   
 Esempio:  
   
@@ -35,7 +35,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns True if the menu title or entry titles contains the given text.**  
+**Risulta True se il titolo del menu o i titoli inseriti contengono il testo dato**  
   
 Esempio:  
   
@@ -57,7 +57,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Return true if the given menu id exists.**  
+**Risulta True se l'ID di un menu esiste**  
   
 Esempio:  
   
@@ -79,7 +79,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Sends a button reply to server menu**  
+**Invia risposta tasto ad un menu del server**  
   
 Esempio:  
   
@@ -99,7 +99,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Pauses until incoming menu packet is received, optional paramters of gump ID and timeout**  
+**Aspetta fino alla ricezione del menu packet, parametri opzionali di gump ID e timeout**  
   
 Esempio:  
   

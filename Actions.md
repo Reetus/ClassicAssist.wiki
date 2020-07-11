@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/10/2020 7:49:13 PM  
-Version: 0.3.6.211  
+Generated on 7/11/2020 7:29:53 PM  
+Version: 0.3.7.212  
   
 ## Actions  
 ### Attack  
@@ -358,6 +358,26 @@ Example:
   
 ```python  
 UseOnce(0xff)  
+```  
+  
+### UseTargetedItem  
+  
+Method Signature:  
+  
+**Void UseTargetedItem(System.Object, System.Object)**  
+  
+#### Parameters  
+* item: An entity serial in integer or hex format, or an alias string such as "self".  
+* target: An entity serial in integer or hex format, or an alias string such as "self".  
+  
+Description:  
+  
+**Uses specified item and targets target in one action. Requires server support (OSI / ServUO)**  
+  
+Example:  
+  
+```python  
+UseTargetedItem('bandage', 'pet')  
 ```  
   
 ### UseType  

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/07/2020 19:49:13  
-Versione: 0.3.6.211  
+Generato il 11/07/2020 19:29:53  
+Versione: 0.3.7.212  
 Tradotto da riin4  
   
 ## Skills  
@@ -36,7 +36,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Sets the lock state of the given stat, up, down or locked.**  
+**Imposta lo stato di una Stat, su, giù o bloccata.**  
   
 Esempio:  
   
@@ -74,7 +74,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns the skill cap for the specified skill**  
+**Risulta lo SkillCap di una skill**  
   
 Esempio:  
   

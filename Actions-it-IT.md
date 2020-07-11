@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/07/2020 19:49:13  
-Versione: 0.3.6.211  
+Generato il 11/07/2020 19:29:53  
+Versione: 0.3.7.212  
 Tradotto da riin4  
   
 ## Azioni  
@@ -359,6 +359,26 @@ Esempio:
   
 ```python  
 UseOnce(0xff)  
+```  
+  
+### UseTargetedItem  
+  
+Sintassi del comando:  
+  
+**Void UseTargetedItem(System.Object, System.Object)**  
+  
+#### Parametri  
+* item: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* target: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+  
+Descrizione:  
+  
+**Uses specified item and targets target in one action. Requires server support (OSI / ServUO)**  
+  
+Esempio:  
+  
+```python  
+UseTargetedItem('bandage', 'pet')  
 ```  
   
 ### UseType  

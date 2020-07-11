@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/07/2020 19:49:13  
-Versione: 0.3.6.211  
+Generato il 11/07/2020 19:29:53  
+Versione: 0.3.7.212  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -45,6 +45,7 @@ Tradotto da riin4
 [ToggleMounted](Actions-it-IT#ToggleMounted)  
 [UseObject](Actions-it-IT#UseObject)  
 [UseOnce](Actions-it-IT#UseOnce)  
+[UseTargetedItem](Actions-it-IT#UseTargetedItem)  
 [UseType](Actions-it-IT#UseType)  
 [WaitForContents](Actions-it-IT#WaitForContents)  
 [WaitForContext](Actions-it-IT#WaitForContext)  

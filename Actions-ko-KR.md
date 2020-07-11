@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-10 오후 7:49:14  
-버전: 0.3.6.211  
+생성된 2020-07-11 오후 7:29:53  
+버전: 0.3.7.212  
 Translated by Mark Hunt & Andy H.  
   
 ## 행동  
@@ -359,6 +359,26 @@ UseObject("mount")
   
 ```python  
 UseOnce(0xff)  
+```  
+  
+### UseTargetedItem  
+  
+메서드 시그니처:  
+  
+**Void UseTargetedItem(System.Object, System.Object)**  
+  
+#### 파라미터  
+* item: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+* target: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+  
+설명:  
+  
+**Uses specified item and targets target in one action. Requires server support (OSI / ServUO)**  
+  
+예시:  
+  
+```python  
+UseTargetedItem('bandage', 'pet')  
 ```  
   
 ### UseType  

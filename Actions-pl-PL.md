@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 10.07.2020 19:49:13  
-Wersja: 0.3.6.211  
+Utworzono na 11.07.2020 19:29:53  
+Wersja: 0.3.7.212  
 Aru (ŁCh)  
   
 ## Akcje  
@@ -359,6 +359,26 @@ Przykład:
   
 ```python  
 UseOnce(0xff)  
+```  
+  
+### UseTargetedItem  
+  
+Sygnatura metody:  
+  
+**Void UseTargetedItem(System.Object, System.Object)**  
+  
+#### Parametry  
+* item: An entity serial in integer or hex format, or an alias string such as "self".  
+* target: An entity serial in integer or hex format, or an alias string such as "self".  
+  
+Opis:  
+  
+**Uses specified item and targets target in one action. Requires server support (OSI / ServUO)**  
+  
+Przykład:  
+  
+```python  
+UseTargetedItem('bandage', 'pet')  
 ```  
   
 ### UseType  

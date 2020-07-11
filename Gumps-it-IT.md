@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/07/2020 19:49:13  
-Versione: 0.3.6.211  
+Generato il 11/07/2020 19:29:53  
+Versione: 0.3.7.212  
 Tradotto da riin4  
   
 ## Gumps  
@@ -31,7 +31,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Displays an ingame prompt with the specified message, returns True if Okay was pressed, False if not.**  
+**Visualizza in game una finestra con un messaggio. Ritorna True se si preme Ok, altrimenti False**  
   
 Esempio:  
   
@@ -86,7 +86,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Opens the Guild gump**  
+**Apre il Gump di gilda**  
   
 Esempio:  
   
@@ -102,7 +102,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Opens the Quests gump**  
+**Apre il Gump quests**  
   
 Esempio:  
   

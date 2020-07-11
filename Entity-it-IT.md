@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/07/2020 19:49:13  
-Versione: 0.3.6.211  
+Generato il 11/07/2020 19:29:53  
+Versione: 0.3.7.212  
 Tradotto da riin4  
   
 ## Elemento  
@@ -72,7 +72,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns milliseconds remaining for given buff name, or 0 if expired/not enabled.**  
+**Risulta i millisecondi rimanenti di un buff. 0 se scaduto / non abilitato.**  
   
 Esempio:  
   
@@ -1013,7 +1013,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Rehue an item/mobile the specified hue value, set to 0 to remove. (Experimental)**  
+**Ricolora un elemento / mobile con la tonalità specificata, impostare su 0 per rimuovere. (Sperimentale)**  
   
 Esempio:  
   

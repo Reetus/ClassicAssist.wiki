@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/07/2020 19:49:13  
-Versione: 0.3.6.211  
+Generato il 11/07/2020 19:29:53  
+Versione: 0.3.7.212  
 Tradotto da riin4  
   
 ## Target  
@@ -196,7 +196,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Uses tool and targets specified resource type (Requires server support (OSI / ServUO))**  
+**Usa un Tool e targetta uno specifico Type di risorse (Richiede supporto server OSI / ServUO)**  
   
 Esempio:  
   
@@ -258,7 +258,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Targets the tile at the given offsets relative to the player**  
+**Targetta il pavimento alla distanza data, relativa a se**  
   
 Esempio:  
   
@@ -281,7 +281,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Targets the tile at the given offsets relative to the player (automatically targeting trees/cave tiles/water if present)**  
+**Targetta un Tile ad una distanza relativa a se (targetta automaticamente alberi/grotte/acqua tiles se presenti)**  
   
 Esempio:  
   
@@ -346,7 +346,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Targets the ground at the given coordinates.**  
+**Targetta il pavimento alle coordinate fornite**  
   
 Esempio:  
   
