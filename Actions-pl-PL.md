@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 11.07.2020 19:29:53  
-Wersja: 0.3.7.212  
+Utworzono na 13.07.2020 01:29:09  
+Wersja: 0.3.9.213  
 Aru (ŁCh)  
   
 ## Akcje  
