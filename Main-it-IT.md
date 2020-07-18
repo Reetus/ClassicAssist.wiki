@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 13/07/2020 01:29:09  
-Versione: 0.3.9.213  
+Generato il 18/07/2020 09:03:24  
+Versione: 0.3.14.214  
 Tradotto da riin4  
   
 ## Principale  
@@ -124,10 +124,7 @@ Pause(1000)
   
 Sintassi del comando:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parametri  
-* macroname: Nome Script.  
+**Boolean Playing()**  
   
 Descrizione:  
   
@@ -143,7 +140,10 @@ if Playing():
   
 Sintassi del comando:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parametri  
+* macroname: Nome Script.  
   
 Descrizione:  
   

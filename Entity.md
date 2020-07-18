@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/13/2020 1:29:09 AM  
-Version: 0.3.9.213  
+Generated on 7/18/2020 9:03:24 AM  
+Version: 0.3.14.214  
   
 ## Entity  
 ### AddFriend  
@@ -1107,6 +1107,26 @@ Example:
   
 ```python  
 if TithingPoints() < 1000:  
+```  
+  
+### UseLayer  
+  
+Method Signature:  
+  
+**Boolean UseLayer(System.Object, System.Object)**  
+  
+#### Parameters  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
+Description:  
+  
+**Uses object in the specified layer, optional parameter for mobile**  
+  
+Example:  
+  
+```python  
+UseLayer("Talisman")  
 ```  
   
 ### War  

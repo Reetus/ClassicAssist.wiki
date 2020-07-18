@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/13/2020 1:29:09 AM  
-Version: 0.3.9.213  
+Generated on 7/18/2020 9:03:24 AM  
+Version: 0.3.14.214  
   
 ## Main  
 ### HideEntity  
@@ -123,10 +123,7 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Description:  
   
@@ -142,7 +139,10 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Description:  
   

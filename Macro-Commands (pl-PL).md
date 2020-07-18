@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 13.07.2020 01:29:09  
-Wersja: 0.3.9.213  
+Utworzono na 18.07.2020 09:03:24  
+Wersja: 0.3.14.214  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -128,6 +128,7 @@ Aru (ŁCh)
 [Stam](Entity-pl-PL#Stam)  
 [Str](Entity-pl-PL#Str)  
 [TithingPoints](Entity-pl-PL#TithingPoints)  
+[UseLayer](Entity-pl-PL#UseLayer)  
 [War](Entity-pl-PL#War)  
 [Weight](Entity-pl-PL#Weight)  
 [X](Entity-pl-PL#X)  

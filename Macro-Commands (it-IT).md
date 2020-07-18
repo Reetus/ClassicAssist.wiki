@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 13/07/2020 01:29:09  
-Versione: 0.3.9.213  
+Generato il 18/07/2020 09:03:24  
+Versione: 0.3.14.214  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -106,6 +106,7 @@ Tradotto da riin4
 [Stam](Entity-it-IT#Stam)  
 [Str](Entity-it-IT#Str)  
 [TithingPoints](Entity-it-IT#TithingPoints)  
+[UseLayer](Entity-it-IT#UseLayer)  
 [War](Entity-it-IT#War)  
 [Weight](Entity-it-IT#Weight)  
 [X](Entity-it-IT#X)  
@@ -135,18 +136,18 @@ Tradotto da riin4
 [ListExists](Lists-it-IT#ListExists)  
 [PushList](Lists-it-IT#PushList)  
 [RemoveList](Lists-it-IT#RemoveList)  
-## [Menu](Menu-it-IT)  
-[CloseMenu](Menu-it-IT#CloseMenu)  
-[InMenu](Menu-it-IT#InMenu)  
-[MenuExists](Menu-it-IT#MenuExists)  
-[ReplyMenu](Menu-it-IT#ReplyMenu)  
-[WaitForMenu](Menu-it-IT#WaitForMenu)  
 ## [Menu](Menus-it-IT)  
 [CloseMenu](Menus-it-IT#CloseMenu)  
 [InMenu](Menus-it-IT#InMenu)  
 [MenuExists](Menus-it-IT#MenuExists)  
 [ReplyMenu](Menus-it-IT#ReplyMenu)  
 [WaitForMenu](Menus-it-IT#WaitForMenu)  
+## [Menu](Menu-it-IT)  
+[CloseMenu](Menu-it-IT#CloseMenu)  
+[InMenu](Menu-it-IT#InMenu)  
+[MenuExists](Menu-it-IT#MenuExists)  
+[ReplyMenu](Menu-it-IT#ReplyMenu)  
+[WaitForMenu](Menu-it-IT#WaitForMenu)  
 ## [Messaggi](Messages-it-IT)  
 [AllyMsg](Messages-it-IT#AllyMsg)  
 [CancelPrompt](Messages-it-IT#CancelPrompt)  

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 13.07.2020 01:29:09  
-Wersja: 0.3.9.213  
+Utworzono na 18.07.2020 09:03:24  
+Wersja: 0.3.14.214  
 Aru (ŁCh)  
   
 ## Entity  
@@ -1108,6 +1108,26 @@ Przykład:
   
 ```python  
 if TithingPoints() < 1000:  
+```  
+  
+### UseLayer  
+  
+Sygnatura metody:  
+  
+**Boolean UseLayer(System.Object, System.Object)**  
+  
+#### Parametry  
+* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+  
+Opis:  
+  
+**Uses object in the specified layer, optional parameter for mobile**  
+  
+Przykład:  
+  
+```python  
+UseLayer("Talisman")  
 ```  
   
 ### War  

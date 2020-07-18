@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-13 오전 1:29:09  
-버전: 0.3.9.213  
+생성된 2020-07-18 오전 9:03:24  
+버전: 0.3.14.214  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -1108,6 +1108,26 @@ if Str() < 100:
   
 ```python  
 if TithingPoints() < 1000:  
+```  
+  
+### UseLayer  
+  
+메서드 시그니처:  
+  
+**Boolean UseLayer(System.Object, System.Object)**  
+  
+#### 파라미터  
+* layer: "한손" 또는 "부적" 등과 같은 레이어를 나태니는 문자열.  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
+  
+설명:  
+  
+**Uses object in the specified layer, optional parameter for mobile**  
+  
+예시:  
+  
+```python  
+UseLayer("Talisman")  
 ```  
   
 ### War  

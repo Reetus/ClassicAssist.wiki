@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/13/2020 1:29:09 AM  
-Version: 0.3.9.213  
+Generated on 7/18/2020 9:03:24 AM  
+Version: 0.3.14.214  
   
 ## [Abilities](Abilities)  
 [ClearAbility](Abilities#ClearAbility)  
@@ -105,6 +105,7 @@ Version: 0.3.9.213
 [Stam](Entity#Stam)  
 [Str](Entity#Str)  
 [TithingPoints](Entity#TithingPoints)  
+[UseLayer](Entity#UseLayer)  
 [War](Entity#War)  
 [Weight](Entity#Weight)  
 [X](Entity#X)  

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 13/07/2020 01:29:09  
-Versione: 0.3.9.213  
+Generato il 18/07/2020 09:03:24  
+Versione: 0.3.14.214  
 Tradotto da riin4  
   
 ## Elemento  
@@ -1108,6 +1108,26 @@ Esempio:
   
 ```python  
 if TithingPoints() < 1000:  
+```  
+  
+### UseLayer  
+  
+Sintassi del comando:  
+  
+**Boolean UseLayer(System.Object, System.Object)**  
+  
+#### Parametri  
+* layer: Stringa che rappresenta un layer, tipo "OneHanded" o "Talisman" etc.  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+  
+Descrizione:  
+  
+**Uses object in the specified layer, optional parameter for mobile**  
+  
+Esempio:  
+  
+```python  
+UseLayer("Talisman")  
 ```  
   
 ### War  
