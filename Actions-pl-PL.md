@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.07.2020 09:03:24  
-Wersja: 0.3.14.214  
+Utworzono na 24.07.2020 15:24:36  
+Wersja: 0.3.20.215  
 Aru (ŁCh)  
   
 ## Akcje  
@@ -46,7 +46,7 @@ Sygnatura metody:
 **Void ClearHands(System.String)**  
   
 #### Parametry  
-* hand: Hand - "left", "right", or "both". (Opcjonalny)  
+* hand: Ręka. Możliwe wartości:  "left", "right", lub "both". (Opcjonalny)  
   
 Opis:  
   
@@ -120,7 +120,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* entry: Context menu entry index number.  
+* entry: Numer indeksu kontekstowego menu.  
   
 Opis:  
   
@@ -140,7 +140,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. Zobacz też: [Layer](#Layer)  
+* layer: Zmienna String reprezentująca layer, np. "OneHanded" lub "Talisman" itp.... Zobacz też: [Layer](#Layer)  
   
 Opis:  
   
@@ -175,8 +175,8 @@ Sygnatura metody:
 **Void EquipType(Int32, System.Object)**  
   
 #### Parametry  
-* id: ItemID / Graphic such as  0x3db.  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. Zobacz też: [Layer](#Layer)  
+* id: ItemId/Grafika np. 0x3db.  
+* layer: Zmienna String reprezentująca layer, np. "OneHanded" lub "Talisman" itp.... Zobacz też: [Layer](#Layer)  
   
 Opis:  
   
@@ -196,9 +196,9 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* graphic: ItemID / Graphic such as  0x3db.  
-* amount: Integer representing an amount, ie 10. (Opcjonalny)  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* graphic: ItemId/Grafika np. 0x3db.  
+* amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
   
@@ -217,7 +217,7 @@ Sygnatura metody:
 **Boolean FindLayer(System.Object, System.Object)**  
   
 #### Parametry  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc. Zobacz też: [Layer](#Layer)  
+* layer: Zmienna String reprezentująca layer, np. "OneHanded" lub "Talisman" itp.... Zobacz też: [Layer](#Layer)  
 * obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
   
 Opis:  
@@ -274,7 +274,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* name: String representing a name, ie "Snoopy".  
+* name: Zmienna string reprezentująca nazwę, np. "Snoopy".  
   
 Opis:  
   
@@ -293,7 +293,7 @@ Sygnatura metody:
 **Void ShowNames(System.String)**  
   
 #### Parametry  
-* showtype: Show type - "mobiles" or "corpses". Zobacz też: [ShowNamesType](#ShowNamesType)  
+* showtype: Pokaż typy obiektów. Możliwe wartości "mobiles", lub "corpses". Zobacz też: [ShowNamesType](#ShowNamesType)  
   
 Opis:  
   
@@ -348,8 +348,8 @@ Sygnatura metody:
 **Boolean UseOnce(Int32, Int32)**  
   
 #### Parametry  
-* graphic: ItemID / Graphic such as  0x3db.  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* graphic: ItemId/Grafika np. 0x3db.  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
   
@@ -373,7 +373,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Uses specified item and targets target in one action. Requires server support (OSI / ServUO)**  
+**Używa podanego przedmiotu lub celu w jednej akcji. Wymaga wsparcia OSI/ServUO**  
   
 Przykład:  
   
@@ -389,7 +389,7 @@ Sygnatura metody:
   
 #### Parametry  
 * type: An entity serial in integer or hex format, or an alias string such as "self".  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
 * container: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
   
 Opis:  
@@ -410,7 +410,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* timeout: Timeout specified in milliseconds. (Opcjonalny)  
+* timeout: Timeout w milisekundach. (Opcjonalny)  
   
 Opis:  
   
@@ -430,8 +430,8 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* entry: Context menu entry index number.  
-* timeout: Timeout specified in milliseconds.  
+* entry: Numer indeksu kontekstowego menu.  
+* timeout: Timeout w milisekundach.  
   
 Opis:  
   

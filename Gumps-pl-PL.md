@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.07.2020 09:03:24  
-Wersja: 0.3.14.214  
+Utworzono na 24.07.2020 15:24:36  
+Wersja: 0.3.20.215  
 Aru (ŁCh)  
   
 ## Gumps  
@@ -136,7 +136,7 @@ Sygnatura metody:
 **Void ReplyGump(UInt32, Int32, Int32[])**  
   
 #### Parametry  
-* gumpid: ItemID / Graphic such as  0x3db.  
+* gumpid: ItemId/Grafika np. 0x3db.  
 * buttonid: ID przycisku Gump.  
 * switches: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
@@ -157,8 +157,8 @@ Sygnatura metody:
 **Boolean WaitForGump(UInt32, Int32)**  
   
 #### Parametry  
-* gumpid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
-* timeout: Timeout specified in milliseconds. (Opcjonalny)  
+* gumpid: ItemId/Grafika np. 0x3db. (Opcjonalny)  
+* timeout: Timeout w milisekundach. (Opcjonalny)  
   
 Opis:  
   

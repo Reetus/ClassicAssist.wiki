@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-18 오전 9:03:24  
-버전: 0.3.14.214  
+생성된 2020-07-24 오후 3:24:36  
+버전: 0.3.20.215  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -40,6 +40,29 @@ AddFriend()
   
 ```python  
 if Criminal("mount"):  
+```  
+  
+### AutoColorPick  
+  
+메서드 시그니처:  
+  
+**Void AutoColorPick(Int32)**  
+  
+#### 파라미터  
+* hue: 아이탬 색조 또는 모든 값에 -1.  
+  
+설명:  
+  
+**Setup an automated reply to the incoming dye color gump, allowing you to define dye tubs color.
+That command should be added prior to the action that opens the color pick gump.**  
+  
+예시:  
+  
+```python  
+AutoColorPick(666)
+UseObject('dyes')
+WaitForTarget(1000)
+Target('tub')  
 ```  
   
 ### BuffExists  

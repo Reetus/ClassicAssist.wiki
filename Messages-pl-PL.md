@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.07.2020 09:03:24  
-Wersja: 0.3.14.214  
+Utworzono na 24.07.2020 15:24:36  
+Wersja: 0.3.20.215  
 Aru (ŁCh)  
   
 ## Wiadomość  
@@ -105,7 +105,7 @@ Sygnatura metody:
 #### Parametry  
 * message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
 * obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
   
@@ -125,7 +125,7 @@ Sygnatura metody:
   
 #### Parametry  
 * message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
   
@@ -182,7 +182,7 @@ Sygnatura metody:
 **Boolean WaitForPrompt(Int32)**  
   
 #### Parametry  
-* timeout: Timeout specified in milliseconds.  
+* timeout: Timeout w milisekundach.  
   
 Opis:  
   

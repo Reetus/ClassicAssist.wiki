@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 18/07/2020 09:03:24  
-Versione: 0.3.14.214  
+Generato il 24/07/2020 15:24:36  
+Versione: 0.3.20.215  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -52,6 +52,7 @@ Tradotto da riin4
 ## [Elemento](Entity-it-IT)  
 [AddFriend](Entity-it-IT#AddFriend)  
 [Ally](Entity-it-IT#Ally)  
+[AutoColorPick](Entity-it-IT#AutoColorPick)  
 [BuffExists](Entity-it-IT#BuffExists)  
 [BuffTime](Entity-it-IT#BuffTime)  
 [ClearIgnoreList](Entity-it-IT#ClearIgnoreList)  

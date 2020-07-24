@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-18 오전 9:03:24  
-버전: 0.3.14.214  
+생성된 2020-07-24 오후 3:24:36  
+버전: 0.3.20.215  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -31,7 +31,10 @@ while FindType(0x2006):
   
 메서드 시그니처:  
   
-**Void Hotkeys()**  
+**Void Hotkeys(System.String)**  
+  
+#### 파라미터  
+* onoff: "on" or "off". (옵션)  
   
 설명:  
   
@@ -124,7 +127,10 @@ Pause(1000)
   
 메서드 시그니처:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### 파라미터  
+* macroname: 매크로 이름.  
   
 설명:  
   
@@ -140,10 +146,7 @@ if Playing():
   
 메서드 시그니처:  
   
-**Boolean Playing(System.String)**  
-  
-#### 파라미터  
-* macroname: 매크로 이름.  
+**Boolean Playing()**  
   
 설명:  
   

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 18/07/2020 09:03:24  
-Versione: 0.3.14.214  
+Generato il 24/07/2020 15:24:36  
+Versione: 0.3.20.215  
 Tradotto da riin4  
   
 ## Principale  
@@ -31,7 +31,10 @@ while FindType(0x2006):
   
 Sintassi del comando:  
   
-**Void Hotkeys()**  
+**Void Hotkeys(System.String)**  
+  
+#### Parametri  
+* onoff: "on" oppure "off". (Opzionale)  
   
 Descrizione:  
   

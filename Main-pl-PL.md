@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.07.2020 09:03:24  
-Wersja: 0.3.14.214  
+Utworzono na 24.07.2020 15:24:36  
+Wersja: 0.3.20.215  
 Aru (ŁCh)  
   
 ## Główne  
@@ -15,7 +15,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Remove an item/mobile from the screen**  
+**Usuwa przedmiot/obiekt mobile z ekranu**  
   
 Przykład:  
   
@@ -31,7 +31,10 @@ while FindType(0x2006):
   
 Sygnatura metody:  
   
-**Void Hotkeys()**  
+**Void Hotkeys(System.String)**  
+  
+#### Parametry  
+* onoff: "on" lub "off". (Opcjonalny)  
   
 Opis:  
   
@@ -108,7 +111,7 @@ Sygnatura metody:
 **Void Pause(Int32)**  
   
 #### Parametry  
-* milliseconds: Timeout specified in milliseconds.  
+* milliseconds: Timeout w milisekundach.  
   
 Opis:  
   
@@ -124,7 +127,10 @@ Pause(1000)
   
 Sygnatura metody:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parametry  
+* macroname: Nazwa makra.  
   
 Opis:  
   
@@ -140,10 +146,7 @@ if Playing():
   
 Sygnatura metody:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parametry  
-* macroname: Nazwa makra.  
+**Boolean Playing()**  
   
 Opis:  
   
@@ -194,7 +197,7 @@ Sygnatura metody:
 **Void SetQuietMode(Boolean)**  
   
 #### Parametry  
-* onoff: "on" or "off".  
+* onoff: "on" lub "off".  
   
 Opis:  
   
@@ -214,7 +217,7 @@ Sygnatura metody:
   
 #### Parametry  
 * text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
   
@@ -236,7 +239,7 @@ Sygnatura metody:
 **Void WarMode(System.String)**  
   
 #### Parametry  
-* onoff: "on" or "off". (Opcjonalny)  
+* onoff: "on" lub "off". (Opcjonalny)  
   
 Opis:  
   

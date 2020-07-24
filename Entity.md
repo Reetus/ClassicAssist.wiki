@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/18/2020 9:03:24 AM  
-Version: 0.3.14.214  
+Generated on 7/24/2020 3:24:36 PM  
+Version: 0.3.20.215  
   
 ## Entity  
 ### AddFriend  
@@ -39,6 +39,29 @@ Example:
   
 ```python  
 if Criminal("mount"):  
+```  
+  
+### AutoColorPick  
+  
+Method Signature:  
+  
+**Void AutoColorPick(Int32)**  
+  
+#### Parameters  
+* hue: Item Hue or -1 for any.  
+  
+Description:  
+  
+**Setup an automated reply to the incoming dye color gump, allowing you to define dye tubs color.
+That command should be added prior to the action that opens the color pick gump.**  
+  
+Example:  
+  
+```python  
+AutoColorPick(666)
+UseObject('dyes')
+WaitForTarget(1000)
+Target('tub')  
 ```  
   
 ### BuffExists  

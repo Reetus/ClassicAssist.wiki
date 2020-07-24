@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.07.2020 09:03:24  
-Wersja: 0.3.14.214  
+Utworzono na 24.07.2020 15:24:36  
+Wersja: 0.3.20.215  
 Aru (ŁCh)  
   
 ## Cel  
@@ -43,10 +43,10 @@ Sygnatura metody:
 **Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
   
 #### Parametry  
-* notorieties:  . Zobacz też: [TargetNotoriety](#TargetNotoriety)  
-* bodytype:  . (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
-* distance:  . (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
-* infliction:  . (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
+* notorieties: Zobacz również: {0}. Zobacz też: [TargetNotoriety](#TargetNotoriety)  
+* bodytype: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
+* distance: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
+* infliction: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
   
 Opis:  
   
@@ -70,10 +70,10 @@ Sygnatura metody:
 **Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
   
 #### Parametry  
-* notorieties:  . Zobacz też: [TargetNotoriety](#TargetNotoriety)  
-* bodytype:  . (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
-* distance:  . (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
-* infliction:  . (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
+* notorieties: Zobacz również: {0}. Zobacz też: [TargetNotoriety](#TargetNotoriety)  
+* bodytype: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
+* distance: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
+* infliction: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
   
 Opis:  
   
@@ -92,9 +92,9 @@ Sygnatura metody:
 **Boolean GetFriendListOnly(System.String, System.String, System.String)**  
   
 #### Parametry  
-* distance:  . (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
-* targetinfliction:  . (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
-* bodytype:  . (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
+* distance: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
+* targetinfliction: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
+* bodytype: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
   
 Opis:  
   
@@ -231,7 +231,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
 * range: Odległość, np. 10. (Opcjonalny)  
   
 Opis:  
@@ -254,7 +254,7 @@ Sygnatura metody:
 * xoffset: Odstęp dla koordynaty X.  
 * yoffset: Odstęp dla koordynaty Y.  
 * zoffset: Odstęp dla koordynaty Y.  
-* itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
+* itemid: ItemId/Grafika np. 0x3db. (Opcjonalny)  
   
 Opis:  
   
@@ -277,7 +277,7 @@ Sygnatura metody:
 * xoffset: Odstęp dla koordynaty X.  
 * yoffset: Odstęp dla koordynaty Y.  
 * zoffset: Odstęp dla koordynaty Y.  
-* itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
+* itemid: ItemId/Grafika np. 0x3db. (Opcjonalny)  
   
 Opis:  
   
@@ -299,7 +299,7 @@ Sygnatura metody:
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
 * distance: Zmianna typu integer - zobacz opis, aby zobaczyć użycie.  
 * reverse: Wartość True/False - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
-* itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
+* itemid: ItemId/Grafika np. 0x3db. (Opcjonalny)  
   
 Opis:  
   
@@ -319,7 +319,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
 * range: Odległość, np. 10. (Opcjonalny)  
   
 Opis:  
@@ -342,7 +342,7 @@ Sygnatura metody:
 * x: Koordynata X.  
 * y: Koordynata Y.  
 * z: Koordynata Z.  
-* itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
+* itemid: ItemId/Grafika np. 0x3db. (Opcjonalny)  
   
 Opis:  
   
@@ -361,7 +361,7 @@ Sygnatura metody:
 **Boolean WaitForTarget(Int32)**  
   
 #### Parametry  
-* timeout: Timeout specified in milliseconds. (Opcjonalny)  
+* timeout: Timeout w milisekundach. (Opcjonalny)  
   
 Opis:  
   
@@ -380,7 +380,7 @@ Sygnatura metody:
 **Boolean WaitForTargetOrFizzle(Int32)**  
   
 #### Parametry  
-* timeout: Timeout specified in milliseconds.  
+* timeout: Timeout w milisekundach.  
   
 Opis:  
   

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.07.2020 09:03:24  
-Wersja: 0.3.14.214  
+Utworzono na 24.07.2020 15:24:36  
+Wersja: 0.3.20.215  
 Aru (ŁCh)  
   
 ## Umiejętności...  
@@ -78,8 +78,8 @@ Sygnatura metody:
 **Void SetAbility(System.String, System.String)**  
   
 #### Parametry  
-* ability: The name of the ability, "primary", "secondary", "stun" or "disarm".  
-* onoff: "on" or "off". (Opcjonalny)  
+* ability: Nazwa umiejętności broni. Możliwe wartości: "primary", "secondary", "stun" or "disarm".  
+* onoff: "on" lub "off". (Opcjonalny)  
   
 Opis:  
   

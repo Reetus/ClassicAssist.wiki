@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-18 오전 9:03:24  
-버전: 0.3.14.214  
+생성된 2020-07-24 오후 3:24:36  
+버전: 0.3.20.215  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -16,6 +16,7 @@ Translated by Mark Hunt & Andy H.
 ## [게임오브젝트](Entity-ko-KR)  
 [AddFriend](Entity-ko-KR#AddFriend)  
 [Ally](Entity-ko-KR#Ally)  
+[AutoColorPick](Entity-ko-KR#AutoColorPick)  
 [BuffExists](Entity-ko-KR#BuffExists)  
 [BuffTime](Entity-ko-KR#BuffTime)  
 [ClearIgnoreList](Entity-ko-KR#ClearIgnoreList)  

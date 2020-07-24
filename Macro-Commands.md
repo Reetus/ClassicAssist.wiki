@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/18/2020 9:03:24 AM  
-Version: 0.3.14.214  
+Generated on 7/24/2020 3:24:36 PM  
+Version: 0.3.20.215  
   
 ## [Abilities](Abilities)  
 [ClearAbility](Abilities#ClearAbility)  
@@ -51,6 +51,7 @@ Version: 0.3.14.214
 ## [Entity](Entity)  
 [AddFriend](Entity#AddFriend)  
 [Ally](Entity#Ally)  
+[AutoColorPick](Entity#AutoColorPick)  
 [BuffExists](Entity#BuffExists)  
 [BuffTime](Entity#BuffTime)  
 [ClearIgnoreList](Entity#ClearIgnoreList)  

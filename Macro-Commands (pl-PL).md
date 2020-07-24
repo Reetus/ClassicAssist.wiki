@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.07.2020 09:03:24  
-Wersja: 0.3.14.214  
+Utworzono na 24.07.2020 15:24:36  
+Wersja: 0.3.20.215  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -74,6 +74,7 @@ Aru (ŁCh)
 ## [Entity](Entity-pl-PL)  
 [AddFriend](Entity-pl-PL#AddFriend)  
 [Ally](Entity-pl-PL#Ally)  
+[AutoColorPick](Entity-pl-PL#AutoColorPick)  
 [BuffExists](Entity-pl-PL#BuffExists)  
 [BuffTime](Entity-pl-PL#BuffTime)  
 [ClearIgnoreList](Entity-pl-PL#ClearIgnoreList)  

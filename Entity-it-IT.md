@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 18/07/2020 09:03:24  
-Versione: 0.3.14.214  
+Generato il 24/07/2020 15:24:36  
+Versione: 0.3.20.215  
 Tradotto da riin4  
   
 ## Elemento  
@@ -40,6 +40,29 @@ Esempio:
   
 ```python  
 if Criminal("mount"):  
+```  
+  
+### AutoColorPick  
+  
+Sintassi del comando:  
+  
+**Void AutoColorPick(Int32)**  
+  
+#### Parametri  
+* hue: ID colore oggetto o -1 per tutti.  
+  
+Descrizione:  
+  
+**Setup an automated reply to the incoming dye color gump, allowing you to define dye tubs color.
+That command should be added prior to the action that opens the color pick gump.**  
+  
+Esempio:  
+  
+```python  
+AutoColorPick(666)
+UseObject('dyes')
+WaitForTarget(1000)
+Target('tub')  
 ```  
   
 ### BuffExists  

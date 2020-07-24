@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.07.2020 09:03:24  
-Wersja: 0.3.14.214  
+Utworzono na 24.07.2020 15:24:36  
+Wersja: 0.3.20.215  
 Aru (ŁCh)  
   
 ## Entity  
@@ -40,6 +40,29 @@ Przykład:
   
 ```python  
 if Criminal("mount"):  
+```  
+  
+### AutoColorPick  
+  
+Sygnatura metody:  
+  
+**Void AutoColorPick(Int32)**  
+  
+#### Parametry  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek).  
+  
+Opis:  
+  
+**Setup an automated reply to the incoming dye color gump, allowing you to define dye tubs color.
+That command should be added prior to the action that opens the color pick gump.**  
+  
+Przykład:  
+  
+```python  
+AutoColorPick(666)
+UseObject('dyes')
+WaitForTarget(1000)
+Target('tub')  
 ```  
   
 ### BuffExists  
@@ -105,9 +128,9 @@ Sygnatura metody:
 **Int32 CountType(Int32, System.Object, Int32)**  
   
 #### Parametry  
-* graphic: ItemID / Graphic such as  0x3db.  
+* graphic: ItemId/Grafika np. 0x3db.  
 * source: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
   
@@ -126,8 +149,8 @@ Sygnatura metody:
 **Int32 CountTypeGround(Int32, Int32, Int32)**  
   
 #### Parametry  
-* graphic: ItemID / Graphic such as  0x3db.  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* graphic: ItemId/Grafika np. 0x3db.  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
 * range: Odległość, np. 10. (Opcjonalny)  
   
 Opis:  
@@ -347,10 +370,10 @@ Sygnatura metody:
 **Boolean FindType(Int32, Int32, System.Object, Int32)**  
   
 #### Parametry  
-* graphic: ItemID / Graphic such as  0x3db.  
+* graphic: ItemId/Grafika np. 0x3db.  
 * range: Odległość, np. 10. (Opcjonalny)  
 * findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
   
@@ -829,7 +852,7 @@ Sygnatura metody:
 #### Parametry  
 * item: An entity serial in integer or hex format, or an alias string such as "self".  
 * destination: An entity serial in integer or hex format, or an alias string such as "self".  
-* amount: Integer representing an amount, ie 10. (Opcjonalny)  
+* amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
 * x: Koordynata X. (Opcjonalny)  
 * y: Koordynata Y. (Opcjonalny)  
   
@@ -854,7 +877,7 @@ Sygnatura metody:
 * xoffset: Odstęp dla koordynaty X.  
 * yoffset: Odstęp dla koordynaty Y.  
 * zoffset: Odstęp dla koordynaty Z.  
-* amount: Integer representing an amount, ie 10. (Opcjonalny)  
+* amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
   
 Opis:  
   
@@ -873,14 +896,14 @@ Sygnatura metody:
 **Void MoveType(Int32, System.Object, System.Object, Int32, Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
-* id: ItemID / Graphic such as  0x3db.  
+* id: ItemId/Grafika np. 0x3db.  
 * sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self".  
 * destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self".  
 * x: Koordynata X. (Opcjonalny)  
 * y: Koordynata Y. (Opcjonalny)  
 * z: Koordynata Z. (Opcjonalny)  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
-* amount: Integer representing an amount, ie 10. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
+* amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
   
 Opis:  
   
@@ -908,12 +931,12 @@ Sygnatura metody:
 **Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
-* id: ItemID / Graphic such as  0x3db.  
+* id: ItemId/Grafika np. 0x3db.  
 * findlocation: An entity serial in integer or hex format, or an alias string such as "self".  
 * xoffset: Odstęp dla koordynaty X.  
 * yoffset: Odstęp dla koordynaty Y.  
 * zoffset: Odstęp dla koordynaty Z.  
-* amount: Integer representing an amount, ie 10. (Opcjonalny)  
+* amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
   
 Opis:  
   
@@ -1009,7 +1032,7 @@ Sygnatura metody:
   
 #### Parametry  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* hue: Item Hue or -1 for any.  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek).  
   
 Opis:  
   
@@ -1117,12 +1140,12 @@ Sygnatura metody:
 **Boolean UseLayer(System.Object, System.Object)**  
   
 #### Parametry  
-* layer: String representing a layer, such as "OneHanded" or "Talisman" etc.  
+* layer: Zmienna String reprezentująca layer, np. "OneHanded" lub "Talisman" itp....  
 * obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
   
 Opis:  
   
-**Uses object in the specified layer, optional parameter for mobile**  
+**Używa obiektu w podanym layerze, opcjonalnie można podać parametr obiektu mobile**  
   
 Przykład:  
   

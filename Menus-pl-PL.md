@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.07.2020 09:03:24  
-Wersja: 0.3.14.214  
+Utworzono na 24.07.2020 15:24:36  
+Wersja: 0.3.20.215  
 Aru (ŁCh)  
   
 ## Menu  
@@ -11,11 +11,11 @@ Sygnatura metody:
 **Void CloseMenu(Int32)**  
   
 #### Parametry  
-* gumpid: ItemID / Graphic such as  0x3db.  
+* gumpid: ItemId/Grafika np. 0x3db.  
   
 Opis:  
   
-**Closes the specified menu id**  
+**Zamyka podane menu o zadanym id**  
   
 Przykład:  
   
@@ -30,12 +30,12 @@ Sygnatura metody:
 **Boolean InMenu(Int32, System.String)**  
   
 #### Parametry  
-* gumpid: ItemID / Graphic such as  0x3db.  
+* gumpid: ItemId/Grafika np. 0x3db.  
 * text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
   
-**Returns True if the menu title or entry titles contains the given text.**  
+**Zwraca "True" jeśli tutył menu lub wpisy tytułó zawierają podany tekst.**  
   
 Przykład:  
   
@@ -57,7 +57,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Return true if the given menu id exists.**  
+**Zwraca "True" jeśli podane menu o zadanym id występuje**  
   
 Przykład:  
   
@@ -72,14 +72,14 @@ Sygnatura metody:
 **Void ReplyMenu(Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
-* gumpid: ItemID / Graphic such as  0x3db.  
+* gumpid: ItemId/Grafika np. 0x3db.  
 * buttonid: ID przycisku Gump.  
-* itemid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
-* hue: Item Hue or -1 for any. (Opcjonalny)  
+* itemid: ItemId/Grafika np. 0x3db. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
   
-**Sends a button reply to server menu**  
+**Wysyła żadanie powtórzenia przycisku do menu serwera**  
   
 Przykład:  
   
@@ -94,12 +94,12 @@ Sygnatura metody:
 **Boolean WaitForMenu(Int32, Int32)**  
   
 #### Parametry  
-* gumpid: ItemID / Graphic such as  0x3db. (Opcjonalny)  
-* timeout: Timeout specified in milliseconds. (Opcjonalny)  
+* gumpid: ItemId/Grafika np. 0x3db. (Opcjonalny)  
+* timeout: Timeout w milisekundach. (Opcjonalny)  
   
 Opis:  
   
-**Pauses until incoming menu packet is received, optional paramters of gump ID and timeout**  
+**Zatrzymuje działanie dopóki nie odbierze pakietu . Opcjonalne parametry gumpId lub timeout.**  
   
 Przykład:  
   
