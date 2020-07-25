@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-24 오후 3:24:36  
-버전: 0.3.20.215  
+생성된 2020-07-25 오전 6:42:31  
+버전: 0.3.21.216  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -109,6 +109,7 @@ Translated by Mark Hunt & Andy H.
 [WhisperMsg](Messages-ko-KR#WhisperMsg)  
 [YellMsg](Messages-ko-KR#YellMsg)  
 ## [메인](Main-ko-KR)  
+[DisplayQuestPointer](Main-ko-KR#DisplayQuestPointer)  
 [HideEntity](Main-ko-KR#HideEntity)  
 [Hotkeys](Main-ko-KR#Hotkeys)  
 [Info](Main-ko-KR#Info)  

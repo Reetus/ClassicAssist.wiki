@@ -1,9 +1,34 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/07/2020 15:24:36  
-Versione: 0.3.20.215  
+Generato il 25/07/2020 06:42:31  
+Versione: 0.3.21.216  
 Tradotto da riin4  
   
 ## Principale  
+### DisplayQuestPointer  
+  
+Sintassi del comando:  
+  
+**Void DisplayQuestPointer(Int32, Int32, Boolean)**  
+  
+#### Parametri  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* enabled: Valore True/False, vedere la descrizione per l'uso. (Opzionale)  
+  
+Descrizione:  
+  
+**Display quest arrow pointer to specified coordinates**  
+  
+Esempio:  
+  
+```python  
+# add pointer
+DisplayQuestPointer(1000, 1000, True)
+Pause(2000)
+# remove pointer
+DisplayQuestPointer(1000, 1000, False)  
+```  
+  
 ### HideEntity  
   
 Sintassi del comando:  

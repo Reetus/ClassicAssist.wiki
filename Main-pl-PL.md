@@ -1,9 +1,34 @@
 # Lista komend makr  
-Utworzono na 24.07.2020 15:24:36  
-Wersja: 0.3.20.215  
+Utworzono na 25.07.2020 06:42:31  
+Wersja: 0.3.21.216  
 Aru (ŁCh)  
   
 ## Główne  
+### DisplayQuestPointer  
+  
+Sygnatura metody:  
+  
+**Void DisplayQuestPointer(Int32, Int32, Boolean)**  
+  
+#### Parametry  
+* x: Koordynata X.  
+* y: Koordynata Y.  
+* enabled: Wartość True/False - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+  
+Opis:  
+  
+**Display quest arrow pointer to specified coordinates**  
+  
+Przykład:  
+  
+```python  
+# add pointer
+DisplayQuestPointer(1000, 1000, True)
+Pause(2000)
+# remove pointer
+DisplayQuestPointer(1000, 1000, False)  
+```  
+  
 ### HideEntity  
   
 Sygnatura metody:  

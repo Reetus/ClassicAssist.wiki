@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/24/2020 3:24:36 PM  
-Version: 0.3.20.215  
+Generated on 7/25/2020 6:42:31 AM  
+Version: 0.3.21.216  
   
 ## [Abilities](Abilities)  
 [ClearAbility](Abilities#ClearAbility)  
@@ -142,6 +142,7 @@ Version: 0.3.20.215
 [Stop](Macros#Stop)  
 [StopAll](Macros#StopAll)  
 ## [Main](Main)  
+[DisplayQuestPointer](Main#DisplayQuestPointer)  
 [HideEntity](Main#HideEntity)  
 [Hotkeys](Main#Hotkeys)  
 [Info](Main#Info)  

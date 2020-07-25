@@ -1,8 +1,33 @@
 # ClassicAssist Macro Commands  
-Generated on 7/24/2020 3:24:36 PM  
-Version: 0.3.20.215  
+Generated on 7/25/2020 6:42:31 AM  
+Version: 0.3.21.216  
   
 ## Main  
+### DisplayQuestPointer  
+  
+Method Signature:  
+  
+**Void DisplayQuestPointer(Int32, Int32, Boolean)**  
+  
+#### Parameters  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* enabled: True/False value, see description for usage. (Optional)  
+  
+Description:  
+  
+**Display quest arrow pointer to specified coordinates**  
+  
+Example:  
+  
+```python  
+# add pointer
+DisplayQuestPointer(1000, 1000, True)
+Pause(2000)
+# remove pointer
+DisplayQuestPointer(1000, 1000, False)  
+```  
+  
 ### HideEntity  
   
 Method Signature:  

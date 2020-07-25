@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/07/2020 15:24:36  
-Versione: 0.3.20.215  
+Generato il 25/07/2020 06:42:31  
+Versione: 0.3.21.216  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -169,6 +169,7 @@ Tradotto da riin4
 [Turn](Movement-it-IT#Turn)  
 [Walk](Movement-it-IT#Walk)  
 ## [Principale](Main-it-IT)  
+[DisplayQuestPointer](Main-it-IT#DisplayQuestPointer)  
 [HideEntity](Main-it-IT#HideEntity)  
 [Hotkeys](Main-it-IT#Hotkeys)  
 [Info](Main-it-IT#Info)  

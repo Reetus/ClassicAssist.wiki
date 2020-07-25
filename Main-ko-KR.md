@@ -1,9 +1,34 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-07-24 오후 3:24:36  
-버전: 0.3.20.215  
+생성된 2020-07-25 오전 6:42:31  
+버전: 0.3.21.216  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
+### DisplayQuestPointer  
+  
+메서드 시그니처:  
+  
+**Void DisplayQuestPointer(Int32, Int32, Boolean)**  
+  
+#### 파라미터  
+* x: X 좌표.  
+* y: Y 좌표.  
+* enabled: Ture/False 값, 사용 방법에 대한 설명을 보세요. (옵션)  
+  
+설명:  
+  
+**Display quest arrow pointer to specified coordinates**  
+  
+예시:  
+  
+```python  
+# add pointer
+DisplayQuestPointer(1000, 1000, True)
+Pause(2000)
+# remove pointer
+DisplayQuestPointer(1000, 1000, False)  
+```  
+  
 ### HideEntity  
   
 메서드 시그니처:  
@@ -127,10 +152,7 @@ Pause(1000)
   
 메서드 시그니처:  
   
-**Boolean Playing(System.String)**  
-  
-#### 파라미터  
-* macroname: 매크로 이름.  
+**Boolean Playing()**  
   
 설명:  
   
@@ -146,7 +168,10 @@ if Playing():
   
 메서드 시그니처:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### 파라미터  
+* macroname: 매크로 이름.  
   
 설명:  
   

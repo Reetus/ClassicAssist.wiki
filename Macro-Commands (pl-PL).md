@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 24.07.2020 15:24:36  
-Wersja: 0.3.20.215  
+Utworzono na 25.07.2020 06:42:31  
+Wersja: 0.3.21.216  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -137,6 +137,7 @@ Aru (ŁCh)
 [YellowHits](Entity-pl-PL#YellowHits)  
 [Z](Entity-pl-PL#Z)  
 ## [Główne](Main-pl-PL)  
+[DisplayQuestPointer](Main-pl-PL#DisplayQuestPointer)  
 [HideEntity](Main-pl-PL#HideEntity)  
 [Hotkeys](Main-pl-PL#Hotkeys)  
 [Info](Main-pl-PL#Info)  
