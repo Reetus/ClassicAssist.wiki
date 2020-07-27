@@ -1,9 +1,59 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/07/2020 06:42:31  
-Versione: 0.3.21.216  
+Generato il 27/07/2020 23:52:50  
+Versione: 0.3.23.217  
 Tradotto da riin4  
   
 ## Movimento  
+### Pathfind  
+  
+Sintassi del comando:  
+  
+**Void Pathfind(System.Object)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+  
+Descrizione:  
+  
+**Requests client to pathfind to given coordinates / entity**  
+  
+Esempio:  
+  
+```python  
+#Pathfind to coordinates
+Pathfind(1438, 1630, 20)
+
+#Pathfind to entity
+SetEnemy(0x3c9)
+Pathfind('enemy')  
+```  
+  
+### Pathfind  
+  
+Sintassi del comando:  
+  
+**Void Pathfind(Int32, Int32, Int32)**  
+  
+#### Parametri  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* z: Z Coordinate.  
+  
+Descrizione:  
+  
+**Requests client to pathfind to given coordinates / entity**  
+  
+Esempio:  
+  
+```python  
+#Pathfind to coordinates
+Pathfind(1438, 1630, 20)
+
+#Pathfind to entity
+SetEnemy(0x3c9)
+Pathfind('enemy')  
+```  
+  
 ### Run  
   
 Sintassi del comando:  

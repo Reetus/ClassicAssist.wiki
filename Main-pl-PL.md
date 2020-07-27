@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.07.2020 06:42:31  
-Wersja: 0.3.21.216  
+Utworzono na 27.07.2020 23:52:50  
+Wersja: 0.3.23.217  
 Aru (ŁCh)  
   
 ## Główne  
@@ -152,10 +152,7 @@ Pause(1000)
   
 Sygnatura metody:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parametry  
-* macroname: Nazwa makra.  
+**Boolean Playing()**  
   
 Opis:  
   
@@ -171,7 +168,10 @@ if Playing():
   
 Sygnatura metody:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parametry  
+* macroname: Nazwa makra.  
   
 Opis:  
   

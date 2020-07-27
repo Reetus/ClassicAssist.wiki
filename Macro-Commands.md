@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 7/25/2020 6:42:31 AM  
-Version: 0.3.21.216  
+Generated on 7/27/2020 11:52:50 PM  
+Version: 0.3.23.217  
   
 ## [Abilities](Abilities)  
 [ClearAbility](Abilities#ClearAbility)  
@@ -177,6 +177,8 @@ Version: 0.3.21.216
 [WhisperMsg](Messages#WhisperMsg)  
 [YellMsg](Messages#YellMsg)  
 ## [Movement](Movement)  
+[Pathfind](Movement#Pathfind)  
+[Pathfind](Movement#Pathfind)  
 [Run](Movement#Run)  
 [SetForceWalk](Movement#SetForceWalk)  
 [ToggleForceWalk](Movement#ToggleForceWalk)  

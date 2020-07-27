@@ -1,9 +1,59 @@
 # Lista komend makr  
-Utworzono na 25.07.2020 06:42:31  
-Wersja: 0.3.21.216  
+Utworzono na 27.07.2020 23:52:50  
+Wersja: 0.3.23.217  
 Aru (ŁCh)  
   
 ## Poruszanie  
+### Pathfind  
+  
+Sygnatura metody:  
+  
+**Void Pathfind(Int32, Int32, Int32)**  
+  
+#### Parametry  
+* x: Koordynata X.  
+* y: Koordynata Y.  
+* z: Koordynata Z.  
+  
+Opis:  
+  
+**Requests client to pathfind to given coordinates / entity**  
+  
+Przykład:  
+  
+```python  
+#Pathfind to coordinates
+Pathfind(1438, 1630, 20)
+
+#Pathfind to entity
+SetEnemy(0x3c9)
+Pathfind('enemy')  
+```  
+  
+### Pathfind  
+  
+Sygnatura metody:  
+  
+**Void Pathfind(System.Object)**  
+  
+#### Parametry  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
+Opis:  
+  
+**Requests client to pathfind to given coordinates / entity**  
+  
+Przykład:  
+  
+```python  
+#Pathfind to coordinates
+Pathfind(1438, 1630, 20)
+
+#Pathfind to entity
+SetEnemy(0x3c9)
+Pathfind('enemy')  
+```  
+  
 ### Run  
   
 Sygnatura metody:  

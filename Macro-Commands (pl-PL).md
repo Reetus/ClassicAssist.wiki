@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.07.2020 06:42:31  
-Wersja: 0.3.21.216  
+Utworzono na 27.07.2020 23:52:50  
+Wersja: 0.3.23.217  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -182,19 +182,21 @@ Aru (ŁCh)
 [Replay](Macros-pl-PL#Replay)  
 [Stop](Macros-pl-PL#Stop)  
 [StopAll](Macros-pl-PL#StopAll)  
-## [Menu](Menu-pl-PL)  
-[CloseMenu](Menu-pl-PL#CloseMenu)  
-[InMenu](Menu-pl-PL#InMenu)  
-[MenuExists](Menu-pl-PL#MenuExists)  
-[ReplyMenu](Menu-pl-PL#ReplyMenu)  
-[WaitForMenu](Menu-pl-PL#WaitForMenu)  
 ## [Menu](Menus-pl-PL)  
 [CloseMenu](Menus-pl-PL#CloseMenu)  
 [InMenu](Menus-pl-PL#InMenu)  
 [MenuExists](Menus-pl-PL#MenuExists)  
 [ReplyMenu](Menus-pl-PL#ReplyMenu)  
 [WaitForMenu](Menus-pl-PL#WaitForMenu)  
+## [Menu](Menu-pl-PL)  
+[CloseMenu](Menu-pl-PL#CloseMenu)  
+[InMenu](Menu-pl-PL#InMenu)  
+[MenuExists](Menu-pl-PL#MenuExists)  
+[ReplyMenu](Menu-pl-PL#ReplyMenu)  
+[WaitForMenu](Menu-pl-PL#WaitForMenu)  
 ## [Poruszanie](Movement-pl-PL)  
+[Pathfind](Movement-pl-PL#Pathfind)  
+[Pathfind](Movement-pl-PL#Pathfind)  
 [Run](Movement-pl-PL#Run)  
 [SetForceWalk](Movement-pl-PL#SetForceWalk)  
 [ToggleForceWalk](Movement-pl-PL#ToggleForceWalk)  
