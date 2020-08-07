@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-08-06 오전 2:24:51  
-버전: 0.3.33.223  
+생성된 2020-08-07 오후 3:25:56  
+버전: 0.3.34.224  
 Translated by Mark Hunt & Andy H.  
   
 ## 주문  
@@ -8,11 +8,10 @@ Translated by Mark Hunt & Andy H.
   
 메서드 시그니처:  
   
-**Boolean Cast(System.String, System.Object)**  
+**Void Cast(System.String)**  
   
 #### 파라미터  
 * name: 스펠 이름.  
-* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
   
 설명:  
   
@@ -28,10 +27,11 @@ Cast("Recall", "runebook")
   
 메서드 시그니처:  
   
-**Void Cast(System.String)**  
+**Boolean Cast(System.String, System.Object)**  
   
 #### 파라미터  
 * name: 스펠 이름.  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
   
 설명:  
   

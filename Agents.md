@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/6/2020 2:24:50 AM  
-Version: 0.3.33.223  
+Generated on 8/7/2020 3:25:56 PM  
+Version: 0.3.34.224  
   
 ## Agents  
 ### Counter  
@@ -91,7 +91,7 @@ Description:
 Example:  
   
 ```python  
-Organize("Organizer-1")  
+Organizer("Organizer-1")  
 ```  
   
 ### Organizing  
@@ -127,6 +127,27 @@ Example:
   
 ```python  
 SetAutolootContainer("backpack")  
+```  
+  
+### SetOrganizerContainers  
+  
+Method Signature:  
+  
+**Void SetOrganizerContainers(System.String, System.Object, System.Object)**  
+  
+#### Parameters  
+* entryname: Agent entry name.  
+* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
+Description:  
+  
+**Set the source and destination for the specified Organizer name**  
+  
+Example:  
+  
+```python  
+SetOrganizerContainers("Organizer-1", "backpack", "bank")  
 ```  
   
 ### Undress  

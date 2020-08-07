@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-08-06 오전 2:24:51  
-버전: 0.3.33.223  
+생성된 2020-08-07 오후 3:25:56  
+버전: 0.3.34.224  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
@@ -92,7 +92,7 @@ if Dressing():
 예시:  
   
 ```python  
-Organize("Organizer-1")  
+Organizer("Organizer-1")  
 ```  
   
 ### Organizing  
@@ -128,6 +128,27 @@ if Organizing():
   
 ```python  
 SetAutolootContainer("backpack")  
+```  
+  
+### SetOrganizerContainers  
+  
+메서드 시그니처:  
+  
+**Void SetOrganizerContainers(System.String, System.Object, System.Object)**  
+  
+#### 파라미터  
+* entryname: 에이전트 항목 이름.  
+* sourcecontainer: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
+* destinationcontainer: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
+  
+설명:  
+  
+**Set the source and destination for the specified Organizer name**  
+  
+예시:  
+  
+```python  
+SetOrganizerContainers("Organizer-1", "backpack", "bank")  
 ```  
   
 ### Undress  

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 06/08/2020 02:24:50  
-Versione: 0.3.33.223  
+Generato il 07/08/2020 15:25:56  
+Versione: 0.3.34.224  
 Tradotto da riin4  
   
 ## Agenti  
@@ -128,6 +128,27 @@ Esempio:
   
 ```python  
 SetAutolootContainer("backpack")  
+```  
+  
+### SetOrganizerContainers  
+  
+Sintassi del comando:  
+  
+**Void SetOrganizerContainers(System.String, System.Object, System.Object)**  
+  
+#### Parametri  
+* entryname: Nome Agent.  
+* sourcecontainer: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+* destinationcontainer: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+  
+Descrizione:  
+  
+**Set the source and destination for the specified Organizer name**  
+  
+Esempio:  
+  
+```python  
+SetOrganizerContainers("Organizer-1", "backpack", "bank")  
 ```  
   
 ### Undress  

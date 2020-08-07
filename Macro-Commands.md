@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/6/2020 2:24:50 AM  
-Version: 0.3.33.223  
+Generated on 8/7/2020 3:25:56 PM  
+Version: 0.3.34.224  
   
 ## [Abilities](Abilities)  
 [ClearAbility](Abilities#ClearAbility)  
@@ -40,6 +40,7 @@ Version: 0.3.33.223
 [Organizer](Agents#Organizer)  
 [Organizing](Agents#Organizing)  
 [SetAutolootContainer](Agents#SetAutolootContainer)  
+[SetOrganizerContainers](Agents#SetOrganizerContainers)  
 [Undress](Agents#Undress)  
 ## [Aliases](Aliases)  
 [FindAlias](Aliases#FindAlias)  

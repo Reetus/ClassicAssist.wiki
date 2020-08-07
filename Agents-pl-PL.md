@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 06.08.2020 02:24:50  
-Wersja: 0.3.33.223  
+Utworzono na 07.08.2020 15:25:56  
+Wersja: 0.3.34.224  
 Aru (ŁCh)  
   
 ## Agenci  
@@ -128,6 +128,27 @@ Przykład:
   
 ```python  
 SetAutolootContainer("backpack")  
+```  
+  
+### SetOrganizerContainers  
+  
+Sygnatura metody:  
+  
+**Void SetOrganizerContainers(System.String, System.Object, System.Object)**  
+  
+#### Parametry  
+* entryname: Nazwa agenta.  
+* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+  
+Opis:  
+  
+**Set the source and destination for the specified Organizer name**  
+  
+Przykład:  
+  
+```python  
+SetOrganizerContainers("Organizer-1", "backpack", "bank")  
 ```  
   
 ### Undress  
