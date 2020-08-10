@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-08-08 오전 6:11:18  
-버전: 0.3.35.225  
+생성된 2020-08-10 오전 12:49:34  
+버전: 0.3.37.226  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -204,6 +204,7 @@ Translated by Mark Hunt & Andy H.
 [TimerExists](Timers-ko-KR#TimerExists)  
 [TimerMsg](Timers-ko-KR#TimerMsg)  
 ## [특수기](Abilities-ko-KR)  
+[ActiveAbility](Abilities-ko-KR#ActiveAbility)  
 [ClearAbility](Abilities-ko-KR#ClearAbility)  
 [Fly](Abilities-ko-KR#Fly)  
 [Flying](Abilities-ko-KR#Flying)  

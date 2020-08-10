@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-08-08 오전 6:11:18  
-버전: 0.3.35.225  
+생성된 2020-08-10 오전 12:49:34  
+버전: 0.3.37.226  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -152,7 +152,10 @@ Pause(1000)
   
 메서드 시그니처:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### 파라미터  
+* macroname: 매크로 이름.  
   
 설명:  
   
@@ -168,10 +171,7 @@ if Playing():
   
 메서드 시그니처:  
   
-**Boolean Playing(System.String)**  
-  
-#### 파라미터  
-* macroname: 매크로 이름.  
+**Boolean Playing()**  
   
 설명:  
   

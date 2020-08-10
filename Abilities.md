@@ -1,8 +1,25 @@
 # ClassicAssist Macro Commands  
-Generated on 8/8/2020 6:11:18 AM  
-Version: 0.3.35.225  
+Generated on 8/10/2020 12:49:34 AM  
+Version: 0.3.37.226  
   
 ## Abilities  
+### ActiveAbility  
+  
+Method Signature:  
+  
+**Boolean ActiveAbility()**  
+  
+Description:  
+  
+**Returns True if either the primary or secondary ability is set**  
+  
+Example:  
+  
+```python  
+if not ActiveAbility():
+ SetAbility("primary", "on")  
+```  
+  
 ### ClearAbility  
   
 Method Signature:  

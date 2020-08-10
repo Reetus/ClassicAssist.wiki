@@ -1,9 +1,26 @@
 # Lista komend makr  
-Utworzono na 08.08.2020 06:11:18  
-Wersja: 0.3.35.225  
+Utworzono na 10.08.2020 00:49:34  
+Wersja: 0.3.37.226  
 Aru (ŁCh)  
   
 ## Umiejętności...  
+### ActiveAbility  
+  
+Sygnatura metody:  
+  
+**Boolean ActiveAbility()**  
+  
+Opis:  
+  
+**Returns True if either the primary or secondary ability is set**  
+  
+Przykład:  
+  
+```python  
+if not ActiveAbility():
+ SetAbility("primary", "on")  
+```  
+  
 ### ClearAbility  
   
 Sygnatura metody:  

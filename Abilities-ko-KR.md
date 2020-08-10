@@ -1,9 +1,26 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-08-08 오전 6:11:18  
-버전: 0.3.35.225  
+생성된 2020-08-10 오전 12:49:34  
+버전: 0.3.37.226  
 Translated by Mark Hunt & Andy H.  
   
 ## 특수기  
+### ActiveAbility  
+  
+메서드 시그니처:  
+  
+**Boolean ActiveAbility()**  
+  
+설명:  
+  
+**Returns True if either the primary or secondary ability is set**  
+  
+예시:  
+  
+```python  
+if not ActiveAbility():
+ SetAbility("primary", "on")  
+```  
+  
 ### ClearAbility  
   
 메서드 시그니처:  
