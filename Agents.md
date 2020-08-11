@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/10/2020 11:41:22 PM  
-Version: 0.3.37.227  
+Generated on 8/11/2020 12:15:28 AM  
+Version: 0.3.38.228  
   
 ## Agents  
 ### Counter  
