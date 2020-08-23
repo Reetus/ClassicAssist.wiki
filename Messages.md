@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/14/2020 4:49:02 PM  
-Version: 0.3.41.230  
+Generated on 8/23/2020 2:36:39 AM  
+Version: 0.3.50.231  
   
 ## Messages  
 ### AllyMsg  
@@ -74,6 +74,29 @@ Example:
   
 ```python  
 EmoteMsg("hi")  
+```  
+  
+### GetText  
+  
+Method Signature:  
+  
+**System.ValueTuple`2[System.Boolean,System.String] GetText(System.String, Int32)**  
+  
+#### Parameters  
+* prompt: String value - See description for usage.  
+* timeout: Timeout specified in milliseconds. (Optional)  
+  
+Description:  
+  
+**Sends an internal prompt request and returns the text entered**  
+  
+Example:  
+  
+```python  
+res, name = GetText("Name?", 10000)
+
+if res:
+ Rename(0xc1b, name)  
 ```  
   
 ### GuildMsg  

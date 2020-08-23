@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 14.08.2020 16:49:02  
-Wersja: 0.3.41.230  
+Utworzono na 23.08.2020 02:36:40  
+Wersja: 0.3.50.231  
 Aru (ŁCh)  
   
 ## Poruszanie  
@@ -8,10 +8,12 @@ Aru (ŁCh)
   
 Sygnatura metody:  
   
-**Void Pathfind(System.Object)**  
+**Void Pathfind(Int32, Int32, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* x: Koordynata X.  
+* y: Koordynata Y.  
+* z: Koordynata Z.  
   
 Opis:  
   
@@ -32,12 +34,10 @@ Pathfind('enemy')
   
 Sygnatura metody:  
   
-**Void Pathfind(Int32, Int32, Int32)**  
+**Void Pathfind(System.Object)**  
   
 #### Parametry  
-* x: Koordynata X.  
-* y: Koordynata Y.  
-* z: Koordynata Z.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Opis:  
   

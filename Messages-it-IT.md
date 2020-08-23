@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 14/08/2020 16:49:02  
-Versione: 0.3.41.230  
+Generato il 23/08/2020 02:36:40  
+Versione: 0.3.50.231  
 Tradotto da riin4  
   
 ## Messaggi  
@@ -75,6 +75,29 @@ Esempio:
   
 ```python  
 EmoteMsg("hi")  
+```  
+  
+### GetText  
+  
+Sintassi del comando:  
+  
+**System.ValueTuple`2[System.Boolean,System.String] GetText(System.String, Int32)**  
+  
+#### Parametri  
+* prompt: Valore stringa: vedere la descrizione per l'utilizzo.  
+* timeout: Timeout specificato in millisecondi. (Opzionale)  
+  
+Descrizione:  
+  
+**Sends an internal prompt request and returns the text entered**  
+  
+Esempio:  
+  
+```python  
+res, name = GetText("Name?", 10000)
+
+if res:
+ Rename(0xc1b, name)  
 ```  
   
 ### GuildMsg  

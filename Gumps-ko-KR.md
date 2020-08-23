@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-08-14 오후 4:49:02  
-버전: 0.3.41.230  
+생성된 2020-08-23 오전 2:36:40  
+버전: 0.3.50.231  
 Translated by Mark Hunt & Andy H.  
   
 ## 검프  
@@ -76,6 +76,30 @@ if GumpExists(0xff):
   
 ```python  
 if InGump(0xf00f, "lethal darts"):  
+```  
+  
+### MessagePrompt  
+  
+메서드 시그니처:  
+  
+**System.ValueTuple`2[System.Boolean,System.String] MessagePrompt(System.String, System.String, Boolean)**  
+  
+#### 파라미터  
+* message: 문자열 값 - 사용 방법에 대한 설명을 보세요.  
+* initialtext: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
+* closable: Ture/False 값, 사용 방법에 대한 설명을 보세요. (옵션)  
+  
+설명:  
+  
+**Displays an ingame gump prompting for a message**  
+  
+예시:  
+  
+```python  
+res, name = MessagePrompt("Enter Name?", "Whiskers")
+
+if res:
+ Rename(0xc1b, name)  
 ```  
   
 ### OpenGuildGump  

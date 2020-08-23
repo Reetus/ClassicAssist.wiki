@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-08-14 오후 4:49:02  
-버전: 0.3.41.230  
+생성된 2020-08-23 오전 2:36:40  
+버전: 0.3.50.231  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -8,6 +8,7 @@ Translated by Mark Hunt & Andy H.
 [ConfirmPrompt](Gumps-ko-KR#ConfirmPrompt)  
 [GumpExists](Gumps-ko-KR#GumpExists)  
 [InGump](Gumps-ko-KR#InGump)  
+[MessagePrompt](Gumps-ko-KR#MessagePrompt)  
 [OpenGuildGump](Gumps-ko-KR#OpenGuildGump)  
 [OpenQuestsGump](Gumps-ko-KR#OpenQuestsGump)  
 [OpenVirtueGump](Gumps-ko-KR#OpenVirtueGump)  
@@ -100,6 +101,7 @@ Translated by Mark Hunt & Andy H.
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  
 [ChatMsg](Messages-ko-KR#ChatMsg)  
 [EmoteMsg](Messages-ko-KR#EmoteMsg)  
+[GetText](Messages-ko-KR#GetText)  
 [GuildMsg](Messages-ko-KR#GuildMsg)  
 [HeadMsg](Messages-ko-KR#HeadMsg)  
 [Msg](Messages-ko-KR#Msg)  

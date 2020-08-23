@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 14.08.2020 16:49:02  
-Wersja: 0.3.41.230  
+Utworzono na 23.08.2020 02:36:40  
+Wersja: 0.3.50.231  
 Aru (ŁCh)  
   
 ## Gumps  
@@ -76,6 +76,30 @@ Przykład:
   
 ```python  
 if InGump(0xf00f, "lethal darts"):  
+```  
+  
+### MessagePrompt  
+  
+Sygnatura metody:  
+  
+**System.ValueTuple`2[System.Boolean,System.String] MessagePrompt(System.String, System.String, Boolean)**  
+  
+#### Parametry  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* initialtext: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* closable: Wartość True/False - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+  
+Opis:  
+  
+**Displays an ingame gump prompting for a message**  
+  
+Przykład:  
+  
+```python  
+res, name = MessagePrompt("Enter Name?", "Whiskers")
+
+if res:
+ Rename(0xc1b, name)  
 ```  
   
 ### OpenGuildGump  

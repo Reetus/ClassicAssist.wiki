@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/14/2020 4:49:02 PM  
-Version: 0.3.41.230  
+Generated on 8/23/2020 2:36:39 AM  
+Version: 0.3.50.231  
   
 ## Gumps  
 ### CloseGump  
@@ -75,6 +75,30 @@ Example:
   
 ```python  
 if InGump(0xf00f, "lethal darts"):  
+```  
+  
+### MessagePrompt  
+  
+Method Signature:  
+  
+**System.ValueTuple`2[System.Boolean,System.String] MessagePrompt(System.String, System.String, Boolean)**  
+  
+#### Parameters  
+* message: String value - See description for usage.  
+* initialtext: String value - See description for usage. (Optional)  
+* closable: True/False value, see description for usage. (Optional)  
+  
+Description:  
+  
+**Displays an ingame gump prompting for a message**  
+  
+Example:  
+  
+```python  
+res, name = MessagePrompt("Enter Name?", "Whiskers")
+
+if res:
+ Rename(0xc1b, name)  
 ```  
   
 ### OpenGuildGump  

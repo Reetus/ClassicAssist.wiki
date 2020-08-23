@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 14/08/2020 16:49:02  
-Versione: 0.3.41.230  
+Generato il 23/08/2020 02:36:40  
+Versione: 0.3.50.231  
 Tradotto da riin4  
   
 ## Gumps  
@@ -76,6 +76,30 @@ Esempio:
   
 ```python  
 if InGump(0xf00f, "lethal darts"):  
+```  
+  
+### MessagePrompt  
+  
+Sintassi del comando:  
+  
+**System.ValueTuple`2[System.Boolean,System.String] MessagePrompt(System.String, System.String, Boolean)**  
+  
+#### Parametri  
+* message: Valore stringa: vedere la descrizione per l'utilizzo.  
+* initialtext: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
+* closable: Valore True/False, vedere la descrizione per l'uso. (Opzionale)  
+  
+Descrizione:  
+  
+**Displays an ingame gump prompting for a message**  
+  
+Esempio:  
+  
+```python  
+res, name = MessagePrompt("Enter Name?", "Whiskers")
+
+if res:
+ Rename(0xc1b, name)  
 ```  
   
 ### OpenGuildGump  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/14/2020 4:49:02 PM  
-Version: 0.3.41.230  
+Generated on 8/23/2020 2:36:39 AM  
+Version: 0.3.50.231  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -120,6 +120,7 @@ Version: 0.3.41.230
 [ConfirmPrompt](Gumps#ConfirmPrompt)  
 [GumpExists](Gumps#GumpExists)  
 [InGump](Gumps#InGump)  
+[MessagePrompt](Gumps#MessagePrompt)  
 [OpenGuildGump](Gumps#OpenGuildGump)  
 [OpenQuestsGump](Gumps#OpenQuestsGump)  
 [OpenVirtueGump](Gumps#OpenVirtueGump)  
@@ -170,6 +171,7 @@ Version: 0.3.41.230
 [CancelPrompt](Messages#CancelPrompt)  
 [ChatMsg](Messages#ChatMsg)  
 [EmoteMsg](Messages#EmoteMsg)  
+[GetText](Messages#GetText)  
 [GuildMsg](Messages#GuildMsg)  
 [HeadMsg](Messages#HeadMsg)  
 [Msg](Messages#Msg)  

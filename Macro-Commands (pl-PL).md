@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 14.08.2020 16:49:02  
-Wersja: 0.3.41.230  
+Utworzono na 23.08.2020 02:36:40  
+Wersja: 0.3.50.231  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -157,6 +157,7 @@ Aru (ŁCh)
 [ConfirmPrompt](Gumps-pl-PL#ConfirmPrompt)  
 [GumpExists](Gumps-pl-PL#GumpExists)  
 [InGump](Gumps-pl-PL#InGump)  
+[MessagePrompt](Gumps-pl-PL#MessagePrompt)  
 [OpenGuildGump](Gumps-pl-PL#OpenGuildGump)  
 [OpenQuestsGump](Gumps-pl-PL#OpenQuestsGump)  
 [OpenVirtueGump](Gumps-pl-PL#OpenVirtueGump)  
@@ -222,6 +223,7 @@ Aru (ŁCh)
 [CancelPrompt](Messages-pl-PL#CancelPrompt)  
 [ChatMsg](Messages-pl-PL#ChatMsg)  
 [EmoteMsg](Messages-pl-PL#EmoteMsg)  
+[GetText](Messages-pl-PL#GetText)  
 [GuildMsg](Messages-pl-PL#GuildMsg)  
 [HeadMsg](Messages-pl-PL#HeadMsg)  
 [Msg](Messages-pl-PL#Msg)  

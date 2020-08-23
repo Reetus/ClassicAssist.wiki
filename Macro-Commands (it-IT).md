@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 14/08/2020 16:49:02  
-Versione: 0.3.41.230  
+Generato il 23/08/2020 02:36:39  
+Versione: 0.3.50.231  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -121,6 +121,7 @@ Tradotto da riin4
 [ConfirmPrompt](Gumps-it-IT#ConfirmPrompt)  
 [GumpExists](Gumps-it-IT#GumpExists)  
 [InGump](Gumps-it-IT#InGump)  
+[MessagePrompt](Gumps-it-IT#MessagePrompt)  
 [OpenGuildGump](Gumps-it-IT#OpenGuildGump)  
 [OpenQuestsGump](Gumps-it-IT#OpenQuestsGump)  
 [OpenVirtueGump](Gumps-it-IT#OpenVirtueGump)  
@@ -139,23 +140,24 @@ Tradotto da riin4
 [ListExists](Lists-it-IT#ListExists)  
 [PushList](Lists-it-IT#PushList)  
 [RemoveList](Lists-it-IT#RemoveList)  
-## [Menu](Menus-it-IT)  
-[CloseMenu](Menus-it-IT#CloseMenu)  
-[InMenu](Menus-it-IT#InMenu)  
-[MenuExists](Menus-it-IT#MenuExists)  
-[ReplyMenu](Menus-it-IT#ReplyMenu)  
-[WaitForMenu](Menus-it-IT#WaitForMenu)  
 ## [Menu](Menu-it-IT)  
 [CloseMenu](Menu-it-IT#CloseMenu)  
 [InMenu](Menu-it-IT#InMenu)  
 [MenuExists](Menu-it-IT#MenuExists)  
 [ReplyMenu](Menu-it-IT#ReplyMenu)  
 [WaitForMenu](Menu-it-IT#WaitForMenu)  
+## [Menu](Menus-it-IT)  
+[CloseMenu](Menus-it-IT#CloseMenu)  
+[InMenu](Menus-it-IT#InMenu)  
+[MenuExists](Menus-it-IT#MenuExists)  
+[ReplyMenu](Menus-it-IT#ReplyMenu)  
+[WaitForMenu](Menus-it-IT#WaitForMenu)  
 ## [Messaggi](Messages-it-IT)  
 [AllyMsg](Messages-it-IT#AllyMsg)  
 [CancelPrompt](Messages-it-IT#CancelPrompt)  
 [ChatMsg](Messages-it-IT#ChatMsg)  
 [EmoteMsg](Messages-it-IT#EmoteMsg)  
+[GetText](Messages-it-IT#GetText)  
 [GuildMsg](Messages-it-IT#GuildMsg)  
 [HeadMsg](Messages-it-IT#HeadMsg)  
 [Msg](Messages-it-IT#Msg)  

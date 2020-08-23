@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 14.08.2020 16:49:02  
-Wersja: 0.3.41.230  
+Utworzono na 23.08.2020 02:36:40  
+Wersja: 0.3.50.231  
 Aru (ŁCh)  
   
 ## Wiadomość  
@@ -75,6 +75,29 @@ Przykład:
   
 ```python  
 EmoteMsg("hi")  
+```  
+  
+### GetText  
+  
+Sygnatura metody:  
+  
+**System.ValueTuple`2[System.Boolean,System.String] GetText(System.String, Int32)**  
+  
+#### Parametry  
+* prompt: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* timeout: Timeout w milisekundach. (Opcjonalny)  
+  
+Opis:  
+  
+**Sends an internal prompt request and returns the text entered**  
+  
+Przykład:  
+  
+```python  
+res, name = GetText("Name?", 10000)
+
+if res:
+ Rename(0xc1b, name)  
 ```  
   
 ### GuildMsg  
