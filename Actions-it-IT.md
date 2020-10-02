@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 23/08/2020 22:06:04  
-Versione: 0.3.50.232  
+Generato il 02/10/2020 07:38:27  
+Versione: 0.3.90.233  
 Tradotto da riin4  
   
 ## Azioni  
@@ -373,7 +373,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Uses specified item and targets target in one action. Requires server support (OSI / ServUO)**  
+**Usa un oggetto specifico e Targetta un target, tutto insieme. Richiede che sia supportato dal server (OSI / ServUO)**  
   
 Esempio:  
   

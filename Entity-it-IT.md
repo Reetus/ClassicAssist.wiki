@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 23/08/2020 22:06:04  
-Versione: 0.3.50.232  
+Generato il 02/10/2020 07:38:27  
+Versione: 0.3.90.233  
 Tradotto da riin4  
   
 ## Elemento  
@@ -53,8 +53,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Setup an automated reply to the incoming dye color gump, allowing you to define dye tubs color.
-That command should be added prior to the action that opens the color pick gump.**  
+**Imposta una risposta automati al gump delle tite di Colori, permettendo di definire un colore specifico. Il comando va' inserito prima dell'azione che opre il gump dei colori.**  
   
 Esempio:  
   
@@ -1145,7 +1144,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Uses object in the specified layer, optional parameter for mobile**  
+**Usa un oggetto che è in un Layer specifico. Parametri opzionali per Mobili**  
   
 Esempio:  
   

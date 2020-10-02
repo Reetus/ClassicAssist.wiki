@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 23/08/2020 22:06:04  
-Versione: 0.3.50.232  
+Generato il 02/10/2020 07:38:27  
+Versione: 0.3.90.233  
 Tradotto da riin4  
   
 ## Abilità  
@@ -12,7 +12,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns True if either the primary or secondary ability is set**  
+**Risulta True se una delle Abilità (primaria o secondaria) è abilitata**  
   
 Esempio:  
   
