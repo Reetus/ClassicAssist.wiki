@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 03/11/2020 06:04:40  
-Versione: 0.3.122.237  
+Generato il 05/11/2020 10:41:44  
+Versione: 0.3.124.238  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -65,6 +65,7 @@ Tradotto da riin4
 [Dex](Entity-it-IT#Dex)  
 [DiffHits](Entity-it-IT#DiffHits)  
 [DiffWeight](Entity-it-IT#DiffWeight)  
+[Direction](Entity-it-IT#Direction)  
 [DirectionTo](Entity-it-IT#DirectionTo)  
 [Distance](Entity-it-IT#Distance)  
 [Enemy](Entity-it-IT#Enemy)  

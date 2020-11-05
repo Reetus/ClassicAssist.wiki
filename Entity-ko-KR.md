@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-11-03 오전 6:04:40  
-버전: 0.3.122.237  
+생성된 2020-11-05 오전 10:41:44  
+버전: 0.3.124.238  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -250,6 +250,25 @@ if DiffHits("self") > 50:
   
 ```python  
 if DiffWeight() > 50:  
+```  
+  
+### Direction  
+  
+메서드 시그니처:  
+  
+**System.String Direction(System.Object)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
+  
+설명:  
+  
+**Returns the Direction the given alias/serial is facing**  
+  
+예시:  
+  
+```python  
+if Direction('enemy') == 'West':  
 ```  
   
 ### DirectionTo  

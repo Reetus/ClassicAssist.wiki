@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/3/2020 6:04:39 AM  
-Version: 0.3.122.237  
+Generated on 11/5/2020 10:41:44 AM  
+Version: 0.3.124.238  
   
 ## Spells  
 ### Cast  

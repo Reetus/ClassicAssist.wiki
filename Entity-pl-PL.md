@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 03.11.2020 06:04:40  
-Wersja: 0.3.122.237  
+Utworzono na 05.11.2020 10:41:44  
+Wersja: 0.3.124.238  
 Aru (ŁCh)  
   
 ## Entity  
@@ -250,6 +250,25 @@ Przykład:
   
 ```python  
 if DiffWeight() > 50:  
+```  
+  
+### Direction  
+  
+Sygnatura metody:  
+  
+**System.String Direction(System.Object)**  
+  
+#### Parametry  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+  
+Opis:  
+  
+**Returns the Direction the given alias/serial is facing**  
+  
+Przykład:  
+  
+```python  
+if Direction('enemy') == 'West':  
 ```  
   
 ### DirectionTo  

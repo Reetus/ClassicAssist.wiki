@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-11-03 오전 6:04:40  
-버전: 0.3.122.237  
+생성된 2020-11-05 오전 10:41:44  
+버전: 0.3.124.238  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -28,6 +28,7 @@ Translated by Mark Hunt & Andy H.
 [Dex](Entity-ko-KR#Dex)  
 [DiffHits](Entity-ko-KR#DiffHits)  
 [DiffWeight](Entity-ko-KR#DiffWeight)  
+[Direction](Entity-ko-KR#Direction)  
 [DirectionTo](Entity-ko-KR#DirectionTo)  
 [Distance](Entity-ko-KR#Distance)  
 [Enemy](Entity-ko-KR#Enemy)  

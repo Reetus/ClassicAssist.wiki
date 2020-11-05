@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 03/11/2020 06:04:40  
-Versione: 0.3.122.237  
+Generato il 05/11/2020 10:41:44  
+Versione: 0.3.124.238  
 Tradotto da riin4  
   
 ## Elemento  
@@ -249,6 +249,25 @@ Esempio:
   
 ```python  
 if DiffWeight() > 50:  
+```  
+  
+### Direction  
+  
+Sintassi del comando:  
+  
+**System.String Direction(System.Object)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+  
+Descrizione:  
+  
+**Returns the Direction the given alias/serial is facing**  
+  
+Esempio:  
+  
+```python  
+if Direction('enemy') == 'West':  
 ```  
   
 ### DirectionTo  

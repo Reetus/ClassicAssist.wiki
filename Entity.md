@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/3/2020 6:04:39 AM  
-Version: 0.3.122.237  
+Generated on 11/5/2020 10:41:44 AM  
+Version: 0.3.124.238  
   
 ## Entity  
 ### AddFriend  
@@ -249,6 +249,25 @@ Example:
   
 ```python  
 if DiffWeight() > 50:  
+```  
+  
+### Direction  
+  
+Method Signature:  
+  
+**System.String Direction(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
+Description:  
+  
+**Returns the Direction the given alias/serial is facing**  
+  
+Example:  
+  
+```python  
+if Direction('enemy') == 'West':  
 ```  
   
 ### DirectionTo  
