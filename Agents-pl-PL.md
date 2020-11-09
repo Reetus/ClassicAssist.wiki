@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 05.11.2020 10:41:44  
-Wersja: 0.3.124.238  
+Utworzono na 09.11.2020 23:44:05  
+Wersja: 0.3.128.239  
 Aru (ŁCh)  
   
 ## Agenci  
