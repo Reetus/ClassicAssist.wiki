@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 09/11/2020 23:44:05  
-Versione: 0.3.128.239  
+Generato il 10/11/2020 09:38:20  
+Versione: 0.3.129.240  
 Tradotto da riin4  
   
 ## Timers  
