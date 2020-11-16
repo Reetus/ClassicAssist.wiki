@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/10/2020 9:38:20 AM  
-Version: 0.3.129.240  
+Generated on 11/16/2020 3:42:03 AM  
+Version: 0.3.135.242  
   
 ## Entity  
 ### AddFriend  
@@ -385,13 +385,14 @@ FindObject("weapon", -1, "backpack")
   
 Method Signature:  
   
-**Boolean FindType(Int32, Int32, System.Object, Int32)**  
+**Boolean FindType(Int32, Int32, System.Object, Int32, Int32)**  
   
 #### Parameters  
 * graphic: ItemID / Graphic such as  0x3db.  
 * range: Range, ie 10. (Optional)  
 * findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
 * hue: Item Hue or -1 for any. (Optional)  
+* minimumstackamount: Integer representing an amount, ie 10. (Optional)  
   
 Description:  
   

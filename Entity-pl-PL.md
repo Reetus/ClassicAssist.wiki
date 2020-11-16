@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 10.11.2020 09:38:20  
-Wersja: 0.3.129.240  
+Utworzono na 16.11.2020 03:42:03  
+Wersja: 0.3.135.242  
 Aru (ŁCh)  
   
 ## Entity  
@@ -386,13 +386,14 @@ FindObject("weapon", -1, "backpack")
   
 Sygnatura metody:  
   
-**Boolean FindType(Int32, Int32, System.Object, Int32)**  
+**Boolean FindType(Int32, Int32, System.Object, Int32, Int32)**  
   
 #### Parametry  
 * graphic: ItemId/Grafika np. 0x3db.  
 * range: Odległość, np. 10. (Opcjonalny)  
 * findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
+* minimumstackamount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
   
 Opis:  
   

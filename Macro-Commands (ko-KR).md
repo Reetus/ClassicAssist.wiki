@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-11-10 오전 9:38:20  
-버전: 0.3.129.240  
+생성된 2020-11-16 오전 3:42:03  
+버전: 0.3.135.242  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -133,6 +133,7 @@ Translated by Mark Hunt & Andy H.
 [InList](Lists-ko-KR#InList)  
 [List](Lists-ko-KR#List)  
 [ListExists](Lists-ko-KR#ListExists)  
+[PopList](Lists-ko-KR#PopList)  
 [PushList](Lists-ko-KR#PushList)  
 [RemoveList](Lists-ko-KR#RemoveList)  
 ## [별명](Aliases-ko-KR)  

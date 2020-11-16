@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 10.11.2020 09:38:20  
-Wersja: 0.3.129.240  
+Utworzono na 16.11.2020 03:42:03  
+Wersja: 0.3.135.242  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -178,6 +178,7 @@ Aru (ŁCh)
 [InList](Lists-pl-PL#InList)  
 [List](Lists-pl-PL#List)  
 [ListExists](Lists-pl-PL#ListExists)  
+[PopList](Lists-pl-PL#PopList)  
 [PushList](Lists-pl-PL#PushList)  
 [RemoveList](Lists-pl-PL#RemoveList)  
 ## [Makra](Macros-pl-PL)  

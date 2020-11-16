@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/10/2020 9:38:20 AM  
-Version: 0.3.129.240  
+Generated on 11/16/2020 3:42:03 AM  
+Version: 0.3.135.242  
   
 ## Lists  
 ### ClearList  
@@ -116,6 +116,38 @@ Example:
   
 ```python  
 if ListExists("list"):  
+```  
+  
+### PopList  
+  
+Method Signature:  
+  
+**Int32 PopList(System.String, System.String)**  
+  
+#### Parameters  
+* listname: List name.  
+* elementvalue: Element value to remove from list, or 'front' to remove the first item, or 'back' to remove last entry, default 'back'. (Optional)  
+  
+Description:  
+  
+**Remove elements from a list, returns the number of elements removed**  
+  
+Example:  
+  
+```python  
+CreateList("hippies")
+PushList("hippies", 1)
+PushList("hippies", 2)
+PushList("hippies", 3)
+
+PopList("hippies", "front") # Removes 1
+PopList("hippies", "back") # Removes 3
+PopList("hippies", "2") # Removes any 2's that exist in the list
+
+
+for x in GetList("hippies"):
+ print x # Never reached because list is empty
+  
 ```  
   
 ### PushList  

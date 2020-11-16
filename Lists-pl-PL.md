@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 10.11.2020 09:38:20  
-Wersja: 0.3.129.240  
+Utworzono na 16.11.2020 03:42:03  
+Wersja: 0.3.135.242  
 Aru (ŁCh)  
   
 ## Listy  
@@ -117,6 +117,38 @@ Przykład:
   
 ```python  
 if ListExists("list"):  
+```  
+  
+### PopList  
+  
+Sygnatura metody:  
+  
+**Int32 PopList(System.String, System.String)**  
+  
+#### Parametry  
+* listname: Nazwa listy.  
+* elementvalue: Element value to remove from list, or 'front' to remove the first item, or 'back' to remove last entry, default 'back'. (Opcjonalny)  
+  
+Opis:  
+  
+**Remove elements from a list, returns the number of elements removed**  
+  
+Przykład:  
+  
+```python  
+CreateList("hippies")
+PushList("hippies", 1)
+PushList("hippies", 2)
+PushList("hippies", 3)
+
+PopList("hippies", "front") # Removes 1
+PopList("hippies", "back") # Removes 3
+PopList("hippies", "2") # Removes any 2's that exist in the list
+
+
+for x in GetList("hippies"):
+ print x # Never reached because list is empty
+  
 ```  
   
 ### PushList  

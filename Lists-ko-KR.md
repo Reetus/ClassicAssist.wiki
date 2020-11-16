@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-11-10 오전 9:38:20  
-버전: 0.3.129.240  
+생성된 2020-11-16 오전 3:42:04  
+버전: 0.3.135.242  
 Translated by Mark Hunt & Andy H.  
   
 ## 목록  
@@ -117,6 +117,38 @@ if List("list") < 5:
   
 ```python  
 if ListExists("list"):  
+```  
+  
+### PopList  
+  
+메서드 시그니처:  
+  
+**Int32 PopList(System.String, System.String)**  
+  
+#### 파라미터  
+* listname: 리스트 이름.  
+* elementvalue: Element value to remove from list, or 'front' to remove the first item, or 'back' to remove last entry, default 'back'. (옵션)  
+  
+설명:  
+  
+**Remove elements from a list, returns the number of elements removed**  
+  
+예시:  
+  
+```python  
+CreateList("hippies")
+PushList("hippies", 1)
+PushList("hippies", 2)
+PushList("hippies", 3)
+
+PopList("hippies", "front") # Removes 1
+PopList("hippies", "back") # Removes 3
+PopList("hippies", "2") # Removes any 2's that exist in the list
+
+
+for x in GetList("hippies"):
+ print x # Never reached because list is empty
+  
 ```  
   
 ### PushList  

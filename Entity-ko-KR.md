@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-11-10 오전 9:38:20  
-버전: 0.3.129.240  
+생성된 2020-11-16 오전 3:42:03  
+버전: 0.3.135.242  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -386,13 +386,14 @@ FindObject("weapon", -1, "backpack")
   
 메서드 시그니처:  
   
-**Boolean FindType(Int32, Int32, System.Object, Int32)**  
+**Boolean FindType(Int32, Int32, System.Object, Int32, Int32)**  
   
 #### 파라미터  
 * graphic: 아이템ID/그래픽 예시) 0x3db .  
 * range: 거리 예시) 10. (옵션)  
 * findlocation: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
 * hue: 아이탬 색조 또는 모든 값에 -1. (옵션)  
+* minimumstackamount: 수량을 나타내는 정수, 예) 10. (옵션)  
   
 설명:  
   
