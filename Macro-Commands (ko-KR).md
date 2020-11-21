@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-11-21 오전 9:58:41  
-버전: 0.3.140.245  
+생성된 2020-11-21 오후 5:20:01  
+버전: 0.3.140.246  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -179,6 +179,7 @@ Translated by Mark Hunt & Andy H.
 ## [주문](Spells-ko-KR)  
 [Cast](Spells-ko-KR#Cast)  
 [Cast](Spells-ko-KR#Cast)  
+[InterruptSpell](Spells-ko-KR#InterruptSpell)  
 ## [타겟](Target-ko-KR)  
 [CancelTarget](Target-ko-KR#CancelTarget)  
 [ClearTargetQueue](Target-ko-KR#ClearTargetQueue)  

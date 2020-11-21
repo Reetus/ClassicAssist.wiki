@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/21/2020 9:58:40 AM  
-Version: 0.3.140.245  
+Generated on 11/21/2020 5:20:01 PM  
+Version: 0.3.140.246  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -204,6 +204,7 @@ Version: 0.3.140.245
 ## [Spells](Spells)  
 [Cast](Spells#Cast)  
 [Cast](Spells#Cast)  
+[InterruptSpell](Spells#InterruptSpell)  
 ## [Target](Target)  
 [CancelTarget](Target#CancelTarget)  
 [ClearTargetQueue](Target#ClearTargetQueue)  

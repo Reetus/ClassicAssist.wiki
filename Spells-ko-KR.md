@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2020-11-21 오전 9:58:41  
-버전: 0.3.140.245  
+생성된 2020-11-21 오후 5:20:01  
+버전: 0.3.140.246  
 Translated by Mark Hunt & Andy H.  
   
 ## 주문  
@@ -41,6 +41,22 @@ Cast("Recall", "runebook")
   
 ```python  
 Cast("Recall", "runebook")  
+```  
+  
+### InterruptSpell  
+  
+메서드 시그니처:  
+  
+**Void InterruptSpell()**  
+  
+설명:  
+  
+**Attempts to interrupt spell by lifting an item briefly.**  
+  
+예시:  
+  
+```python  
+InterruptSpell()  
 ```  
   
 

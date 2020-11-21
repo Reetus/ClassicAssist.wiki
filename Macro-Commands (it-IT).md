@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/11/2020 09:58:40  
-Versione: 0.3.140.245  
+Generato il 21/11/2020 17:20:01  
+Versione: 0.3.140.246  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -210,6 +210,7 @@ Tradotto da riin4
 ## [Spells](Spells-it-IT)  
 [Cast](Spells-it-IT#Cast)  
 [Cast](Spells-it-IT#Cast)  
+[InterruptSpell](Spells-it-IT#InterruptSpell)  
 ## [Target](Target-it-IT)  
 [CancelTarget](Target-it-IT#CancelTarget)  
 [ClearTargetQueue](Target-it-IT#ClearTargetQueue)  

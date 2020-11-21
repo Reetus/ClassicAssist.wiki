@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.11.2020 09:58:40  
-Wersja: 0.3.140.245  
+Utworzono na 21.11.2020 17:20:01  
+Wersja: 0.3.140.246  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -68,6 +68,7 @@ Aru (ŁCh)
 ## [Czary](Spells-pl-PL)  
 [Cast](Spells-pl-PL#Cast)  
 [Cast](Spells-pl-PL#Cast)  
+[InterruptSpell](Spells-pl-PL#InterruptSpell)  
 ## [Dziennik](Journal-pl-PL)  
 [ClearJournal](Journal-pl-PL#ClearJournal)  
 [InJournal](Journal-pl-PL#InJournal)  

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.11.2020 09:58:40  
-Wersja: 0.3.140.245  
+Utworzono na 21.11.2020 17:20:01  
+Wersja: 0.3.140.246  
 Aru (ŁCh)  
   
 ## Czary  
@@ -41,6 +41,22 @@ Przykład:
   
 ```python  
 Cast("Recall", "runebook")  
+```  
+  
+### InterruptSpell  
+  
+Sygnatura metody:  
+  
+**Void InterruptSpell()**  
+  
+Opis:  
+  
+**Attempts to interrupt spell by lifting an item briefly.**  
+  
+Przykład:  
+  
+```python  
+InterruptSpell()  
 ```  
   
 
