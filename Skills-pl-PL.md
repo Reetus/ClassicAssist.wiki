@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 19.12.2020 22:29:03  
-Wersja: 0.3.168.251  
+Utworzono na 02.01.2021 13:26:01  
+Wersja: 0.3.182.252  
 Aru (ŁCh)  
   
 ## Skille  
