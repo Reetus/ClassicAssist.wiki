@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 02.01.2021 13:26:01  
-Wersja: 0.3.182.252  
+Utworzono na 04.01.2021 10:06:36  
+Wersja: 0.3.184.253  
 Aru (ŁCh)  
   
 ## Entity  
