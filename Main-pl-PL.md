@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 12.01.2021 04:15:06  
-Wersja: 0.3.192.257  
+Utworzono na 12.01.2021 04:20:39  
+Wersja: 0.3.192.258  
 Aru (ŁCh)  
   
 ## Główne  
@@ -252,7 +252,14 @@ Opis:
 Przykład:  
   
 ```python  
-Snapshot()  
+# Just the game client area, no delay, default filename
+Snapshot()
+
+# Fullscreen snapshot, 3 second delay, default filename
+Snapshot(3000, True)
+
+# Client area snapshot, no delay, custom filename
+Snapshot(0, False, "screenshot.png")  
 ```  
   
 ### SysMessage  

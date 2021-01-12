@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-01-12 오전 4:15:06  
-버전: 0.3.192.257  
+생성된 2021-01-12 오전 4:20:39  
+버전: 0.3.192.258  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -252,7 +252,14 @@ SetQuietMode(True)
 예시:  
   
 ```python  
-Snapshot()  
+# Just the game client area, no delay, default filename
+Snapshot()
+
+# Fullscreen snapshot, 3 second delay, default filename
+Snapshot(3000, True)
+
+# Client area snapshot, no delay, custom filename
+Snapshot(0, False, "screenshot.png")  
 ```  
   
 ### SysMessage  

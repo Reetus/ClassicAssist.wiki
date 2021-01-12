@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 1/12/2021 4:15:06 AM  
-Version: 0.3.192.257  
+Generated on 1/12/2021 4:20:39 AM  
+Version: 0.3.192.258  
   
 ## Main  
 ### DisplayQuestPointer  
@@ -251,7 +251,14 @@ Description:
 Example:  
   
 ```python  
-Snapshot()  
+# Just the game client area, no delay, default filename
+Snapshot()
+
+# Fullscreen snapshot, 3 second delay, default filename
+Snapshot(3000, True)
+
+# Client area snapshot, no delay, custom filename
+Snapshot(0, False, "screenshot.png")  
 ```  
   
 ### SysMessage  
