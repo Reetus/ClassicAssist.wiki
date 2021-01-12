@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 09/01/2021 12:29:30  
-Versione: 0.3.189.256  
+Generato il 12/01/2021 04:15:06  
+Versione: 0.3.192.257  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -142,18 +142,18 @@ Tradotto da riin4
 [PopList](Lists-it-IT#PopList)  
 [PushList](Lists-it-IT#PushList)  
 [RemoveList](Lists-it-IT#RemoveList)  
-## [Menu](Menu-it-IT)  
-[CloseMenu](Menu-it-IT#CloseMenu)  
-[InMenu](Menu-it-IT#InMenu)  
-[MenuExists](Menu-it-IT#MenuExists)  
-[ReplyMenu](Menu-it-IT#ReplyMenu)  
-[WaitForMenu](Menu-it-IT#WaitForMenu)  
 ## [Menu](Menus-it-IT)  
 [CloseMenu](Menus-it-IT#CloseMenu)  
 [InMenu](Menus-it-IT#InMenu)  
 [MenuExists](Menus-it-IT#MenuExists)  
 [ReplyMenu](Menus-it-IT#ReplyMenu)  
 [WaitForMenu](Menus-it-IT#WaitForMenu)  
+## [Menu](Menu-it-IT)  
+[CloseMenu](Menu-it-IT#CloseMenu)  
+[InMenu](Menu-it-IT#InMenu)  
+[MenuExists](Menu-it-IT#MenuExists)  
+[ReplyMenu](Menu-it-IT#ReplyMenu)  
+[WaitForMenu](Menu-it-IT#WaitForMenu)  
 ## [Messaggi](Messages-it-IT)  
 [AllyMsg](Messages-it-IT#AllyMsg)  
 [CancelPrompt](Messages-it-IT#CancelPrompt)  
@@ -189,6 +189,7 @@ Tradotto da riin4
 [PlaySound](Main-it-IT#PlaySound)  
 [Resync](Main-it-IT#Resync)  
 [SetQuietMode](Main-it-IT#SetQuietMode)  
+[Snapshot](Main-it-IT#Snapshot)  
 [SysMessage](Main-it-IT#SysMessage)  
 [WarMode](Main-it-IT#WarMode)  
 ## [Proprietà Oggetti](Properties-it-IT)  

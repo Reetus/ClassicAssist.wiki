@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-01-09 오후 12:29:30  
-버전: 0.3.189.256  
+생성된 2021-01-12 오전 4:15:06  
+버전: 0.3.192.257  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -232,6 +232,27 @@ Resync()
   
 ```python  
 SetQuietMode(True)  
+```  
+  
+### Snapshot  
+  
+메서드 시그니처:  
+  
+**Boolean Snapshot(Int32, Boolean, System.String)**  
+  
+#### 파라미터  
+* delay: 정수 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
+* fullscreen: Ture/False 값, 사용 방법에 대한 설명을 보세요. (옵션)  
+* filename: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
+  
+설명:  
+  
+**Take a screenshot of the window**  
+  
+예시:  
+  
+```python  
+Snapshot()  
 ```  
   
 ### SysMessage  

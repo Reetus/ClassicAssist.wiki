@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 09.01.2021 12:29:30  
-Wersja: 0.3.189.256  
+Utworzono na 12.01.2021 04:15:06  
+Wersja: 0.3.192.257  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -152,6 +152,7 @@ Aru (ŁCh)
 [PlaySound](Main-pl-PL#PlaySound)  
 [Resync](Main-pl-PL#Resync)  
 [SetQuietMode](Main-pl-PL#SetQuietMode)  
+[Snapshot](Main-pl-PL#Snapshot)  
 [SysMessage](Main-pl-PL#SysMessage)  
 [WarMode](Main-pl-PL#WarMode)  
 ## [Gumps](Gumps-pl-PL)  

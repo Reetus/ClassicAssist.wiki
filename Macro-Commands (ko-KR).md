@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-01-09 오후 12:29:30  
-버전: 0.3.189.256  
+생성된 2021-01-12 오전 4:15:06  
+버전: 0.3.192.257  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -124,6 +124,7 @@ Translated by Mark Hunt & Andy H.
 [PlaySound](Main-ko-KR#PlaySound)  
 [Resync](Main-ko-KR#Resync)  
 [SetQuietMode](Main-ko-KR#SetQuietMode)  
+[Snapshot](Main-ko-KR#Snapshot)  
 [SysMessage](Main-ko-KR#SysMessage)  
 [WarMode](Main-ko-KR#WarMode)  
 ## [목록](Lists-ko-KR)  

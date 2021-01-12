@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 1/9/2021 12:29:30 PM  
-Version: 0.3.189.256  
+Generated on 1/12/2021 4:15:06 AM  
+Version: 0.3.192.257  
   
 ## Main  
 ### DisplayQuestPointer  
@@ -151,10 +151,7 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Description:  
   
@@ -170,7 +167,10 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Description:  
   
@@ -231,6 +231,27 @@ Example:
   
 ```python  
 SetQuietMode(True)  
+```  
+  
+### Snapshot  
+  
+Method Signature:  
+  
+**Boolean Snapshot(Int32, Boolean, System.String)**  
+  
+#### Parameters  
+* delay: Integer value - See description for usage. (Optional)  
+* fullscreen: True/False value, see description for usage. (Optional)  
+* filename: String value - See description for usage. (Optional)  
+  
+Description:  
+  
+**Take a screenshot of the window**  
+  
+Example:  
+  
+```python  
+Snapshot()  
 ```  
   
 ### SysMessage  

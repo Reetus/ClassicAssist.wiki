@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 09.01.2021 12:29:30  
-Wersja: 0.3.189.256  
+Utworzono na 12.01.2021 04:15:06  
+Wersja: 0.3.192.257  
 Aru (ŁCh)  
   
 ## Główne  
@@ -232,6 +232,27 @@ Przykład:
   
 ```python  
 SetQuietMode(True)  
+```  
+  
+### Snapshot  
+  
+Sygnatura metody:  
+  
+**Boolean Snapshot(Int32, Boolean, System.String)**  
+  
+#### Parametry  
+* delay: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* fullscreen: Wartość True/False - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* filename: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+  
+Opis:  
+  
+**Take a screenshot of the window**  
+  
+Przykład:  
+  
+```python  
+Snapshot()  
 ```  
   
 ### SysMessage  
