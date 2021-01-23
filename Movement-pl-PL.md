@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.01.2021 14:26:41  
-Wersja: 0.3.201.263  
+Utworzono na 23.01.2021 05:50:24  
+Wersja: 0.3.203.264  
 Aru (ŁCh)  
   
 ## Poruszanie  
