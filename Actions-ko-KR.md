@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-01-23 오전 5:50:24  
-버전: 0.3.203.264  
+생성된 2021-01-24 오후 3:17:01  
+버전: 0.3.204.265  
 Translated by Mark Hunt & Andy H.  
   
 ## 행동  
@@ -385,12 +385,13 @@ UseTargetedItem('bandage', 'pet')
   
 메서드 시그니처:  
   
-**Void UseType(System.Object, Int32, System.Object)**  
+**Void UseType(System.Object, Int32, System.Object, Boolean)**  
   
 #### 파라미터  
 * type: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
 * hue: 아이탬 색조 또는 모든 값에 -1. (옵션)  
 * container: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
+* skipqueue: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
   
 설명:  
   

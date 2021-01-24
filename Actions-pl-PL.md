@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 23.01.2021 05:50:24  
-Wersja: 0.3.203.264  
+Utworzono na 24.01.2021 15:17:01  
+Wersja: 0.3.204.265  
 Aru (ŁCh)  
   
 ## Akcje  
@@ -385,12 +385,13 @@ UseTargetedItem('bandage', 'pet')
   
 Sygnatura metody:  
   
-**Void UseType(System.Object, Int32, System.Object)**  
+**Void UseType(System.Object, Int32, System.Object, Boolean)**  
   
 #### Parametry  
 * type: An entity serial in integer or hex format, or an alias string such as "self".  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
 * container: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* skipqueue: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   

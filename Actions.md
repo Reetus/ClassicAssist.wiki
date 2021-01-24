@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 1/23/2021 5:50:24 AM  
-Version: 0.3.203.264  
+Generated on 1/24/2021 3:17:01 PM  
+Version: 0.3.204.265  
   
 ## Actions  
 ### Attack  
@@ -384,12 +384,13 @@ UseTargetedItem('bandage', 'pet')
   
 Method Signature:  
   
-**Void UseType(System.Object, Int32, System.Object)**  
+**Void UseType(System.Object, Int32, System.Object, Boolean)**  
   
 #### Parameters  
 * type: An entity serial in integer or hex format, or an alias string such as "self".  
 * hue: Item Hue or -1 for any. (Optional)  
 * container: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+* skipqueue: Not specified - See description for usage. (Optional)  
   
 Description:  
   

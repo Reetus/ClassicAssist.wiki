@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 23/01/2021 05:50:24  
-Versione: 0.3.203.264  
+Generato il 24/01/2021 15:17:01  
+Versione: 0.3.204.265  
 Tradotto da riin4  
   
 ## Azioni  
@@ -385,12 +385,13 @@ UseTargetedItem('bandage', 'pet')
   
 Sintassi del comando:  
   
-**Void UseType(System.Object, Int32, System.Object)**  
+**Void UseType(System.Object, Int32, System.Object, Boolean)**  
   
 #### Parametri  
 * type: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
 * hue: ID colore oggetto o -1 per tutti. (Opzionale)  
 * container: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+* skipqueue: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
