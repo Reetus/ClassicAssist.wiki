@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 1/24/2021 3:17:01 PM  
-Version: 0.3.204.265  
+Generated on 1/25/2021 1:15:49 AM  
+Version: 0.3.205.266  
   
 ## Movement  
 ### Pathfind  
