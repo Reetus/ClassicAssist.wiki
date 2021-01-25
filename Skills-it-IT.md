@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Skills  
@@ -12,7 +12,7 @@ Sintassi del comando:
   
 #### Parametri  
 * skill: Nome Skill.  
-* status: Lock Status - "up", "down", o "locked". Guarda anche: [LockStatus](#LockStatus)  
+* status: Blocca Stato - "up", "down", o "locked". Guarda anche: [LockStatus](#LockStatus)  
   
 Descrizione:  
   
@@ -32,7 +32,7 @@ Sintassi del comando:
   
 #### Parametri  
 * stat: Valore stringa: vedere la descrizione per l'utilizzo. Guarda anche: [StatType](#StatType)  
-* lockstatus: Lock Status - "up", "down", o "locked". Guarda anche: [LockStatus](#LockStatus)  
+* lockstatus: Blocca Stato - "up", "down", o "locked". Guarda anche: [LockStatus](#LockStatus)  
   
 Descrizione:  
   
@@ -55,7 +55,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta il valore di una Skill**  
+**Riporta il valore di una Skill**  
   
 Esempio:  
   
@@ -74,7 +74,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta lo SkillCap di una skill**  
+**Riporta lo SkillCap di una skill**  
   
 Esempio:  
   
@@ -93,7 +93,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta lo stato di una Skill (locked, up, down)**  
+**Riporta lo stato di una Skill (locked, up, down)**  
   
 Esempio:  
   

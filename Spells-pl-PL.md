@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Czary  
@@ -12,7 +12,7 @@ Sygnatura metody:
   
 #### Parametry  
 * name: Nazwa czaru.  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -51,7 +51,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Attempts to interrupt spell by lifting an item briefly.**  
+**Próbuje przerwać rzucanie czaru poprzez chwilowe podniesienie przedmiotu.**  
   
 Przykład:  
   

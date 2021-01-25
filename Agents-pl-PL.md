@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Agenci  
@@ -82,8 +82,8 @@ Sygnatura metody:
   
 #### Parametry  
 * name: Nazwa agenta.  
-* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
-* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* sourcecontainer: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
+* destinationcontainer: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -118,7 +118,7 @@ Sygnatura metody:
 **Void SetAutolootContainer(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -138,12 +138,12 @@ Sygnatura metody:
   
 #### Parametry  
 * entryname: Nazwa agenta.  
-* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
-* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* sourcecontainer: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
+* destinationcontainer: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
-**Set the source and destination for the specified Organizer name**  
+**Ustaw źródło i cel dla konkretnej nazwy organizera**  
   
 Przykład:  
   

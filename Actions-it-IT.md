@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Azioni  
@@ -104,7 +104,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se in un contenitore ci sono un Tot di oggetti (seriale o alias)**  
+**Riporta se in un contenitore ci sono un Tot di oggetti (seriale o alias)**  
   
 Esempio:  
   
@@ -140,7 +140,7 @@ Sintassi del comando:
   
 #### Parametri  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
-* layer: Stringa che rappresenta un layer, tipo "OneHanded" o "Talisman" etc. Guarda anche: [Layer](#Layer)  
+* layer: Stringa che rappresenta un layer, per esempio "OneHanded" o "Talisman" etc. Guarda anche: [Layer](#Layer)  
   
 Descrizione:  
   
@@ -175,8 +175,8 @@ Sintassi del comando:
 **Void EquipType(Int32, System.Object)**  
   
 #### Parametri  
-* id: ID oggetto o ID grafico tipo 0x3db.  
-* layer: Stringa che rappresenta un layer, tipo "OneHanded" o "Talisman" etc. Guarda anche: [Layer](#Layer)  
+* id: ID oggetto o ID grafico, per esempio 0x3db.  
+* layer: Stringa che rappresenta un layer, per esempio "OneHanded" o "Talisman" etc. Guarda anche: [Layer](#Layer)  
   
 Descrizione:  
   
@@ -196,7 +196,7 @@ Sintassi del comando:
   
 #### Parametri  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
-* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* graphic: ID oggetto o ID grafico, per esempio 0x3db.  
 * amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
 * hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
@@ -217,12 +217,12 @@ Sintassi del comando:
 **Boolean FindLayer(System.Object, System.Object)**  
   
 #### Parametri  
-* layer: Stringa che rappresenta un layer, tipo "OneHanded" o "Talisman" etc. Guarda anche: [Layer](#Layer)  
+* layer: Stringa che rappresenta un layer, per esempio "OneHanded" o "Talisman" etc. Guarda anche: [Layer](#Layer)  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
   
-**Risulta e aggiorna l'alias trovato se esiste un elemento nel layer specificato, opzione seriale / alias per il controllo da mobile.**  
+**Riporta e aggiorna l'alias trovato se esiste un elemento nel layer specificato, opzione seriale / alias per il controllo da mobile.**  
   
 Esempio:  
   
@@ -242,7 +242,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se la zona del oggetto/mobile è in quella richiesta**  
+**Riporta se la zona del oggetto/mobile è in quella richiesta**  
   
 Esempio:  
   
@@ -274,11 +274,11 @@ Sintassi del comando:
   
 #### Parametri  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
-* name: Stringa che rappresenta un nome. Tipo "Snoopy".  
+* name: Stringa che rappresenta un nome. Per esempio "Snoopy".  
   
 Descrizione:  
   
-**Rinomina un alias rinominabile (tipo, un pet)**  
+**Rinomina un alias rinominabile (per esempio, un pet)**  
   
 Esempio:  
   
@@ -348,12 +348,12 @@ Sintassi del comando:
 **Boolean UseOnce(Int32, Int32)**  
   
 #### Parametri  
-* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* graphic: ID oggetto o ID grafico, per esempio 0x3db.  
 * hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   
-**Usa una singola volta un tipo specifico di oggetti (seriale grafico) dallo zaino**  
+**Usa una singola volta un Type specifico di oggetti (seriale grafico) dallo zaino**  
   
 Esempio:  
   
@@ -395,7 +395,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Usa un tipo specifico di oggetti (seriale grafico), parametri opzionali come contenitore e / o colore si possono scegliere (predefinito: zaino) (parametri possono essere seriali o alias).**  
+**Usa un Type specifico di oggetti (seriale grafico), parametri opzionali come contenitore e / o colore si possono scegliere (predefinito: zaino) (parametri possono essere seriali o alias).**  
   
 Esempio:  
   

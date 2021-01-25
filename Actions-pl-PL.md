@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Akcje  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Void Attack(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -81,7 +81,7 @@ Sygnatura metody:
 **Void ClickObject(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -100,7 +100,7 @@ Sygnatura metody:
 **Int32 Contents(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -119,7 +119,7 @@ Sygnatura metody:
 **Void ContextMenu(System.Object, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * entry: Numer indeksu kontekstowego menu.  
   
 Opis:  
@@ -139,7 +139,7 @@ Sygnatura metody:
 **Void EquipItem(System.Object, System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * layer: Zmienna String reprezentująca layer, np. "OneHanded" lub "Talisman" itp.... Zobacz też: [Layer](#Layer)  
   
 Opis:  
@@ -195,7 +195,7 @@ Sygnatura metody:
 **Void Feed(System.Object, Int32, Int32, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * graphic: ItemId/Grafika np. 0x3db.  
 * amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
@@ -218,7 +218,7 @@ Sygnatura metody:
   
 #### Parametry  
 * layer: Zmienna String reprezentująca layer, np. "OneHanded" lub "Talisman" itp.... Zobacz też: [Layer](#Layer)  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -238,7 +238,7 @@ Sygnatura metody:
   
 #### Parametry  
 * attribute: Zmienna typu string - zobacz opis, aby zobaczyć użycie. Zobacz też: [RegionAttributes](#RegionAttributes)  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -273,7 +273,7 @@ Sygnatura metody:
 **Void Rename(System.Object, System.String)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * name: Zmienna string reprezentująca nazwę, np. "Snoopy".  
   
 Opis:  
@@ -328,7 +328,7 @@ Sygnatura metody:
 **Void UseObject(System.Object, Boolean)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * skipqueue: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
@@ -368,8 +368,8 @@ Sygnatura metody:
 **Void UseTargetedItem(System.Object, System.Object)**  
   
 #### Parametry  
-* item: An entity serial in integer or hex format, or an alias string such as "self".  
-* target: An entity serial in integer or hex format, or an alias string such as "self".  
+* item: identyfikator lub liczba lub hex albo alias np 'self'.  
+* target: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -388,9 +388,9 @@ Sygnatura metody:
 **Void UseType(System.Object, Int32, System.Object, Boolean)**  
   
 #### Parametry  
-* type: An entity serial in integer or hex format, or an alias string such as "self".  
+* type: identyfikator lub liczba lub hex albo alias np 'self'.  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
-* container: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* container: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
 * skipqueue: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
@@ -410,7 +410,7 @@ Sygnatura metody:
 **Boolean WaitForContents(System.Object, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * timeout: Timeout w milisekundach. (Opcjonalny)  
   
 Opis:  
@@ -430,7 +430,7 @@ Sygnatura metody:
 **Boolean WaitForContext(System.Object, Int32, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * entry: Numer indeksu kontekstowego menu.  
 * timeout: Timeout w milisekundach.  
   

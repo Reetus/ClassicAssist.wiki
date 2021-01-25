@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Elemento  
@@ -34,7 +34,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se la notorietà del mobile è Ally**  
+**Riporta se la notorietà del mobile è Ally**  
   
 Esempio:  
   
@@ -71,11 +71,11 @@ Sintassi del comando:
 **Boolean BuffExists(System.String)**  
   
 #### Parametri  
-* name: Nome Vuff.  
+* name: Nome Buff.  
   
 Descrizione:  
   
-**Risulta se un buff/debuff è presente**  
+**Riporta se un buff/debuff è presente**  
   
 Esempio:  
   
@@ -90,11 +90,11 @@ Sintassi del comando:
 **Double BuffTime(System.String)**  
   
 #### Parametri  
-* name: Nome Vuff.  
+* name: Nome Buff.  
   
 Descrizione:  
   
-**Risulta i millisecondi rimanenti di un buff. 0 se scaduto / non abilitato.**  
+**Riporta i millisecondi rimanenti di un buff. 0 se scaduto / non abilitato.**  
   
 Esempio:  
   
@@ -127,7 +127,7 @@ Sintassi del comando:
 **Int32 CountType(Int32, System.Object, Int32)**  
   
 #### Parametri  
-* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* graphic: ID oggetto o ID grafico, per esempio 0x3db.  
 * source: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
 * hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
@@ -148,7 +148,7 @@ Sintassi del comando:
 **Int32 CountTypeGround(Int32, Int32, Int32)**  
   
 #### Parametri  
-* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* graphic: ID oggetto o ID grafico, per esempio 0x3db.  
 * hue: ID colore oggetto o -1 per tutti. (Opzionale)  
 * range: Raggio, per esempio 10. (Opzionale)  
   
@@ -173,7 +173,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se la notorietà del mobile è Criminal**  
+**Riporta se la notorietà del mobile è Criminal**  
   
 Esempio:  
   
@@ -192,7 +192,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se l'alias è morto (predefinito: self)**  
+**Riporta se l'alias è morto (predefinito: self)**  
   
 Esempio:  
   
@@ -208,7 +208,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta in base alla destrezza**  
+**Riporta in base alla destrezza**  
   
 Esempio:  
   
@@ -227,7 +227,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta la differenza tra HP massimi e HP correnti**  
+**Riporta la differenza tra HP massimi e HP correnti**  
   
 Esempio:  
   
@@ -243,7 +243,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta la differenza tra peso e peso massimo**  
+**Riporta la differenza tra peso e peso massimo**  
   
 Esempio:  
   
@@ -262,7 +262,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns the Direction the given alias/serial is facing**  
+**Riporta l'orientamento attuale di un alias/seriale (Nord, Sud..)**  
   
 Esempio:  
   
@@ -300,7 +300,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta la distanza di un alias (se in schermata)**  
+**Riporta la distanza di un alias (se in schermata)**  
   
 Esempio:  
   
@@ -319,7 +319,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se la notorietà del mobile è Enemy**  
+**Riporta se la notorietà del mobile è Enemy**  
   
 Esempio:  
   
@@ -388,7 +388,7 @@ Sintassi del comando:
 **Boolean FindType(Int32, Int32, System.Object, Int32, Int32)**  
   
 #### Parametri  
-* graphic: ID oggetto o ID grafico tipo 0x3db.  
+* graphic: ID oggetto o ID grafico, per esempio 0x3db.  
 * range: Raggio, per esempio 10. (Opzionale)  
 * findlocation: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
 * hue: ID colore oggetto o -1 per tutti. (Opzionale)  
@@ -450,7 +450,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta il numero di Followers**  
+**Riporta il numero di Followers**  
   
 Esempio:  
   
@@ -466,7 +466,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta il Gold presente nello zaino**  
+**Riporta il Gold presente nello zaino**  
   
 Esempio:  
   
@@ -485,7 +485,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta seriale grafico di un oggetto (alias o seriale)**  
+**Riporta seriale grafico di un oggetto (alias o seriale)**  
   
 Esempio:  
   
@@ -504,7 +504,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se notorietà del mobile è attaccabile senza diventare criminal**  
+**Riporta se notorietà del mobile è attaccabile senza diventare criminal**  
   
 Esempio:  
   
@@ -523,7 +523,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se sei hiddato (se non specificato, predefinito: self)**  
+**Riporta se sei hiddato (se non specificato, predefinito: self)**  
   
 Esempio:  
   
@@ -542,7 +542,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta gli HP di un alias (se non specificato, predefinito: self)**  
+**Riporta gli HP di un alias (se non specificato, predefinito: self)**  
   
 Esempio:  
   
@@ -561,7 +561,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta il colore di un oggetto (alias o seriale)**  
+**Riporta il colore di un oggetto (alias o seriale)**  
   
 Esempio:  
   
@@ -599,7 +599,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se il mobile è presente in FriendList**  
+**Riporta se il mobile è presente in FriendList**  
   
 Esempio:  
   
@@ -637,7 +637,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se la notorietà del mobile è Innocent**  
+**Riporta se la notorietà del mobile è Innocent**  
   
 Esempio:  
   
@@ -656,7 +656,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se il mobile è presente in Party**  
+**Riporta se il mobile è presente in Party**  
   
 Esempio:  
   
@@ -692,7 +692,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta in base all'intelligenza**  
+**Riporta in base all'intelligenza**  
   
 Esempio:  
   
@@ -711,7 +711,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta  se la notorietà del mobile è Invulnerable**  
+**Riporta  se la notorietà del mobile è Invulnerable**  
   
 Esempio:  
   
@@ -727,7 +727,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta il valore di Luck**  
+**Riporta il valore di Luck**  
   
 Esempio:  
   
@@ -746,7 +746,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta l'ammontare di mana di un mobile**  
+**Riporta l'ammontare di mana di un mobile**  
   
 Esempio:  
   
@@ -762,7 +762,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se i Follower sono al massimo**  
+**Riporta se i Follower sono al massimo**  
   
 Esempio:  
   
@@ -781,7 +781,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se gli HP del mobile sono al massimo**  
+**Riporta se gli HP del mobile sono al massimo**  
   
 Esempio:  
   
@@ -800,7 +800,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se il mana del mobile è al massimo**  
+**Riporta se il mana del mobile è al massimo**  
   
 Esempio:  
   
@@ -819,7 +819,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se la stamina del mobile è al massimo**  
+**Riporta se la stamina del mobile è al massimo**  
   
 Esempio:  
   
@@ -835,7 +835,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta il peso massimo**  
+**Riporta il peso massimo**  
   
 Esempio:  
   
@@ -854,7 +854,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se il mobile è montato**  
+**Riporta se il mobile è montato**  
   
 Esempio:  
   
@@ -915,7 +915,7 @@ Sintassi del comando:
 **Void MoveType(Int32, System.Object, System.Object, Int32, Int32, Int32, Int32, Int32)**  
   
 #### Parametri  
-* id: ID oggetto o ID grafico tipo 0x3db.  
+* id: ID oggetto o ID grafico, per esempio 0x3db.  
 * sourcecontainer: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
 * destinationcontainer: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
 * x: X Coordinate. (Opzionale)  
@@ -950,7 +950,7 @@ Sintassi del comando:
 **Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
   
 #### Parametri  
-* id: ID oggetto o ID grafico tipo 0x3db.  
+* id: ID oggetto o ID grafico, per esempio 0x3db.  
 * findlocation: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
 * xoffset: X Coordinate offset.  
 * yoffset: Y Coordinate offset.  
@@ -978,7 +978,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se la notorietà di un mobile è Murderer**  
+**Riporta se la notorietà di un mobile è Murderer**  
   
 Esempio:  
   
@@ -997,7 +997,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta il nome di un mobile**  
+**Riporta il nome di un mobile**  
   
 Esempio:  
   
@@ -1016,7 +1016,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se un mobile è frozen**  
+**Riporta se un mobile è frozen**  
   
 Esempio:  
   
@@ -1035,7 +1035,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se un mobile è poisoned**  
+**Riporta se un mobile è poisoned**  
   
 Esempio:  
   
@@ -1093,7 +1093,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se una Special Ability è attivata**  
+**Riporta se una Special Ability è attivata**  
   
 Esempio:  
   
@@ -1112,7 +1112,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta la quantità di stamina di un mobile**  
+**Riporta la quantità di stamina di un mobile**  
   
 Esempio:  
   
@@ -1128,7 +1128,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta in base la forza**  
+**Riporta in base la forza**  
   
 Esempio:  
   
@@ -1144,7 +1144,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta i TithingPoints correnti**  
+**Riporta i TithingPoints correnti**  
   
 Esempio:  
   
@@ -1159,7 +1159,7 @@ Sintassi del comando:
 **Boolean UseLayer(System.Object, System.Object)**  
   
 #### Parametri  
-* layer: Stringa che rappresenta un layer, tipo "OneHanded" o "Talisman" etc.  
+* layer: Stringa che rappresenta un layer, per esempio "OneHanded" o "Talisman" etc.  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
   
 Descrizione:  
@@ -1183,7 +1183,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se in War**  
+**Riporta se in War**  
   
 Esempio:  
   
@@ -1199,7 +1199,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta il peso corrente**  
+**Riporta il peso corrente**  
   
 Esempio:  
   
@@ -1218,7 +1218,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta le cordinate X di un oggetto (alias o seriale)**  
+**Riporta le cordinate X di un oggetto (alias o seriale)**  
   
 Esempio:  
   
@@ -1237,7 +1237,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta le cordinate Y di un oggetto (alias o seriale)**  
+**Riporta le cordinate Y di un oggetto (alias o seriale)**  
   
 Esempio:  
   
@@ -1256,7 +1256,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se il mobile ha YellowHits**  
+**Riporta se il mobile ha YellowHits**  
   
 Esempio:  
   
@@ -1275,7 +1275,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta le cordinate Z di un oggetto (alias o seriale)**  
+**Riporta le cordinate Z di un oggetto (alias o seriale)**  
   
 Esempio:  
   

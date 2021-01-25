@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Agenti  
@@ -66,7 +66,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se un Agente di Dress sta correntemente vestendo o svestendo qualcosa**  
+**Riporta se un Agente di Dress sta correntemente vestendo o svestendo qualcosa**  
   
 Esempio:  
   
@@ -103,7 +103,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se un Agente Organizzatore sta correntemente spostanto oggetti**  
+**Riporta se un Agente Organizzatore sta correntemente spostanto oggetti**  
   
 Esempio:  
   

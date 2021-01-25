@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Target  
@@ -211,11 +211,11 @@ Sintassi del comando:
 **Boolean TargetExists(System.String)**  
   
 #### Parametri  
-* targetexiststype: Tipo Target - "harmful", "beneficial", o "neutral". (Opzionale) Guarda anche: [TargetExistsType](#TargetExistsType)  
+* targetexiststype: Tipo di Target - "harmful", "beneficial", o "neutral". (Opzionale) Guarda anche: [TargetExistsType](#TargetExistsType)  
   
 Descrizione:  
   
-**Risulta se il Target è aperto. E' possibile specificare il tipo di target, se 'Any', 'Beneficial', 'Harmful' o 'Neutral'**  
+**Riporta se il Target è aperto. E' possibile specificare il tipo di target, se 'Any', 'Beneficial', 'Harmful' o 'Neutral'**  
   
 Esempio:  
   
@@ -254,7 +254,7 @@ Sintassi del comando:
 * xoffset: X Coordinate offset.  
 * yoffset: Y Coordinate offset.  
 * zoffset: Y Coordinate offset.  
-* itemid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
+* itemid: ID oggetto o ID grafico, per esempio 0x3db. (Opzionale)  
   
 Descrizione:  
   
@@ -277,7 +277,7 @@ Sintassi del comando:
 * xoffset: X Coordinate offset.  
 * yoffset: Y Coordinate offset.  
 * zoffset: Y Coordinate offset.  
-* itemid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
+* itemid: ID oggetto o ID grafico, per esempio 0x3db. (Opzionale)  
   
 Descrizione:  
   
@@ -299,7 +299,7 @@ Sintassi del comando:
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
 * distance: Valore intero: vedere la descrizione per l'utilizzo.  
 * reverse: Valore True/False, vedere la descrizione per l'uso. (Opzionale)  
-* itemid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
+* itemid: ID oggetto o ID grafico, per esempio 0x3db. (Opzionale)  
   
 Descrizione:  
   
@@ -342,7 +342,7 @@ Sintassi del comando:
 * x: X Coordinate.  
 * y: Y Coordinate.  
 * z: Z Coordinate.  
-* itemid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
+* itemid: ID oggetto o ID grafico, per esempio 0x3db. (Opzionale)  
   
 Descrizione:  
   
@@ -400,7 +400,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se stai aspettando che un Target aperto è disponibile**  
+**Riporta se stai aspettando che un Target aperto è disponibile**  
   
 Esempio:  
   

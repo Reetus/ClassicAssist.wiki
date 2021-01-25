@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Cel  
@@ -113,7 +113,7 @@ Sygnatura metody:
 **Void SetEnemy(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -132,7 +132,7 @@ Sygnatura metody:
 **Void SetFriend(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -151,7 +151,7 @@ Sygnatura metody:
 **Void SetLastTarget(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -170,7 +170,7 @@ Sygnatura metody:
 **Void Target(System.Object, Boolean, Boolean)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * checkrange: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
 * usequeue: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
@@ -191,7 +191,7 @@ Sygnatura metody:
 **Void TargetByResource(System.Object, System.String)**  
   
 #### Parametry  
-* toolobj: An entity serial in integer or hex format, or an alias string such as "self".  
+* toolobj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * resourcetype: Zmienna typu string - zobacz opis, aby zobaczyć użycie. Zobacz też: [TargetResourceType](#TargetResourceType)  
   
 Opis:  
@@ -211,7 +211,7 @@ Sygnatura metody:
 **Boolean TargetExists(System.String)**  
   
 #### Parametry  
-* targetexiststype: Target type - "harmful", "beneficial", or "neutral". (Opcjonalny) Zobacz też: [TargetExistsType](#TargetExistsType)  
+* targetexiststype: Typ celu - "harmful", "beneficial", "neutral". (Opcjonalny) Zobacz też: [TargetExistsType](#TargetExistsType)  
   
 Opis:  
   
@@ -230,7 +230,7 @@ Sygnatura metody:
 **Void TargetGround(System.Object, Int32, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
 * range: Odległość, np. 10. (Opcjonalny)  
   
@@ -296,7 +296,7 @@ Sygnatura metody:
 **Void TargetTileRelative(System.Object, Int32, Boolean, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * distance: Zmianna typu integer - zobacz opis, aby zobaczyć użycie.  
 * reverse: Wartość True/False - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
 * itemid: ItemId/Grafika np. 0x3db. (Opcjonalny)  
@@ -318,7 +318,7 @@ Sygnatura metody:
 **Void TargetType(System.Object, Int32, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
 * range: Odległość, np. 10. (Opcjonalny)  
   

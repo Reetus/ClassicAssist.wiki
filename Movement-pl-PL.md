@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Poruszanie  
@@ -17,7 +17,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Requests client to pathfind to given coordinates / entity**  
+**Prosi klienta, żeby wyszukał drogę do podanych koordynatów / przedmiotu**  
   
 Przykład:  
   
@@ -37,11 +37,11 @@ Sygnatura metody:
 **Void Pathfind(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
-**Requests client to pathfind to given coordinates / entity**  
+**Prosi klienta, żeby wyszukał drogę do podanych koordynatów / przedmiotu**  
   
 Przykład:  
   

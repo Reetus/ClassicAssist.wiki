@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Właściwości  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Boolean Property(System.Object, System.String)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * value: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
   
 Opis:  
@@ -31,7 +31,7 @@ Sygnatura metody:
 **T PropertyValue[T](System.Object, System.String, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * property: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
 * argument: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
@@ -52,7 +52,7 @@ Sygnatura metody:
 **Boolean WaitForProperties(System.Object, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * timeout: Timeout w milisekundach.  
   
 Opis:  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 1/25/2021 6:53:24 AM  
-Version: 0.3.205.268  
+Generated on 1/25/2021 8:48:33 AM  
+Version: 0.3.205.269  
   
 ## Aliases  
 ### FindAlias  

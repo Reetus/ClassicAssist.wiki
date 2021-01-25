@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Gumps  
@@ -31,7 +31,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Visualizza in game una finestra con un messaggio. Ritorna True se si preme Ok, altrimenti False**  
+**Visualizza in game una finestra con un messaggio. Riporta True se si preme Ok, altrimenti False**  
   
 Esempio:  
   
@@ -91,7 +91,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Displays an ingame gump prompting for a message**  
+**Visualizza un gump in game con del testo specifico**  
   
 Esempio:  
   
@@ -110,7 +110,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Apre il Gump di gilda**  
+**Apre il gump di gilda**  
   
 Esempio:  
   
@@ -126,7 +126,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Apre il Gump quests**  
+**Apre il gump delle quests**  
   
 Esempio:  
   
@@ -145,7 +145,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Opens the Virtue gump of the given serial/alias (defaults to current player)**  
+**Apre il gump delle Virtu' di uno specifico alias/seriale (default: self)**  
   
 Esempio:  
   
@@ -160,7 +160,7 @@ Sintassi del comando:
 **Void ReplyGump(UInt32, Int32, Int32[])**  
   
 #### Parametri  
-* gumpid: ID oggetto o ID grafico tipo 0x3db.  
+* gumpid: ID oggetto o ID grafico, per esempio 0x3db.  
 * buttonid: ID tasto Gump.  
 * switches: Valore intero: vedere la descrizione per l'utilizzo. (Opzionale)  
   
@@ -181,7 +181,7 @@ Sintassi del comando:
 **Boolean WaitForGump(UInt32, Int32)**  
   
 #### Parametri  
-* gumpid: ID oggetto o ID grafico tipo 0x3db. (Opzionale)  
+* gumpid: ID oggetto o ID grafico, per esempio 0x3db. (Opzionale)  
 * timeout: Timeout specificato in millisecondi. (Opzionale)  
   
 Descrizione:  

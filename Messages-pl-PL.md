@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Wiadomość  
@@ -89,7 +89,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Sends an internal prompt request and returns the text entered**  
+**Prosi o wpisanie tekstu**  
   
 Przykład:  
   
@@ -127,7 +127,7 @@ Sygnatura metody:
   
 #### Parametry  
 * message: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  

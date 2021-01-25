@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Movimento  
@@ -15,7 +15,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Attiva Pathfind alle cordinate specifiche**  
+**Attiva pathfind del Client alle cordinate/alias specifiche**  
   
 Esempio:  
   
@@ -41,7 +41,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Attiva Pathfind alle cordinate specifiche**  
+**Attiva pathfind del Client alle cordinate/alias specifiche**  
   
 Esempio:  
   

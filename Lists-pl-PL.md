@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Listy  
@@ -127,11 +127,11 @@ Sygnatura metody:
   
 #### Parametry  
 * listname: Nazwa listy.  
-* elementvalue: Element value to remove from list, or 'front' to remove the first item, or 'back' to remove last entry, default 'back'. (Opcjonalny)  
+* elementvalue: Kod elementu do usunięcia z listy lub  'front', aby usunąć pierwszy element, albo 'back' aby usunąć ostatni element. Domyślna wartość: 'back'. (Opcjonalny)  
   
 Opis:  
   
-**Remove elements from a list, returns the number of elements removed**  
+**Usuwa elementy z listy i zwraca ilość usuniętych**  
   
 Przykład:  
   

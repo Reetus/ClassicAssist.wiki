@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Principale  
@@ -159,7 +159,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se un altro Script è in svolgimento. Utile per non far sovrapporre Scripts negli script in background**  
+**Riporta se un altro Script è in svolgimento. Utile per non far sovrapporre Scripts negli script in background**  
   
 Esempio:  
   
@@ -175,7 +175,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se un altro Script è in svolgimento. Utile per non far sovrapporre Scripts negli script in background**  
+**Riporta se un altro Script è in svolgimento. Utile per non far sovrapporre Scripts negli script in background**  
   
 Esempio:  
   
@@ -247,7 +247,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Take a screenshot of the window**  
+**Fai uno screenshot allo schermo**  
   
 Esempio:  
   

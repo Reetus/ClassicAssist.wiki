@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Liste  
@@ -53,7 +53,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta la matrice di tutte le voci di una lista, da utilizzare con For, Loop, etc.**  
+**Riporta la matrice di tutte le voci di una lista, da utilizzare con For, Loop, etc.**  
   
 Esempio:  
   
@@ -92,7 +92,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta il numero degli elementi presenti in una lista**  
+**Riporta il numero degli elementi presenti in una lista**  
   
 Esempio:  
   
@@ -111,7 +111,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Risulta se una lista esiste**  
+**Riporta se una lista esiste**  
   
 Esempio:  
   
@@ -127,11 +127,11 @@ Sintassi del comando:
   
 #### Parametri  
 * listname: Nome Lista.  
-* elementvalue: Element value to remove from list, or 'front' to remove the first item, or 'back' to remove last entry, default 'back'. (Opzionale)  
+* elementvalue: Valore Elemento da rimuovere dalla lista, oppure 'front' per rimuovere il primo oggetto della lista, oppure 'back' per rimuovere l'ultimo. (default: 'back') (Opzionale). (Opzionale)  
   
 Descrizione:  
   
-**Remove elements from a list, returns the number of elements removed**  
+**Rimuove elementi da una lista e riporta il numero di elementi rimossi**  
   
 Esempio:  
   

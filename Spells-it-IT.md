@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/01/2021 06:53:25  
-Versione: 0.3.205.268  
+Generato il 25/01/2021 08:48:33  
+Versione: 0.3.205.269  
 Tradotto da riin4  
   
 ## Spells  
@@ -51,7 +51,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Attempts to interrupt spell by lifting an item briefly.**  
+**Prova ad interrompere il cast di una spell sollevando un oggetto per un attimo**  
   
 Esempio:  
   

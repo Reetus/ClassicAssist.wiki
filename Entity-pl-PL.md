@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Entity  
@@ -11,7 +11,7 @@ Sygnatura metody:
 **Int32 AddFriend(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -30,7 +30,7 @@ Sygnatura metody:
 **Boolean Ally(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -129,7 +129,7 @@ Sygnatura metody:
   
 #### Parametry  
 * graphic: ItemId/Grafika np. 0x3db.  
-* source: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* source: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
@@ -170,7 +170,7 @@ Sygnatura metody:
 **Boolean Criminal(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -189,7 +189,7 @@ Sygnatura metody:
 **Boolean Dead(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -224,7 +224,7 @@ Sygnatura metody:
 **Int32 DiffHits(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -259,11 +259,11 @@ Sygnatura metody:
 **System.String Direction(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
-**Returns the Direction the given alias/serial is facing**  
+**Zwraca kierunek w którym alias / serial jest skierowany**  
   
 Przykład:  
   
@@ -278,7 +278,7 @@ Sygnatura metody:
 **System.String DirectionTo(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -297,7 +297,7 @@ Sygnatura metody:
 **Int32 Distance(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -316,7 +316,7 @@ Sygnatura metody:
 **Boolean Enemy(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -361,9 +361,9 @@ Sygnatura metody:
 **Boolean FindObject(System.Object, Int32, System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * range: Odległość, np. 10. (Opcjonalny)  
-* findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* findlocation: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -391,7 +391,7 @@ Sygnatura metody:
 #### Parametry  
 * graphic: ItemId/Grafika np. 0x3db.  
 * range: Odległość, np. 10. (Opcjonalny)  
-* findlocation: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* findlocation: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
 * minimumstackamount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
   
@@ -430,7 +430,7 @@ Sygnatura metody:
   
 #### Parametry  
 * wandname: Nazwa różdżki. Zobacz też: [WandTypes](#WandTypes)  
-* containersource: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* containersource: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
 * minimumcharges: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
@@ -482,7 +482,7 @@ Sygnatura metody:
 **Int32 Graphic(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -501,7 +501,7 @@ Sygnatura metody:
 **Boolean Gray(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -520,7 +520,7 @@ Sygnatura metody:
 **Boolean Hidden(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -539,7 +539,7 @@ Sygnatura metody:
 **Int32 Hits(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -558,7 +558,7 @@ Sygnatura metody:
 **Int32 Hue(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -577,7 +577,7 @@ Sygnatura metody:
 **Void IgnoreObject(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -596,7 +596,7 @@ Sygnatura metody:
 **Boolean InFriendList(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -615,7 +615,7 @@ Sygnatura metody:
 **Boolean InIgnoreList(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -634,7 +634,7 @@ Sygnatura metody:
 **Boolean Innocent(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -653,7 +653,7 @@ Sygnatura metody:
 **Boolean InParty(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -672,7 +672,7 @@ Sygnatura metody:
 **Boolean InRange(System.Object, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * distance: Dystans.  
   
 Opis:  
@@ -708,7 +708,7 @@ Sygnatura metody:
 **Boolean Invulnerable(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -743,7 +743,7 @@ Sygnatura metody:
 **Int32 Mana(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -778,7 +778,7 @@ Sygnatura metody:
 **Int32 MaxHits(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -797,7 +797,7 @@ Sygnatura metody:
 **Int32 MaxMana(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -816,7 +816,7 @@ Sygnatura metody:
 **Int32 MaxStam(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -851,7 +851,7 @@ Sygnatura metody:
 **Boolean Mounted(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -870,8 +870,8 @@ Sygnatura metody:
 **Void MoveItem(System.Object, System.Object, Int32, Int32, Int32)**  
   
 #### Parametry  
-* item: An entity serial in integer or hex format, or an alias string such as "self".  
-* destination: An entity serial in integer or hex format, or an alias string such as "self".  
+* item: identyfikator lub liczba lub hex albo alias np 'self'.  
+* destination: identyfikator lub liczba lub hex albo alias np 'self'.  
 * amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
 * x: Koordynata X. (Opcjonalny)  
 * y: Koordynata Y. (Opcjonalny)  
@@ -893,7 +893,7 @@ Sygnatura metody:
 **Void MoveItemOffset(System.Object, Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * xoffset: Odstęp dla koordynaty X.  
 * yoffset: Odstęp dla koordynaty Y.  
 * zoffset: Odstęp dla koordynaty Z.  
@@ -917,8 +917,8 @@ Sygnatura metody:
   
 #### Parametry  
 * id: ItemId/Grafika np. 0x3db.  
-* sourcecontainer: An entity serial in integer or hex format, or an alias string such as "self".  
-* destinationcontainer: An entity serial in integer or hex format, or an alias string such as "self".  
+* sourcecontainer: identyfikator lub liczba lub hex albo alias np 'self'.  
+* destinationcontainer: identyfikator lub liczba lub hex albo alias np 'self'.  
 * x: Koordynata X. (Opcjonalny)  
 * y: Koordynata Y. (Opcjonalny)  
 * z: Koordynata Z. (Opcjonalny)  
@@ -932,15 +932,16 @@ Opis:
 Przykład:  
   
 ```python  
-#To move a type to another container...
+# żeby przenieść przedmiot do innego kontenera
 
 MoveType(0x170f, "backpack", "bank")
 
-#Destination can be the ground by specifying destination container to -1 and specifying the coordinates...
+# celem może być ziemia poprzez ustawienie kontenera docelowego na -1 oraz dodanie koordynatów
 
 MoveType(0x170f, "backpack", -1, 1928, 2526, 0)
 
-#Optional parameters exist for Hue and Amount, to move 10 maximum with the a Hue of 50...
+# parametry opcjonalne to kolor oraz ilość. Żeby przenieść max 10 o kolorze 50...
+
 MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)  
 ```  
   
@@ -952,7 +953,7 @@ Sygnatura metody:
   
 #### Parametry  
 * id: ItemId/Grafika np. 0x3db.  
-* findlocation: An entity serial in integer or hex format, or an alias string such as "self".  
+* findlocation: identyfikator lub liczba lub hex albo alias np 'self'.  
 * xoffset: Odstęp dla koordynaty X.  
 * yoffset: Odstęp dla koordynaty Y.  
 * zoffset: Odstęp dla koordynaty Z.  
@@ -975,7 +976,7 @@ Sygnatura metody:
 **Boolean Murderer(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -994,7 +995,7 @@ Sygnatura metody:
 **System.String Name(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -1013,7 +1014,7 @@ Sygnatura metody:
 **Boolean Paralyzed(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -1032,7 +1033,7 @@ Sygnatura metody:
 **Boolean Poisoned(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -1051,7 +1052,7 @@ Sygnatura metody:
 **Void Rehue(System.Object, Int32)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek).  
   
 Opis:  
@@ -1071,7 +1072,7 @@ Sygnatura metody:
 **Void RemoveFriend(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -1109,7 +1110,7 @@ Sygnatura metody:
 **Int32 Stam(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -1161,7 +1162,7 @@ Sygnatura metody:
   
 #### Parametry  
 * layer: Zmienna String reprezentująca layer, np. "OneHanded" lub "Talisman" itp....  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -1180,7 +1181,7 @@ Sygnatura metody:
 **Boolean War(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -1215,7 +1216,7 @@ Sygnatura metody:
 **Int32 X(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -1234,7 +1235,7 @@ Sygnatura metody:
 **Int32 Y(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   
@@ -1253,7 +1254,7 @@ Sygnatura metody:
 **Boolean YellowHits(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -1272,7 +1273,7 @@ Sygnatura metody:
 **Int32 Z(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self". (Opcjonalny)  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
   
 Opis:  
   

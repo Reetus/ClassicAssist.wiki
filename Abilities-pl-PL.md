@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.01.2021 06:53:25  
-Wersja: 0.3.205.268  
+Utworzono na 25.01.2021 08:48:33  
+Wersja: 0.3.205.269  
 Aru (ŁCh)  
   
 ## Umiejętności...  
@@ -12,7 +12,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Returns True if either the primary or secondary ability is set**  
+**Zwraca True jeżeli albo pierwsza albo druga umiejętność jest włączona**  
   
 Przykład:  
   
@@ -29,7 +29,8 @@ Sygnatura metody:
   
 Opis:  
   
-**Wyczyść zaznaczenie umiejętności broni**  
+**Wyczyść zaznaczenie umiejętności broni
+**  
   
 Przykład:  
   
@@ -60,7 +61,7 @@ Sygnatura metody:
 **Boolean Flying(System.Object)**  
   
 #### Parametry  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
