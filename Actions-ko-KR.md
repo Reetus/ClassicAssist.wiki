@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-01-27 오후 11:40:16  
-버전: 0.3.207.276  
+생성된 2021-01-28 오전 2:20:30  
+버전: 0.3.208.277  
 Translated by Mark Hunt & Andy H.  
   
 ## 행동  
@@ -427,6 +427,30 @@ WaitForContents("backpack", 5000)
   
 메서드 시그니처:  
   
+**Boolean WaitForContext(System.Object, System.String, Int32)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+* entryname: 문자열 값 - 사용 방법에 대한 설명을 보세요.  
+* timeout: milliseconds 지정된 시간초과됨.  
+  
+설명:  
+  
+**CONTEXT 메뉴 옵션을 요청하거나 기다립니다.**  
+  
+예시:  
+  
+```python  
+# select by index number
+WaitForContext('self', 2, 5000)
+# select by entry name
+WaitForContext('self', "Open Item Insurance Menu", 5000)  
+```  
+  
+### WaitForContext  
+  
+메서드 시그니처:  
+  
 **Boolean WaitForContext(System.Object, Int32, Int32)**  
   
 #### 파라미터  
@@ -441,7 +465,10 @@ WaitForContents("backpack", 5000)
 예시:  
   
 ```python  
-WaitForContext(0x00aabbcc, 1, 5000)  
+# select by index number
+WaitForContext('self', 2, 5000)
+# select by entry name
+WaitForContext('self', "Open Item Insurance Menu", 5000)  
 ```  
   
 

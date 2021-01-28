@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 1/27/2021 11:40:16 PM  
-Version: 0.3.207.276  
+Generated on 1/28/2021 2:20:29 AM  
+Version: 0.3.208.277  
   
 ## Macros  
 ### PlayMacro  

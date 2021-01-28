@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 27/01/2021 23:40:16  
-Versione: 0.3.207.276  
+Generato il 28/01/2021 02:20:29  
+Versione: 0.3.208.277  
 Tradotto da riin4  
   
 ## Azioni  
@@ -441,7 +441,34 @@ Descrizione:
 Esempio:  
   
 ```python  
-WaitForContext(0x00aabbcc, 1, 5000)  
+# select by index number
+WaitForContext('self', 2, 5000)
+# select by entry name
+WaitForContext('self', "Open Item Insurance Menu", 5000)  
+```  
+  
+### WaitForContext  
+  
+Sintassi del comando:  
+  
+**Boolean WaitForContext(System.Object, System.String, Int32)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* entryname: Valore stringa: vedere la descrizione per l'utilizzo.  
+* timeout: Timeout specificato in millisecondi.  
+  
+Descrizione:  
+  
+**Attendere che il contenuto del del menu contestuale sia caricato correttamente**  
+  
+Esempio:  
+  
+```python  
+# select by index number
+WaitForContext('self', 2, 5000)
+# select by entry name
+WaitForContext('self', "Open Item Insurance Menu", 5000)  
 ```  
   
 

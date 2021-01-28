@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 1/27/2021 11:40:16 PM  
-Version: 0.3.207.276  
+Generated on 1/28/2021 2:20:29 AM  
+Version: 0.3.208.277  
   
 ## Actions  
 ### Attack  
@@ -426,6 +426,30 @@ WaitForContents("backpack", 5000)
   
 Method Signature:  
   
+**Boolean WaitForContext(System.Object, System.String, Int32)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* entryname: String value - See description for usage.  
+* timeout: Timeout specified in milliseconds.  
+  
+Description:  
+  
+**Request or wait for a context menu option.**  
+  
+Example:  
+  
+```python  
+# select by index number
+WaitForContext('self', 2, 5000)
+# select by entry name
+WaitForContext('self', "Open Item Insurance Menu", 5000)  
+```  
+  
+### WaitForContext  
+  
+Method Signature:  
+  
 **Boolean WaitForContext(System.Object, Int32, Int32)**  
   
 #### Parameters  
@@ -440,7 +464,10 @@ Description:
 Example:  
   
 ```python  
-WaitForContext(0x00aabbcc, 1, 5000)  
+# select by index number
+WaitForContext('self', 2, 5000)
+# select by entry name
+WaitForContext('self', "Open Item Insurance Menu", 5000)  
 ```  
   
 

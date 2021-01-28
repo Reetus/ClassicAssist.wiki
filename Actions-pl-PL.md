@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 27.01.2021 23:40:16  
-Wersja: 0.3.207.276  
+Utworzono na 28.01.2021 02:20:29  
+Wersja: 0.3.208.277  
 Aru (ŁCh)  
   
 ## Akcje  
@@ -441,7 +441,34 @@ Opis:
 Przykład:  
   
 ```python  
-WaitForContext(0x00aabbcc, 1, 5000)  
+# select by index number
+WaitForContext('self', 2, 5000)
+# select by entry name
+WaitForContext('self', "Open Item Insurance Menu", 5000)  
+```  
+  
+### WaitForContext  
+  
+Sygnatura metody:  
+  
+**Boolean WaitForContext(System.Object, System.String, Int32)**  
+  
+#### Parametry  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
+* entryname: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* timeout: Timeout w milisekundach.  
+  
+Opis:  
+  
+**Żądanie lub oczekiwanie na opcję wybraną z menu kontekstowego.**  
+  
+Przykład:  
+  
+```python  
+# select by index number
+WaitForContext('self', 2, 5000)
+# select by entry name
+WaitForContext('self', "Open Item Insurance Menu", 5000)  
 ```  
   
 

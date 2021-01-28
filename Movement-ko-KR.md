@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-01-27 오후 11:40:16  
-버전: 0.3.207.276  
+생성된 2021-01-28 오전 2:20:30  
+버전: 0.3.208.277  
 Translated by Mark Hunt & Andy H.  
   
 ## 이동  
@@ -8,10 +8,12 @@ Translated by Mark Hunt & Andy H.
   
 메서드 시그니처:  
   
-**Void Pathfind(System.Object)**  
+**Void Pathfind(Int32, Int32, Int32)**  
   
 #### 파라미터  
-* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+* x: X 좌표.  
+* y: Y 좌표.  
+* z: Z 좌표.  
   
 설명:  
   
@@ -32,12 +34,10 @@ Pathfind('enemy')
   
 메서드 시그니처:  
   
-**Void Pathfind(Int32, Int32, Int32)**  
+**Void Pathfind(System.Object)**  
   
 #### 파라미터  
-* x: X 좌표.  
-* y: Y 좌표.  
-* z: Z 좌표.  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
   
 설명:  
   

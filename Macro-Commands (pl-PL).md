@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 27.01.2021 23:40:16  
-Wersja: 0.3.207.276  
+Utworzono na 28.01.2021 02:20:29  
+Wersja: 0.3.208.277  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -36,6 +36,7 @@ Aru (ŁCh)
 [UseTargetedItem](Actions-pl-PL#UseTargetedItem)  
 [UseType](Actions-pl-PL#UseType)  
 [WaitForContents](Actions-pl-PL#WaitForContents)  
+[WaitForContext](Actions-pl-PL#WaitForContext)  
 [WaitForContext](Actions-pl-PL#WaitForContext)  
 ## [Aliasy](Aliases-pl-PL)  
 [FindAlias](Aliases-pl-PL#FindAlias)  

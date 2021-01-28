@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-01-27 오후 11:40:16  
-버전: 0.3.207.276  
+생성된 2021-01-28 오전 2:20:29  
+버전: 0.3.208.277  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -239,4 +239,5 @@ Translated by Mark Hunt & Andy H.
 [UseTargetedItem](Actions-ko-KR#UseTargetedItem)  
 [UseType](Actions-ko-KR#UseType)  
 [WaitForContents](Actions-ko-KR#WaitForContents)  
+[WaitForContext](Actions-ko-KR#WaitForContext)  
 [WaitForContext](Actions-ko-KR#WaitForContext)  
