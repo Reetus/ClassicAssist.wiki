@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-02-07 오후 12:19:56  
-버전: 0.3.218.285  
+생성된 2021-02-18 오후 11:39:53  
+버전: 0.3.229.286  
 Translated by Mark Hunt & Andy H.  
   
 ## 검프  
@@ -172,6 +172,34 @@ OpenVirtueGump("enemy")
   
 ```python  
 ReplyGump(0xff, 0)  
+```  
+  
+### SelectionPrompt  
+  
+메서드 시그니처:  
+  
+**System.ValueTuple`2[System.Boolean,System.Int32] SelectionPrompt(System.Collections.Generic.IEnumerable`1[System.String], System.String, Boolean)**  
+  
+#### 파라미터  
+* options: An array of strings.  
+* message: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
+* closable: Ture/False 값, 사용 방법에 대한 설명을 보세요. (옵션)  
+  
+설명:  
+  
+**Produces an in-game gump to choose from a list of options
+
+Returns a tuple with a boolean signifying whether the OK button was pressed, and the index of the entry selected**  
+  
+예시:  
+  
+```python  
+res, index = SelectionPrompt(['Sex', 'Drugs', 'Rock and Roll'])
+
+if res:
+ print 'Option {} was selected'.format(index)
+else:
+ print 'Cancel was pressed'  
 ```  
   
 ### WaitForGump  

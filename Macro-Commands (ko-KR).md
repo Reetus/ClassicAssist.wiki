@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-02-07 오후 12:19:56  
-버전: 0.3.218.285  
+생성된 2021-02-18 오후 11:39:53  
+버전: 0.3.229.286  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -13,6 +13,7 @@ Translated by Mark Hunt & Andy H.
 [OpenQuestsGump](Gumps-ko-KR#OpenQuestsGump)  
 [OpenVirtueGump](Gumps-ko-KR#OpenVirtueGump)  
 [ReplyGump](Gumps-ko-KR#ReplyGump)  
+[SelectionPrompt](Gumps-ko-KR#SelectionPrompt)  
 [WaitForGump](Gumps-ko-KR#WaitForGump)  
 ## [게임오브젝트](Entity-ko-KR)  
 [AddFriend](Entity-ko-KR#AddFriend)  

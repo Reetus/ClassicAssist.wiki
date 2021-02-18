@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 07/02/2021 12:19:56  
-Versione: 0.3.218.285  
+Generato il 18/02/2021 23:39:52  
+Versione: 0.3.229.286  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -128,6 +128,7 @@ Tradotto da riin4
 [OpenQuestsGump](Gumps-it-IT#OpenQuestsGump)  
 [OpenVirtueGump](Gumps-it-IT#OpenVirtueGump)  
 [ReplyGump](Gumps-it-IT#ReplyGump)  
+[SelectionPrompt](Gumps-it-IT#SelectionPrompt)  
 [WaitForGump](Gumps-it-IT#WaitForGump)  
 ## [Journal](Journal-it-IT)  
 [ClearJournal](Journal-it-IT#ClearJournal)  

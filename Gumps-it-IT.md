@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 07/02/2021 12:19:56  
-Versione: 0.3.218.285  
+Generato il 18/02/2021 23:39:53  
+Versione: 0.3.229.286  
 Tradotto da riin4  
   
 ## Gumps  
@@ -172,6 +172,34 @@ Esempio:
   
 ```python  
 ReplyGump(0xff, 0)  
+```  
+  
+### SelectionPrompt  
+  
+Sintassi del comando:  
+  
+**System.ValueTuple`2[System.Boolean,System.Int32] SelectionPrompt(System.Collections.Generic.IEnumerable`1[System.String], System.String, Boolean)**  
+  
+#### Parametri  
+* options: An array of strings.  
+* message: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
+* closable: Valore True/False, vedere la descrizione per l'uso. (Opzionale)  
+  
+Descrizione:  
+  
+**Produces an in-game gump to choose from a list of options
+
+Returns a tuple with a boolean signifying whether the OK button was pressed, and the index of the entry selected**  
+  
+Esempio:  
+  
+```python  
+res, index = SelectionPrompt(['Sex', 'Drugs', 'Rock and Roll'])
+
+if res:
+ print 'Option {} was selected'.format(index)
+else:
+ print 'Cancel was pressed'  
 ```  
   
 ### WaitForGump  

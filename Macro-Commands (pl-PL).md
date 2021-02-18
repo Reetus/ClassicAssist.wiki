@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 07.02.2021 12:19:56  
-Wersja: 0.3.218.285  
+Utworzono na 18.02.2021 23:39:53  
+Wersja: 0.3.229.286  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -166,6 +166,7 @@ Aru (ŁCh)
 [OpenQuestsGump](Gumps-pl-PL#OpenQuestsGump)  
 [OpenVirtueGump](Gumps-pl-PL#OpenVirtueGump)  
 [ReplyGump](Gumps-pl-PL#ReplyGump)  
+[SelectionPrompt](Gumps-pl-PL#SelectionPrompt)  
 [WaitForGump](Gumps-pl-PL#WaitForGump)  
 ## [Liczniki](Timers-pl-PL)  
 [CreateTimer](Timers-pl-PL#CreateTimer)  

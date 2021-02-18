@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 2/7/2021 12:19:56 PM  
-Version: 0.3.218.285  
+Generated on 2/18/2021 11:39:52 PM  
+Version: 0.3.229.286  
   
 ## Gumps  
 ### CloseGump  
@@ -171,6 +171,34 @@ Example:
   
 ```python  
 ReplyGump(0xff, 0)  
+```  
+  
+### SelectionPrompt  
+  
+Method Signature:  
+  
+**System.ValueTuple`2[System.Boolean,System.Int32] SelectionPrompt(System.Collections.Generic.IEnumerable`1[System.String], System.String, Boolean)**  
+  
+#### Parameters  
+* options: An array of strings.  
+* message: String value - See description for usage. (Optional)  
+* closable: True/False value, see description for usage. (Optional)  
+  
+Description:  
+  
+**Produces an in-game gump to choose from a list of options
+
+Returns a tuple with a boolean signifying whether the OK button was pressed, and the index of the entry selected**  
+  
+Example:  
+  
+```python  
+res, index = SelectionPrompt(['Sex', 'Drugs', 'Rock and Roll'])
+
+if res:
+ print 'Option {} was selected'.format(index)
+else:
+ print 'Cancel was pressed'  
 ```  
   
 ### WaitForGump  

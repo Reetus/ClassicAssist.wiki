@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 07.02.2021 12:19:56  
-Wersja: 0.3.218.285  
+Utworzono na 18.02.2021 23:39:53  
+Wersja: 0.3.229.286  
 Aru (ŁCh)  
   
 ## Gumps  
@@ -172,6 +172,34 @@ Przykład:
   
 ```python  
 ReplyGump(0xff, 0)  
+```  
+  
+### SelectionPrompt  
+  
+Sygnatura metody:  
+  
+**System.ValueTuple`2[System.Boolean,System.Int32] SelectionPrompt(System.Collections.Generic.IEnumerable`1[System.String], System.String, Boolean)**  
+  
+#### Parametry  
+* options: An array of strings.  
+* message: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* closable: Wartość True/False - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+  
+Opis:  
+  
+**Produces an in-game gump to choose from a list of options
+
+Returns a tuple with a boolean signifying whether the OK button was pressed, and the index of the entry selected**  
+  
+Przykład:  
+  
+```python  
+res, index = SelectionPrompt(['Sex', 'Drugs', 'Rock and Roll'])
+
+if res:
+ print 'Option {} was selected'.format(index)
+else:
+ print 'Cancel was pressed'  
 ```  
   
 ### WaitForGump  
