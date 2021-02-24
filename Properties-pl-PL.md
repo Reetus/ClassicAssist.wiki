@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 24.02.2021 04:11:52  
-Wersja: 0.3.235.287  
+Utworzono na 24.02.2021 06:45:55  
+Wersja: 0.3.235.288  
 Aru (ŁCh)  
   
 ## Właściwości  
