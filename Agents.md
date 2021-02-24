@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 2/18/2021 11:39:52 PM  
-Version: 0.3.229.286  
+Generated on 2/24/2021 4:11:52 AM  
+Version: 0.3.235.287  
   
 ## Agents  
 ### Counter  
@@ -148,6 +148,31 @@ Example:
   
 ```python  
 SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetVendorBuyAutoBuy  
+  
+Method Signature:  
+  
+**Void SetVendorBuyAutoBuy(System.String, System.String)**  
+  
+#### Parameters  
+* listname: List name.  
+* onoff: "on" or "off". (Optional)  
+  
+Description:  
+  
+**Enables or disables autobuying of the specified vendor buy list name...**  
+  
+Example:  
+  
+```python  
+# set on
+SetVendorBuyAutoBuy("regs", "on")
+# set off
+SetVendorBuyAutoBuy("regs", "off")
+# default will toggle
+SetVendorBuyAutoBuy("regs")  
 ```  
   
 ### Undress  

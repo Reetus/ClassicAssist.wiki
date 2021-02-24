@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 18/02/2021 23:39:52  
-Versione: 0.3.229.286  
+Generato il 24/02/2021 04:11:52  
+Versione: 0.3.235.287  
 Tradotto da riin4  
   
 ## Agenti  
@@ -149,6 +149,31 @@ Esempio:
   
 ```python  
 SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetVendorBuyAutoBuy  
+  
+Sintassi del comando:  
+  
+**Void SetVendorBuyAutoBuy(System.String, System.String)**  
+  
+#### Parametri  
+* listname: Nome Lista.  
+* onoff: "on" oppure "off". (Opzionale)  
+  
+Descrizione:  
+  
+**Enables or disables autobuying of the specified vendor buy list name...**  
+  
+Esempio:  
+  
+```python  
+# set on
+SetVendorBuyAutoBuy("regs", "on")
+# set off
+SetVendorBuyAutoBuy("regs", "off")
+# default will toggle
+SetVendorBuyAutoBuy("regs")  
 ```  
   
 ### Undress  

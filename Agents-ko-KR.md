@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-02-18 오후 11:39:53  
-버전: 0.3.229.286  
+생성된 2021-02-24 오전 4:11:52  
+버전: 0.3.235.287  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
@@ -149,6 +149,31 @@ SetAutolootContainer("backpack")
   
 ```python  
 SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetVendorBuyAutoBuy  
+  
+메서드 시그니처:  
+  
+**Void SetVendorBuyAutoBuy(System.String, System.String)**  
+  
+#### 파라미터  
+* listname: 리스트 이름.  
+* onoff: "on" or "off". (옵션)  
+  
+설명:  
+  
+**Enables or disables autobuying of the specified vendor buy list name...**  
+  
+예시:  
+  
+```python  
+# set on
+SetVendorBuyAutoBuy("regs", "on")
+# set off
+SetVendorBuyAutoBuy("regs", "off")
+# default will toggle
+SetVendorBuyAutoBuy("regs")  
 ```  
   
 ### Undress  

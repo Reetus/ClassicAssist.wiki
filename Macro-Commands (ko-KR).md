@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-02-18 오후 11:39:53  
-버전: 0.3.229.286  
+생성된 2021-02-24 오전 4:11:52  
+버전: 0.3.235.287  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -165,6 +165,7 @@ Translated by Mark Hunt & Andy H.
 [Organizing](Agents-ko-KR#Organizing)  
 [SetAutolootContainer](Agents-ko-KR#SetAutolootContainer)  
 [SetOrganizerContainers](Agents-ko-KR#SetOrganizerContainers)  
+[SetVendorBuyAutoBuy](Agents-ko-KR#SetVendorBuyAutoBuy)  
 [Undress](Agents-ko-KR#Undress)  
 ## [이동](Movement-ko-KR)  
 [Pathfind](Movement-ko-KR#Pathfind)  

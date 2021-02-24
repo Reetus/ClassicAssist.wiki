@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.02.2021 23:39:53  
-Wersja: 0.3.229.286  
+Utworzono na 24.02.2021 04:11:52  
+Wersja: 0.3.235.287  
 Aru (ŁCh)  
   
 ## Agenci  
@@ -149,6 +149,31 @@ Przykład:
   
 ```python  
 SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetVendorBuyAutoBuy  
+  
+Sygnatura metody:  
+  
+**Void SetVendorBuyAutoBuy(System.String, System.String)**  
+  
+#### Parametry  
+* listname: Nazwa listy.  
+* onoff: "on" lub "off". (Opcjonalny)  
+  
+Opis:  
+  
+**Enables or disables autobuying of the specified vendor buy list name...**  
+  
+Przykład:  
+  
+```python  
+# set on
+SetVendorBuyAutoBuy("regs", "on")
+# set off
+SetVendorBuyAutoBuy("regs", "off")
+# default will toggle
+SetVendorBuyAutoBuy("regs")  
 ```  
   
 ### Undress  
