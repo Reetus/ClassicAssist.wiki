@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 30/03/2021 06:26:06  
-Versione: 0.3.269.306  
+Generato il 05/04/2021 05:06:58  
+Versione: 0.3.275.307  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -145,18 +145,18 @@ Tradotto da riin4
 [PopList](Lists-it-IT#PopList)  
 [PushList](Lists-it-IT#PushList)  
 [RemoveList](Lists-it-IT#RemoveList)  
-## [Menu](Menus-it-IT)  
-[CloseMenu](Menus-it-IT#CloseMenu)  
-[InMenu](Menus-it-IT#InMenu)  
-[MenuExists](Menus-it-IT#MenuExists)  
-[ReplyMenu](Menus-it-IT#ReplyMenu)  
-[WaitForMenu](Menus-it-IT#WaitForMenu)  
 ## [Menu](Menu-it-IT)  
 [CloseMenu](Menu-it-IT#CloseMenu)  
 [InMenu](Menu-it-IT#InMenu)  
 [MenuExists](Menu-it-IT#MenuExists)  
 [ReplyMenu](Menu-it-IT#ReplyMenu)  
 [WaitForMenu](Menu-it-IT#WaitForMenu)  
+## [Menu](Menus-it-IT)  
+[CloseMenu](Menus-it-IT#CloseMenu)  
+[InMenu](Menus-it-IT#InMenu)  
+[MenuExists](Menus-it-IT#MenuExists)  
+[ReplyMenu](Menus-it-IT#ReplyMenu)  
+[WaitForMenu](Menus-it-IT#WaitForMenu)  
 ## [Messaggi](Messages-it-IT)  
 [AllyMsg](Messages-it-IT#AllyMsg)  
 [CancelPrompt](Messages-it-IT#CancelPrompt)  
@@ -200,6 +200,7 @@ Tradotto da riin4
 [PropertyValue](Properties-it-IT#PropertyValue)  
 [WaitForProperties](Properties-it-IT#WaitForProperties)  
 ## [Scripts](Macros-it-IT)  
+[IsRunning](Macros-it-IT#IsRunning)  
 [PlayMacro](Macros-it-IT#PlayMacro)  
 [Replay](Macros-it-IT#Replay)  
 [Stop](Macros-it-IT#Stop)  

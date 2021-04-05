@@ -1,9 +1,28 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-03-30 오전 6:26:06  
-버전: 0.3.269.306  
+생성된 2021-04-05 오전 5:06:58  
+버전: 0.3.275.307  
 Translated by Mark Hunt & Andy H.  
   
 ## 매크로  
+### IsRunning  
+  
+메서드 시그니처:  
+  
+**Boolean IsRunning(System.String)**  
+  
+#### 파라미터  
+* name: 매크로 이름.  
+  
+설명:  
+  
+**Returns True if the specified macro name is currently running**  
+  
+예시:  
+  
+```python  
+if IsRunning('macro'):  
+```  
+  
 ### PlayMacro  
   
 메서드 시그니처:  
@@ -46,7 +65,7 @@ Replay()
 **Void Stop(System.String)**  
   
 #### 파라미터  
-* name: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
+* name: 매크로 이름. (옵션)  
   
 설명:  
   

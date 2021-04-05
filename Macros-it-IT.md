@@ -1,9 +1,28 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 30/03/2021 06:26:06  
-Versione: 0.3.269.306  
+Generato il 05/04/2021 05:06:58  
+Versione: 0.3.275.307  
 Tradotto da riin4  
   
 ## Scripts  
+### IsRunning  
+  
+Sintassi del comando:  
+  
+**Boolean IsRunning(System.String)**  
+  
+#### Parametri  
+* name: Nome Script.  
+  
+Descrizione:  
+  
+**Returns True if the specified macro name is currently running**  
+  
+Esempio:  
+  
+```python  
+if IsRunning('macro'):  
+```  
+  
 ### PlayMacro  
   
 Sintassi del comando:  
@@ -46,7 +65,7 @@ Sintassi del comando:
 **Void Stop(System.String)**  
   
 #### Parametri  
-* name: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
+* name: Nome Script. (Opzionale)  
   
 Descrizione:  
   

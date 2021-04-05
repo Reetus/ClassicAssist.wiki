@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-03-30 오전 6:26:06  
-버전: 0.3.269.306  
+생성된 2021-04-05 오전 5:06:58  
+버전: 0.3.275.307  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -82,22 +82,23 @@ Translated by Mark Hunt & Andy H.
 [YellowHits](Entity-ko-KR#YellowHits)  
 [Z](Entity-ko-KR#Z)  
 ## [매크로](Macros-ko-KR)  
+[IsRunning](Macros-ko-KR#IsRunning)  
 [PlayMacro](Macros-ko-KR#PlayMacro)  
 [Replay](Macros-ko-KR#Replay)  
 [Stop](Macros-ko-KR#Stop)  
 [StopAll](Macros-ko-KR#StopAll)  
-## [메뉴](Menus-ko-KR)  
-[CloseMenu](Menus-ko-KR#CloseMenu)  
-[InMenu](Menus-ko-KR#InMenu)  
-[MenuExists](Menus-ko-KR#MenuExists)  
-[ReplyMenu](Menus-ko-KR#ReplyMenu)  
-[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메뉴](Menu-ko-KR)  
 [CloseMenu](Menu-ko-KR#CloseMenu)  
 [InMenu](Menu-ko-KR#InMenu)  
 [MenuExists](Menu-ko-KR#MenuExists)  
 [ReplyMenu](Menu-ko-KR#ReplyMenu)  
 [WaitForMenu](Menu-ko-KR#WaitForMenu)  
+## [메뉴](Menus-ko-KR)  
+[CloseMenu](Menus-ko-KR#CloseMenu)  
+[InMenu](Menus-ko-KR#InMenu)  
+[MenuExists](Menus-ko-KR#MenuExists)  
+[ReplyMenu](Menus-ko-KR#ReplyMenu)  
+[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메시지](Messages-ko-KR)  
 [AllyMsg](Messages-ko-KR#AllyMsg)  
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  

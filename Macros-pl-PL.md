@@ -1,9 +1,28 @@
 # Lista komend makr  
-Utworzono na 30.03.2021 06:26:06  
-Wersja: 0.3.269.306  
+Utworzono na 05.04.2021 05:06:58  
+Wersja: 0.3.275.307  
 Aru (ŁCh)  
   
 ## Makra  
+### IsRunning  
+  
+Sygnatura metody:  
+  
+**Boolean IsRunning(System.String)**  
+  
+#### Parametry  
+* name: Nazwa makra.  
+  
+Opis:  
+  
+**Returns True if the specified macro name is currently running**  
+  
+Przykład:  
+  
+```python  
+if IsRunning('macro'):  
+```  
+  
 ### PlayMacro  
   
 Sygnatura metody:  
@@ -46,7 +65,7 @@ Sygnatura metody:
 **Void Stop(System.String)**  
   
 #### Parametry  
-* name: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* name: Nazwa makra. (Opcjonalny)  
   
 Opis:  
   

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 30/03/2021 06:26:06  
-Versione: 0.3.269.306  
+Generato il 05/04/2021 05:06:58  
+Versione: 0.3.275.307  
 Tradotto da riin4  
   
 ## Movimento  
@@ -8,10 +8,12 @@ Tradotto da riin4
   
 Sintassi del comando:  
   
-**Void Pathfind(System.Object)**  
+**Void Pathfind(Int32, Int32, Int32)**  
   
 #### Parametri  
-* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* z: Z Coordinate.  
   
 Descrizione:  
   
@@ -32,12 +34,10 @@ Pathfind('enemy')
   
 Sintassi del comando:  
   
-**Void Pathfind(Int32, Int32, Int32)**  
+**Void Pathfind(System.Object)**  
   
 #### Parametri  
-* x: X Coordinate.  
-* y: Y Coordinate.  
-* z: Z Coordinate.  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
