@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.04.2021 17:00:49  
-Wersja: 0.3.291.317  
+Utworzono na 26.04.2021 19:53:30  
+Wersja: 0.3.296.318  
 Aru (ŁCh)  
   
 ## Akcje  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/21/2021 5:00:49 PM  
-Version: 0.3.291.317  
+Generated on 4/26/2021 7:53:30 PM  
+Version: 0.3.296.318  
   
 ## Lists  
 ### ClearList  
