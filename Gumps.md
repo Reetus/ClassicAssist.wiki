@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/26/2021 7:53:30 PM  
-Version: 0.3.296.318  
+Generated on 4/28/2021 3:02:52 AM  
+Version: 0.3.298.319  
   
 ## Gumps  
 ### CloseGump  

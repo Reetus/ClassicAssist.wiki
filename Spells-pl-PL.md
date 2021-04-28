@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.04.2021 19:53:30  
-Wersja: 0.3.296.318  
+Utworzono na 28.04.2021 03:02:52  
+Wersja: 0.3.298.319  
 Aru (ŁCh)  
   
 ## Czary  
