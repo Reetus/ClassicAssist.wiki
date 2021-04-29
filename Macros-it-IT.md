@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 28/04/2021 07:58:14  
-Versione: 0.3.298.320  
+Generato il 29/04/2021 00:06:55  
+Versione: 0.3.299.321  
 Tradotto da riin4  
   
 ## Scripts  
