@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 29.04.2021 15:12:16  
-Wersja: 0.3.299.322  
+Utworzono na 30.04.2021 01:37:27  
+Wersja: 0.3.300.323  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -147,11 +147,13 @@ Aru (ŁCh)
 [Hotkeys](Main-pl-PL#Hotkeys)  
 [Info](Main-pl-PL#Info)  
 [InvokeVirtue](Main-pl-PL#InvokeVirtue)  
+[Logout](Main-pl-PL#Logout)  
 [MessageBox](Main-pl-PL#MessageBox)  
 [Pause](Main-pl-PL#Pause)  
 [Playing](Main-pl-PL#Playing)  
 [Playing](Main-pl-PL#Playing)  
 [PlaySound](Main-pl-PL#PlaySound)  
+[Quit](Main-pl-PL#Quit)  
 [Resync](Main-pl-PL#Resync)  
 [SetQuietMode](Main-pl-PL#SetQuietMode)  
 [Snapshot](Main-pl-PL#Snapshot)  

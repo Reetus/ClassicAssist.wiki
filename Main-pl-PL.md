@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 29.04.2021 15:12:16  
-Wersja: 0.3.299.322  
+Utworzono na 30.04.2021 01:37:27  
+Wersja: 0.3.300.323  
 Aru (ŁCh)  
   
 ## Główne  
@@ -109,6 +109,22 @@ Przykład:
 InvokeVirtue("Honor")  
 ```  
   
+### Logout  
+  
+Sygnatura metody:  
+  
+**Void Logout()**  
+  
+Opis:  
+  
+**Disconnects from the server and returns to the login screen**  
+  
+Przykład:  
+  
+```python  
+Logout()  
+```  
+  
 ### MessageBox  
   
 Sygnatura metody:  
@@ -152,7 +168,10 @@ Pause(1000)
   
 Sygnatura metody:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parametry  
+* macroname: Nazwa makra.  
   
 Opis:  
   
@@ -168,10 +187,7 @@ if Playing():
   
 Sygnatura metody:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parametry  
-* macroname: Nazwa makra.  
+**Boolean Playing()**  
   
 Opis:  
   
@@ -197,6 +213,22 @@ Przykład:
   
 ```python  
 PlaySound("Bike Horn.wav")  
+```  
+  
+### Quit  
+  
+Sygnatura metody:  
+  
+**Void Quit()**  
+  
+Opis:  
+  
+**Closes the client**  
+  
+Przykład:  
+  
+```python  
+Quit()  
 ```  
   
 ### Resync  

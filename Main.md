@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/29/2021 3:12:16 PM  
-Version: 0.3.299.322  
+Generated on 4/30/2021 1:37:27 AM  
+Version: 0.3.300.323  
   
 ## Main  
 ### DisplayQuestPointer  
@@ -108,6 +108,22 @@ Example:
 InvokeVirtue("Honor")  
 ```  
   
+### Logout  
+  
+Method Signature:  
+  
+**Void Logout()**  
+  
+Description:  
+  
+**Disconnects from the server and returns to the login screen**  
+  
+Example:  
+  
+```python  
+Logout()  
+```  
+  
 ### MessageBox  
   
 Method Signature:  
@@ -151,7 +167,10 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Description:  
   
@@ -167,10 +186,7 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Description:  
   
@@ -196,6 +212,22 @@ Example:
   
 ```python  
 PlaySound("Bike Horn.wav")  
+```  
+  
+### Quit  
+  
+Method Signature:  
+  
+**Void Quit()**  
+  
+Description:  
+  
+**Closes the client**  
+  
+Example:  
+  
+```python  
+Quit()  
 ```  
   
 ### Resync  

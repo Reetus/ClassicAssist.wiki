@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 29/04/2021 15:12:16  
-Versione: 0.3.299.322  
+Generato il 30/04/2021 01:37:27  
+Versione: 0.3.300.323  
 Tradotto da riin4  
   
 ## Principale  
@@ -109,6 +109,22 @@ Esempio:
 InvokeVirtue("Honor")  
 ```  
   
+### Logout  
+  
+Sintassi del comando:  
+  
+**Void Logout()**  
+  
+Descrizione:  
+  
+**Disconnects from the server and returns to the login screen**  
+  
+Esempio:  
+  
+```python  
+Logout()  
+```  
+  
 ### MessageBox  
   
 Sintassi del comando:  
@@ -197,6 +213,22 @@ Esempio:
   
 ```python  
 PlaySound("Bike Horn.wav")  
+```  
+  
+### Quit  
+  
+Sintassi del comando:  
+  
+**Void Quit()**  
+  
+Descrizione:  
+  
+**Closes the client**  
+  
+Esempio:  
+  
+```python  
+Quit()  
 ```  
   
 ### Resync  

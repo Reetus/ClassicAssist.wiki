@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/29/2021 3:12:16 PM  
-Version: 0.3.299.322  
+Generated on 4/30/2021 1:37:27 AM  
+Version: 0.3.300.323  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -156,11 +156,13 @@ Version: 0.3.299.322
 [Hotkeys](Main#Hotkeys)  
 [Info](Main#Info)  
 [InvokeVirtue](Main#InvokeVirtue)  
+[Logout](Main#Logout)  
 [MessageBox](Main#MessageBox)  
 [Pause](Main#Pause)  
 [Playing](Main#Playing)  
 [Playing](Main#Playing)  
 [PlaySound](Main#PlaySound)  
+[Quit](Main#Quit)  
 [Resync](Main#Resync)  
 [SetQuietMode](Main#SetQuietMode)  
 [Snapshot](Main#Snapshot)  

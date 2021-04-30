@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-04-29 오후 3:12:16  
-버전: 0.3.299.322  
+생성된 2021-04-30 오전 1:37:27  
+버전: 0.3.300.323  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -109,6 +109,22 @@ Info("self")
 InvokeVirtue("Honor")  
 ```  
   
+### Logout  
+  
+메서드 시그니처:  
+  
+**Void Logout()**  
+  
+설명:  
+  
+**Disconnects from the server and returns to the login screen**  
+  
+예시:  
+  
+```python  
+Logout()  
+```  
+  
 ### MessageBox  
   
 메서드 시그니처:  
@@ -197,6 +213,22 @@ if Playing():
   
 ```python  
 PlaySound("Bike Horn.wav")  
+```  
+  
+### Quit  
+  
+메서드 시그니처:  
+  
+**Void Quit()**  
+  
+설명:  
+  
+**Closes the client**  
+  
+예시:  
+  
+```python  
+Quit()  
 ```  
   
 ### Resync  
