@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/6/2021 6:32:59 AM  
-Version: 0.4.331  
+Generated on 5/9/2021 6:45:53 AM  
+Version: 0.4.332  
   
 ## Aliases  
 ### FindAlias  
@@ -58,6 +58,25 @@ Example:
   
 ```python  
 PromptAlias("mount")  
+```  
+  
+### PromptMacroAlias  
+  
+Method Signature:  
+  
+**Int32 PromptMacroAlias(System.String)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
+  
+Description:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name, alias is valid only in the current macro.**  
+  
+Example:  
+  
+```python  
+PromptMacroAlias("mount")  
 ```  
   
 ### SetAlias  

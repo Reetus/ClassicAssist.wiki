@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 06/05/2021 06:32:59  
-Versione: 0.4.331  
+Generato il 09/05/2021 06:45:53  
+Versione: 0.4.332  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -25,6 +25,7 @@ Tradotto da riin4
 [FindAlias](Aliases-it-IT#FindAlias)  
 [GetAlias](Aliases-it-IT#GetAlias)  
 [PromptAlias](Aliases-it-IT#PromptAlias)  
+[PromptMacroAlias](Aliases-it-IT#PromptMacroAlias)  
 [SetAlias](Aliases-it-IT#SetAlias)  
 [SetMacroAlias](Aliases-it-IT#SetMacroAlias)  
 [UnsetAlias](Aliases-it-IT#UnsetAlias)  

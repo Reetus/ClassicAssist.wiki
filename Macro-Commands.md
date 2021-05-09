@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/6/2021 6:32:59 AM  
-Version: 0.4.331  
+Generated on 5/9/2021 6:45:53 AM  
+Version: 0.4.332  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -49,6 +49,7 @@ Version: 0.4.331
 [FindAlias](Aliases#FindAlias)  
 [GetAlias](Aliases#GetAlias)  
 [PromptAlias](Aliases#PromptAlias)  
+[PromptMacroAlias](Aliases#PromptMacroAlias)  
 [SetAlias](Aliases#SetAlias)  
 [SetMacroAlias](Aliases#SetMacroAlias)  
 [UnsetAlias](Aliases#UnsetAlias)  

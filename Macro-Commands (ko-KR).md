@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-06 오전 6:32:59  
-버전: 0.4.331  
+생성된 2021-05-09 오전 6:45:54  
+버전: 0.4.332  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -87,18 +87,18 @@ Translated by Mark Hunt & Andy H.
 [Replay](Macros-ko-KR#Replay)  
 [Stop](Macros-ko-KR#Stop)  
 [StopAll](Macros-ko-KR#StopAll)  
-## [메뉴](Menu-ko-KR)  
-[CloseMenu](Menu-ko-KR#CloseMenu)  
-[InMenu](Menu-ko-KR#InMenu)  
-[MenuExists](Menu-ko-KR#MenuExists)  
-[ReplyMenu](Menu-ko-KR#ReplyMenu)  
-[WaitForMenu](Menu-ko-KR#WaitForMenu)  
 ## [메뉴](Menus-ko-KR)  
 [CloseMenu](Menus-ko-KR#CloseMenu)  
 [InMenu](Menus-ko-KR#InMenu)  
 [MenuExists](Menus-ko-KR#MenuExists)  
 [ReplyMenu](Menus-ko-KR#ReplyMenu)  
 [WaitForMenu](Menus-ko-KR#WaitForMenu)  
+## [메뉴](Menu-ko-KR)  
+[CloseMenu](Menu-ko-KR#CloseMenu)  
+[InMenu](Menu-ko-KR#InMenu)  
+[MenuExists](Menu-ko-KR#MenuExists)  
+[ReplyMenu](Menu-ko-KR#ReplyMenu)  
+[WaitForMenu](Menu-ko-KR#WaitForMenu)  
 ## [메시지](Messages-ko-KR)  
 [AllyMsg](Messages-ko-KR#AllyMsg)  
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  
@@ -145,6 +145,7 @@ Translated by Mark Hunt & Andy H.
 [FindAlias](Aliases-ko-KR#FindAlias)  
 [GetAlias](Aliases-ko-KR#GetAlias)  
 [PromptAlias](Aliases-ko-KR#PromptAlias)  
+[PromptMacroAlias](Aliases-ko-KR#PromptMacroAlias)  
 [SetAlias](Aliases-ko-KR#SetAlias)  
 [SetMacroAlias](Aliases-ko-KR#SetMacroAlias)  
 [UnsetAlias](Aliases-ko-KR#UnsetAlias)  

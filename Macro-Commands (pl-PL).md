@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 06.05.2021 06:32:59  
-Wersja: 0.4.331  
+Utworzono na 09.05.2021 06:45:53  
+Wersja: 0.4.332  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -43,6 +43,7 @@ Aru (ŁCh)
 [FindAlias](Aliases-pl-PL#FindAlias)  
 [GetAlias](Aliases-pl-PL#GetAlias)  
 [PromptAlias](Aliases-pl-PL#PromptAlias)  
+[PromptMacroAlias](Aliases-pl-PL#PromptMacroAlias)  
 [SetAlias](Aliases-pl-PL#SetAlias)  
 [SetMacroAlias](Aliases-pl-PL#SetMacroAlias)  
 [UnsetAlias](Aliases-pl-PL#UnsetAlias)  

@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-06 오전 6:32:59  
-버전: 0.4.331  
+생성된 2021-05-09 오전 6:45:54  
+버전: 0.4.332  
 Translated by Mark Hunt & Andy H.  
   
 ## 별명  
@@ -59,6 +59,25 @@ GetAlias("mount")
   
 ```python  
 PromptAlias("mount")  
+```  
+  
+### PromptMacroAlias  
+  
+메서드 시그니처:  
+  
+**Int32 PromptMacroAlias(System.String)**  
+  
+#### 파라미터  
+* aliasname: 이름.  
+  
+설명:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name, alias is valid only in the current macro.**  
+  
+예시:  
+  
+```python  
+PromptMacroAlias("mount")  
 ```  
   
 ### SetAlias  

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 06.05.2021 06:32:59  
-Wersja: 0.4.331  
+Utworzono na 09.05.2021 06:45:53  
+Wersja: 0.4.332  
 Aru (ŁCh)  
   
 ## Aliasy  
@@ -59,6 +59,25 @@ Przykład:
   
 ```python  
 PromptAlias("mount")  
+```  
+  
+### PromptMacroAlias  
+  
+Sygnatura metody:  
+  
+**Int32 PromptMacroAlias(System.String)**  
+  
+#### Parametry  
+* aliasname: Nazwa aliasu.  
+  
+Opis:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name, alias is valid only in the current macro.**  
+  
+Przykład:  
+  
+```python  
+PromptMacroAlias("mount")  
 ```  
   
 ### SetAlias  

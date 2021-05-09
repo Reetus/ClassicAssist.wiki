@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 06/05/2021 06:32:59  
-Versione: 0.4.331  
+Generato il 09/05/2021 06:45:53  
+Versione: 0.4.332  
 Tradotto da riin4  
   
 ## Alias  
@@ -59,6 +59,25 @@ Esempio:
   
 ```python  
 PromptAlias("mount")  
+```  
+  
+### PromptMacroAlias  
+  
+Sintassi del comando:  
+  
+**Int32 PromptMacroAlias(System.String)**  
+  
+#### Parametri  
+* aliasname: Nome Alias.  
+  
+Descrizione:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name, alias is valid only in the current macro.**  
+  
+Esempio:  
+  
+```python  
+PromptMacroAlias("mount")  
 ```  
   
 ### SetAlias  
