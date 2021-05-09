@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 09.05.2021 06:45:53  
-Wersja: 0.4.332  
+Utworzono na 09.05.2021 07:01:20  
+Wersja: 0.4.334  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -89,6 +89,7 @@ Aru (ŁCh)
 [Dead](Entity-pl-PL#Dead)  
 [Dex](Entity-pl-PL#Dex)  
 [DiffHits](Entity-pl-PL#DiffHits)  
+[DiffHitsPercent](Entity-pl-PL#DiffHitsPercent)  
 [DiffWeight](Entity-pl-PL#DiffWeight)  
 [Direction](Entity-pl-PL#Direction)  
 [DirectionTo](Entity-pl-PL#DirectionTo)  

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 09/05/2021 06:45:53  
-Versione: 0.4.332  
+Generato il 09/05/2021 07:01:20  
+Versione: 0.4.334  
 Tradotto da riin4  
   
 ## Gumps  
@@ -187,9 +187,9 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Produces an in-game gump to choose from a list of options
+**Crea un gump per scegliere da una lista di opzioni
 
-Returns a tuple with a boolean signifying whether the OK button was pressed, and the index of the entry selected**  
+Risponde un tuple con un bolean, indicando quando un tasto OK è stato premuto, e l'inidice del valore inserito selezionato**  
   
 Esempio:  
   

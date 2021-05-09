@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-09 오전 6:45:54  
-버전: 0.4.332  
+생성된 2021-05-09 오전 7:01:20  
+버전: 0.4.334  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -236,6 +236,25 @@ if Str() < 100:
 if DiffHits("self") > 50:  
 ```  
   
+### DiffHitsPercent  
+  
+메서드 시그니처:  
+  
+**Double DiffHitsPercent(System.Object)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
+  
+설명:  
+  
+**Returns the given mobiles different between max and currents hits as a percentage, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+예시:  
+  
+```python  
+if DiffHitsPercent("self") > 30: # 70% health  
+```  
+  
 ### DiffWeight  
   
 메서드 시그니처:  
@@ -403,22 +422,22 @@ FindObject("weapon", -1, "backpack")
   
 ```python  
 # Look for a food item from a list and eat 1 if found.
-if not ListExists("food"): 
- CreateList("food") 
- PushList("food", 0x9b7) #bird 
- PushList("food", 0x9d3) #ham 
- PushList("food", 0x97d) #cheese 
- PushList("food", 0x9d0) #apple 
- PushList("food", 0x9eb) #muffin 
- PushList("food", 0x97b) #fishsteak 
- PushList("food", 0x9c0) #sausage 
- PushList("food", 0x9f2) #ribs 
- PushList("food", 0x9d1) #grapes 
- PushList("food", 0x9d2) #peach 
+if not ListExists("food"):
+ CreateList("food")
+ PushList("food", 0x9b7) #bird
+ PushList("food", 0x9d3) #ham
+ PushList("food", 0x97d) #cheese
+ PushList("food", 0x9d0) #apple
+ PushList("food", 0x9eb) #muffin
+ PushList("food", 0x97b) #fishsteak
+ PushList("food", 0x9c0) #sausage
+ PushList("food", 0x9f2) #ribs
+ PushList("food", 0x9d1) #grapes
+ PushList("food", 0x9d2) #peach
 
-for i in GetList("food"): 
- if FindType(i, -1, "backpack"): 
-  UseObject("found") 
+for i in GetList("food"):
+ if FindType(i, -1, "backpack"):
+  UseObject("found")
   break  
 ```  
   

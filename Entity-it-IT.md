@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 09/05/2021 06:45:53  
-Versione: 0.4.332  
+Generato il 09/05/2021 07:01:20  
+Versione: 0.4.334  
 Tradotto da riin4  
   
 ## Elemento  
@@ -235,6 +235,25 @@ Esempio:
 if DiffHits("self") > 50:  
 ```  
   
+### DiffHitsPercent  
+  
+Sintassi del comando:  
+  
+**Double DiffHitsPercent(System.Object)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+  
+Descrizione:  
+  
+**Returns the given mobiles different between max and currents hits as a percentage, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+  
+Esempio:  
+  
+```python  
+if DiffHitsPercent("self") > 30: # 70% health  
+```  
+  
 ### DiffWeight  
   
 Sintassi del comando:  
@@ -402,22 +421,22 @@ Esempio:
   
 ```python  
 # Look for a food item from a list and eat 1 if found.
-if not ListExists("food"): 
- CreateList("food") 
- PushList("food", 0x9b7) #bird 
- PushList("food", 0x9d3) #ham 
- PushList("food", 0x97d) #cheese 
- PushList("food", 0x9d0) #apple 
- PushList("food", 0x9eb) #muffin 
- PushList("food", 0x97b) #fishsteak 
- PushList("food", 0x9c0) #sausage 
- PushList("food", 0x9f2) #ribs 
- PushList("food", 0x9d1) #grapes 
- PushList("food", 0x9d2) #peach 
+if not ListExists("food"):
+ CreateList("food")
+ PushList("food", 0x9b7) #bird
+ PushList("food", 0x9d3) #ham
+ PushList("food", 0x97d) #cheese
+ PushList("food", 0x9d0) #apple
+ PushList("food", 0x9eb) #muffin
+ PushList("food", 0x97b) #fishsteak
+ PushList("food", 0x9c0) #sausage
+ PushList("food", 0x9f2) #ribs
+ PushList("food", 0x9d1) #grapes
+ PushList("food", 0x9d2) #peach
 
-for i in GetList("food"): 
- if FindType(i, -1, "backpack"): 
-  UseObject("found") 
+for i in GetList("food"):
+ if FindType(i, -1, "backpack"):
+  UseObject("found")
   break  
 ```  
   

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 09/05/2021 06:45:53  
-Versione: 0.4.332  
+Generato il 09/05/2021 07:01:20  
+Versione: 0.4.334  
 Tradotto da riin4  
   
 ## Scripts  
@@ -15,7 +15,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns True if the specified macro name is currently running**  
+**Risponde True se lo script scelto è in corso**  
   
 Esempio:  
   
