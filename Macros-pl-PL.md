@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 10.05.2021 23:30:54  
-Wersja: 0.4.336  
+Utworzono na 11.05.2021 00:30:15  
+Wersja: 0.4.337  
 Aru (ŁCh)  
   
 ## Makra  
