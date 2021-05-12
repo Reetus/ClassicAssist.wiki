@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-11 오전 12:30:15  
-버전: 0.4.337  
+생성된 2021-05-12 오후 12:15:47  
+버전: 0.4.338  
 Translated by Mark Hunt & Andy H.  
   
 ## 검프  
@@ -157,12 +157,13 @@ OpenVirtueGump("enemy")
   
 메서드 시그니처:  
   
-**Void ReplyGump(UInt32, Int32, Int32[])**  
+**Void ReplyGump(UInt32, Int32, Int32[], System.Collections.Generic.Dictionary`2[System.Int32,System.String])**  
   
 #### 파라미터  
 * gumpid: 아이템ID/그래픽 예시) 0x3db .  
 * buttonid: 검프버튼 ID.  
 * switches: 정수 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
+* textentries: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
   
 설명:  
   
@@ -181,7 +182,7 @@ ReplyGump(0xff, 0)
 **System.ValueTuple`2[System.Boolean,System.Int32] SelectionPrompt(System.Collections.Generic.IEnumerable`1[System.String], System.String, Boolean)**  
   
 #### 파라미터  
-* options: An array of strings.  
+* options: 매개변수_설명_문자열 배열.  
 * message: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
 * closable: Ture/False 값, 사용 방법에 대한 설명을 보세요. (옵션)  
   

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 11.05.2021 00:30:15  
-Wersja: 0.4.337  
+Utworzono na 12.05.2021 12:15:47  
+Wersja: 0.4.338  
 Aru (ŁCh)  
   
 ## Gumps  
@@ -157,12 +157,13 @@ OpenVirtueGump("enemy")
   
 Sygnatura metody:  
   
-**Void ReplyGump(UInt32, Int32, Int32[])**  
+**Void ReplyGump(UInt32, Int32, Int32[], System.Collections.Generic.Dictionary`2[System.Int32,System.String])**  
   
 #### Parametry  
 * gumpid: ItemId/Grafika np. 0x3db.  
 * buttonid: ID przycisku Gump.  
 * switches: Zmianna typu integer - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* textentries: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   

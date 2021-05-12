@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-11 오전 12:30:15  
-버전: 0.4.337  
+생성된 2021-05-12 오후 12:15:47  
+버전: 0.4.338  
 Translated by Mark Hunt & Andy H.  
   
 ## 목록  
@@ -127,7 +127,7 @@ if ListExists("list"):
   
 #### 파라미터  
 * listname: 리스트 이름.  
-* elementvalue: Element value to remove from list, or 'front' to remove the first item, or 'back' to remove last entry, default 'back'. (옵션)  
+* elementvalue: 매개변수_설명_요소값 전면과 후면. (옵션)  
   
 설명:  
   

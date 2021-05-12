@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-11 오전 12:30:15  
-버전: 0.4.337  
+생성된 2021-05-12 오후 12:15:47  
+버전: 0.4.338  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
@@ -163,7 +163,7 @@ SetOrganizerContainers("Organizer-1", "backpack", "bank")
   
 설명:  
   
-**Enables or disables autobuying of the specified vendor buy list name...**  
+**지정된 이름의 자동구매를 활성화 또는 비활성화합니다.**  
   
 예시:  
   

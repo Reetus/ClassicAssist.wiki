@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/11/2021 12:30:15 AM  
-Version: 0.4.337  
+Generated on 5/12/2021 12:15:47 PM  
+Version: 0.4.338  
   
 ## Gumps  
 ### CloseGump  
@@ -156,12 +156,13 @@ OpenVirtueGump("enemy")
   
 Method Signature:  
   
-**Void ReplyGump(UInt32, Int32, Int32[])**  
+**Void ReplyGump(UInt32, Int32, Int32[], System.Collections.Generic.Dictionary`2[System.Int32,System.String])**  
   
 #### Parameters  
 * gumpid: ItemID / Graphic such as  0x3db.  
 * buttonid: Gump button ID.  
 * switches: Integer value - See description for usage. (Optional)  
+* textentries: Not specified - See description for usage. (Optional)  
   
 Description:  
   

@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-11 오전 12:30:15  
-버전: 0.4.337  
+생성된 2021-05-12 오후 12:15:47  
+버전: 0.4.338  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -117,7 +117,7 @@ InvokeVirtue("Honor")
   
 설명:  
   
-**Disconnects from the server and returns to the login screen**  
+**서버와의 연결을 종료하고 로그인 화면으로 돌아갑니다.**  
   
 예시:  
   
@@ -223,7 +223,7 @@ PlaySound("Bike Horn.wav")
   
 설명:  
   
-**Closes the client**  
+**클라이언트를 닫습니다.**  
   
 예시:  
   
