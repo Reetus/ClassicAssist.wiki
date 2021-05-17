@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/16/2021 11:01:48 AM  
-Version: 0.4.340  
+Generated on 5/17/2021 9:54:55 PM  
+Version: 0.4.341  
   
 ## Journal  
 ### ClearJournal  
