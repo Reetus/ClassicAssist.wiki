@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.05.2021 21:54:55  
-Wersja: 0.4.341  
+Utworzono na 19.05.2021 14:32:38  
+Wersja: 0.4.342  
 Aru (ŁCh)  
   
 ## Poruszanie  
@@ -22,10 +22,10 @@ Opis:
 Przykład:  
   
 ```python  
-#Pathfind to coordinates
+#Znajdywanie drogi do koordynat
 Pathfind(1438, 1630, 20)
 
-#Pathfind to entity
+#Znajdywanie drogi do postaci
 SetEnemy(0x3c9)
 Pathfind('enemy')  
 ```  
@@ -46,10 +46,10 @@ Opis:
 Przykład:  
   
 ```python  
-#Pathfind to coordinates
+#Znajdywanie drogi do koordynat
 Pathfind(1438, 1630, 20)
 
-#Pathfind to entity
+#Znajdywanie drogi do postaci
 SetEnemy(0x3c9)
 Pathfind('enemy')  
 ```  

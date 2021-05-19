@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.05.2021 21:54:55  
-Wersja: 0.4.341  
+Utworzono na 19.05.2021 14:32:38  
+Wersja: 0.4.342  
 Aru (ŁCh)  
   
 ## Cel  
@@ -55,11 +55,11 @@ Opis:
 Przykład:  
   
 ```python  
-#get murderer
+#pobierz morderdę
 GetEnemy(['Murderer'])
-#get closest murderer, any body type
+#pobierz najbliższego mordercę, każdy rodzaj ciała
 GetEnemy(['Murderer'], 'Any', 'Closest')
-#get next any notoriety, humanoid or transformation - unmounted
+#pobierz jakąkolwiek postać, humanoida lub po transformacji - bez mount'a
 GetEnemy(['Any'], 'Both', 'Next', 'Unmounted')  
 ```  
   

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.05.2021 21:54:55  
-Wersja: 0.4.341  
+Utworzono na 19.05.2021 14:32:38  
+Wersja: 0.4.342  
 Aru (ŁCh)  
   
 ## Makra  
@@ -15,7 +15,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Returns True if the specified macro name is currently running**  
+**Zwraca True jeśli podane makro jest obecnie uruchomione**  
   
 Przykład:  
   
@@ -74,9 +74,9 @@ Opis:
 Przykład:  
   
 ```python  
-# Stop the current macro
+# zatrzymanie obecnego makra
 Stop()
-# Stop a macro by name
+# zatrzymanie obecnego makra z podaniem nazwy
 Stop("Background Macro")  
 ```  
   

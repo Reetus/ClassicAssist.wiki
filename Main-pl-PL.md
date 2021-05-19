@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.05.2021 21:54:55  
-Wersja: 0.4.341  
+Utworzono na 19.05.2021 14:32:38  
+Wersja: 0.4.342  
 Aru (ŁCh)  
   
 ## Główne  
@@ -46,7 +46,7 @@ Przykład:
   
 ```python  
 ClearIgnoreList()
-# Hide all corpses on screen
+#Ukrycie wszystkich zwłok na ekranie
 while FindType(0x2006):
  HideEntity('found')
  IgnoreObject('found')  
@@ -117,7 +117,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Disconnects from the server and returns to the login screen**  
+**Odłacza od serwera (zamknięcie połączenia) oraz wraca do ekranu logowania**  
   
 Przykład:  
   
@@ -223,7 +223,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Closes the client**  
+**Zamyka klienta**  
   
 Przykład:  
   
@@ -284,13 +284,13 @@ Opis:
 Przykład:  
   
 ```python  
-# Just the game client area, no delay, default filename
+#Wykonanie zrzutu samego klienta, brak opóźnienia, domyślna nazwa pliku
 Snapshot()
 
-# Fullscreen snapshot, 3 second delay, default filename
+#Wykonanie zrzutu pełnego ekranu, 3 sekundy opóźnienia, domyślna nazwa pliku
 Snapshot(3000, True)
 
-# Client area snapshot, no delay, custom filename
+#Wykonanie zrzutu samego klienta, brak opóźnienia, zdefiniowana nazwa pliku
 Snapshot(0, False, "screenshot.png")  
 ```  
   
@@ -311,9 +311,9 @@ Opis:
 Przykład:  
   
 ```python  
-# default hue
+# domyślny kolor 
 SysMessage("Hello")
-# specifying hue
+# zdefiniowany kolor
 SysMessage("Hello", 35)  
 ```  
   

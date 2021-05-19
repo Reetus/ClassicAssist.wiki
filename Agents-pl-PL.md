@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.05.2021 21:54:55  
-Wersja: 0.4.341  
+Utworzono na 19.05.2021 14:32:38  
+Wersja: 0.4.342  
 Aru (ŁCh)  
   
 ## Agenci  
@@ -163,7 +163,7 @@ Sygnatura metody:
   
 Opis:  
   
-**Enables or disables autobuying of the specified vendor buy list name...**  
+**Włącza lub wyłącza autokupowanie z podanej nazwy listy zakupów dla wybranego vendora**  
   
 Przykład:  
   

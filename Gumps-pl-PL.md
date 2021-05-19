@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.05.2021 21:54:55  
-Wersja: 0.4.341  
+Utworzono na 19.05.2021 14:32:38  
+Wersja: 0.4.342  
 Aru (ŁCh)  
   
 ## Gumps  
@@ -182,15 +182,15 @@ Sygnatura metody:
 **System.ValueTuple`2[System.Boolean,System.Int32] SelectionPrompt(System.Collections.Generic.IEnumerable`1[System.String], System.String, Boolean)**  
   
 #### Parametry  
-* options: An array of strings.  
+* options: lista stringów.  
 * message: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
 * closable: Wartość True/False - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   
-**Produces an in-game gump to choose from a list of options
+**Tworzy gump w grze z wyborem opcji z listy
 
-Returns a tuple with a boolean signifying whether the OK button was pressed, and the index of the entry selected**  
+Zwraca boolean'a oznaczającego czy przycisk OK został wciśnięty oraz index wybranej pozycji z listy**  
   
 Przykład:  
   

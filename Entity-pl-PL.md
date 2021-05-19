@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.05.2021 21:54:55  
-Wersja: 0.4.341  
+Utworzono na 19.05.2021 14:32:38  
+Wersja: 0.4.342  
 Aru (ŁCh)  
   
 ## Entity  
@@ -391,13 +391,13 @@ Opis:
 Przykład:  
   
 ```python  
-# Find on ground
+# znajdź na ziemi
 FindObject("mount")
 
-# Find on ground with range
+# znajdź na ziemi w zakresie kratek
 FindObject("mount", 10)
 
-# Find in container, must specify search level or -1
+# znajdź w kontenerze, trzeba podać poziom szukania albo -1
 FindObject("weapon", -1, "backpack")    
 ```  
   
@@ -421,7 +421,7 @@ Opis:
 Przykład:  
   
 ```python  
-# Look for a food item from a list and eat 1 if found.
+# szuka przedmiotu jedzenia z listy i jeśli znajdzie je 1 sztukę.
 if not ListExists("food"):
  CreateList("food")
  PushList("food", 0x9b7) #bird
