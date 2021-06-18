@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-21 오전 1:31:18  
-버전: 0.4.345  
+생성된 2021-06-18 오전 9:06:50  
+버전: 0.4.346  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -17,7 +17,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Display quest arrow pointer to specified coordinates**  
+**지정된 좌표에 대한 퀘스트 화살표 포인터 표시**  
   
 예시:  
   
@@ -40,7 +40,7 @@ DisplayQuestPointer(1000, 1000, False)
   
 설명:  
   
-**Remove an item/mobile from the screen**  
+**화면에서 아이템/모빌 제거**  
   
 예시:  
   
@@ -279,7 +279,7 @@ SetQuietMode(True)
   
 설명:  
   
-**Take a screenshot of the window**  
+**윈도우 스크린샷 촬영**  
   
 예시:  
   

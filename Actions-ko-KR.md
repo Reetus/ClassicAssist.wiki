@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-21 오전 1:31:18  
-버전: 0.4.345  
+생성된 2021-06-18 오전 9:06:50  
+버전: 0.4.346  
 Translated by Mark Hunt & Andy H.  
   
 ## 행동  
@@ -373,7 +373,7 @@ UseOnce(0xff)
   
 설명:  
   
-**Uses specified item and targets target in one action. Requires server support (OSI / ServUO)**  
+**지정된 아이템 사용 후 한번의 행동으로 타겟을 타겟팅 합니다. 서버 지원 필요(OSI/ServUO)**  
   
 예시:  
   

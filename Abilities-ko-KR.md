@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-21 오전 1:31:18  
-버전: 0.4.345  
+생성된 2021-06-18 오전 9:06:50  
+버전: 0.4.346  
 Translated by Mark Hunt & Andy H.  
   
 ## 특수기  
@@ -12,7 +12,7 @@ Translated by Mark Hunt & Andy H.
   
 설명:  
   
-**Returns True if either the primary or secondary ability is set**  
+**기본 또는 보조 기능이 설정되어 있는 경우 참(Ture)으로 반환**  
   
 예시:  
   

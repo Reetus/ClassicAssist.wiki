@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-21 오전 1:31:18  
-버전: 0.4.345  
+생성된 2021-06-18 오전 9:06:50  
+버전: 0.4.346  
 Translated by Mark Hunt & Andy H.  
   
 ## 검프  
@@ -91,7 +91,7 @@ if InGump(0xf00f, "lethal darts"):
   
 설명:  
   
-**Displays an ingame gump prompting for a message**  
+**메시지에 대한 인게임 검프 프롬프트 표시**  
   
 예시:  
   
@@ -188,9 +188,9 @@ ReplyGump(0xff, 0)
   
 설명:  
   
-**Produces an in-game gump to choose from a list of options
+**옵션 목록에서 선택할 수 있는 게임 내 메뉴(gump)를 생성합니다
 
-Returns a tuple with a boolean signifying whether the OK button was pressed, and the index of the entry selected**  
+OK버튼 클릭 클릭 여부를 나타내는 tuple과 선택된 entry index를 반환합니다.**  
   
 예시:  
   

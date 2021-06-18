@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-21 오전 1:31:18  
-버전: 0.4.345  
+생성된 2021-06-18 오전 9:06:50  
+버전: 0.4.346  
 Translated by Mark Hunt & Andy H.  
   
 ## 별명  
@@ -72,7 +72,7 @@ PromptAlias("mount")
   
 설명:  
   
-**Prompt with an in-game target cursor to supply value for given alias name, alias is valid only in the current macro.**  
+**주어진 별칭 이름에 대한 값을 제공하도록 게임 내 대상 커서로 프롬프트(Prompt)합니다. 별칭은 현재 매크로에서만 유효합니다.**  
   
 예시:  
   

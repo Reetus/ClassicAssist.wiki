@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-21 오전 1:31:18  
-버전: 0.4.345  
+생성된 2021-06-18 오전 9:06:50  
+버전: 0.4.346  
 Translated by Mark Hunt & Andy H.  
   
 ## 타겟  
@@ -281,7 +281,7 @@ TargetTileOffset(0, 1, 0)
   
 설명:  
   
-**Targets the tile at the given offsets relative to the player (automatically targeting trees/cave tiles/water if present)**  
+**플레이어를 기준으로 지정된 오프셋의 타일을 대상으로 합니다. (제공된 경우 나무/나무 타일/물 자동 대상 지정)**  
   
 예시:  
   

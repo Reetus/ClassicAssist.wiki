@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-21 오전 1:31:18  
-버전: 0.4.345  
+생성된 2021-06-18 오전 9:06:50  
+버전: 0.4.346  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
@@ -143,7 +143,7 @@ SetAutolootContainer("backpack")
   
 설명:  
   
-**Set the source and destination for the specified Organizer name**  
+**지정된 오거나이저 이름의 소스 및 대상 설정**  
   
 예시:  
   

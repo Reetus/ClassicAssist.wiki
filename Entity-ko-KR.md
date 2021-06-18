@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-05-21 오전 1:31:18  
-버전: 0.4.345  
+생성된 2021-06-18 오전 9:06:50  
+버전: 0.4.346  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -53,8 +53,7 @@ if Criminal("mount"):
   
 설명:  
   
-**Setup an automated reply to the incoming dye color gump, allowing you to define dye tubs color.
-That command should be added prior to the action that opens the color pick gump.**  
+**염색 튜브 색상을 정의할 수 있도록 들어오는 염색 색상 개체에 대한 자동 응답을 설정합니다.**  
   
 예시:  
   
@@ -282,7 +281,7 @@ if DiffWeight() > 50:
   
 설명:  
   
-**Returns the Direction the given alias/serial is facing**  
+**지정된 별칭/시리얼이 향하는 방향을 반환합니다**  
   
 예시:  
   
@@ -1184,7 +1183,7 @@ if TithingPoints() < 1000:
   
 설명:  
   
-**Uses object in the specified layer, optional parameter for mobile**  
+**지정된 레이어의 개체를 사용하고 모빌의 경우 선택적인 매개변수를 사용합니다. **  
   
 예시:  
   
