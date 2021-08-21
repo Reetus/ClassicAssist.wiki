@@ -1,19 +1,58 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-08-20 오후 11:40:14  
-버전: 0.4.347  
+생성된 2021-08-21 오전 2:01:03  
+버전: 0.4.348  
 Translated by Mark Hunt & Andy H.  
   
 ## 이동  
+### Follow  
+  
+메서드 시그니처:  
+  
+**Void Follow(System.Object)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
+  
+설명:  
+  
+**Instructs ClassicUO to follow the specified alias/serial, supply no parameter to cancel**  
+  
+예시:  
+  
+```python  
+if FindObject('enemy'):
+ Follow('enemy')
+ Attack('enemy')
+else:
+ Follow() # stop following
+Pause(1000)  
+```  
+  
+### Following  
+  
+메서드 시그니처:  
+  
+**Boolean Following()**  
+  
+설명:  
+  
+**Returns True if currently following a target**  
+  
+예시:  
+  
+```python  
+if not Following():
+ Follow('enemy')  
+```  
+  
 ### Pathfind  
   
 메서드 시그니처:  
   
-**Void Pathfind(Int32, Int32, Int32)**  
+**Void Pathfind(System.Object)**  
   
 #### 파라미터  
-* x: X 좌표.  
-* y: Y 좌표.  
-* z: Z 좌표.  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
   
 설명:  
   
@@ -34,10 +73,12 @@ Pathfind('enemy')
   
 메서드 시그니처:  
   
-**Void Pathfind(System.Object)**  
+**Void Pathfind(Int32, Int32, Int32)**  
   
 #### 파라미터  
-* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+* x: X 좌표.  
+* y: Y 좌표.  
+* z: Z 좌표.  
   
 설명:  
   

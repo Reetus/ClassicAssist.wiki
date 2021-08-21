@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/20/2021 11:40:14 PM  
-Version: 0.4.347  
+Generated on 8/21/2021 2:01:03 AM  
+Version: 0.4.348  
   
 ## Main  
 ### DisplayQuestPointer  
@@ -167,10 +167,7 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Description:  
   
@@ -186,7 +183,10 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Description:  
   

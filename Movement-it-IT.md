@@ -1,9 +1,50 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 20/08/2021 23:40:14  
-Versione: 0.4.347  
+Generato il 21/08/2021 02:01:03  
+Versione: 0.4.348  
 Tradotto da riin4  
   
 ## Movimento  
+### Follow  
+  
+Sintassi del comando:  
+  
+**Void Follow(System.Object)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+  
+Descrizione:  
+  
+**Instructs ClassicUO to follow the specified alias/serial, supply no parameter to cancel**  
+  
+Esempio:  
+  
+```python  
+if FindObject('enemy'):
+ Follow('enemy')
+ Attack('enemy')
+else:
+ Follow() # stop following
+Pause(1000)  
+```  
+  
+### Following  
+  
+Sintassi del comando:  
+  
+**Boolean Following()**  
+  
+Descrizione:  
+  
+**Returns True if currently following a target**  
+  
+Esempio:  
+  
+```python  
+if not Following():
+ Follow('enemy')  
+```  
+  
 ### Pathfind  
   
 Sintassi del comando:  

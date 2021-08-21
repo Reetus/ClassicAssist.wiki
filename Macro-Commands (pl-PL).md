@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 20.08.2021 23:40:14  
-Wersja: 0.4.347  
+Utworzono na 21.08.2021 02:01:03  
+Wersja: 0.4.348  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -209,6 +209,8 @@ Aru (ŁCh)
 [ReplyMenu](Menu-pl-PL#ReplyMenu)  
 [WaitForMenu](Menu-pl-PL#WaitForMenu)  
 ## [Poruszanie](Movement-pl-PL)  
+[Follow](Movement-pl-PL#Follow)  
+[Following](Movement-pl-PL#Following)  
 [Pathfind](Movement-pl-PL#Pathfind)  
 [Pathfind](Movement-pl-PL#Pathfind)  
 [Run](Movement-pl-PL#Run)  

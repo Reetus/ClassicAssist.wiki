@@ -1,8 +1,49 @@
 # ClassicAssist Macro Commands  
-Generated on 8/20/2021 11:40:14 PM  
-Version: 0.4.347  
+Generated on 8/21/2021 2:01:03 AM  
+Version: 0.4.348  
   
 ## Movement  
+### Follow  
+  
+Method Signature:  
+  
+**Void Follow(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self". (Optional)  
+  
+Description:  
+  
+**Instructs ClassicUO to follow the specified alias/serial, supply no parameter to cancel**  
+  
+Example:  
+  
+```python  
+if FindObject('enemy'):
+ Follow('enemy')
+ Attack('enemy')
+else:
+ Follow() # stop following
+Pause(1000)  
+```  
+  
+### Following  
+  
+Method Signature:  
+  
+**Boolean Following()**  
+  
+Description:  
+  
+**Returns True if currently following a target**  
+  
+Example:  
+  
+```python  
+if not Following():
+ Follow('enemy')  
+```  
+  
 ### Pathfind  
   
 Method Signature:  

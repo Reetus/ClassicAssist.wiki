@@ -1,9 +1,50 @@
 # Lista komend makr  
-Utworzono na 20.08.2021 23:40:14  
-Wersja: 0.4.347  
+Utworzono na 21.08.2021 02:01:03  
+Wersja: 0.4.348  
 Aru (ŁCh)  
   
 ## Poruszanie  
+### Follow  
+  
+Sygnatura metody:  
+  
+**Void Follow(System.Object)**  
+  
+#### Parametry  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
+  
+Opis:  
+  
+**Instructs ClassicUO to follow the specified alias/serial, supply no parameter to cancel**  
+  
+Przykład:  
+  
+```python  
+if FindObject('enemy'):
+ Follow('enemy')
+ Attack('enemy')
+else:
+ Follow() # stop following
+Pause(1000)  
+```  
+  
+### Following  
+  
+Sygnatura metody:  
+  
+**Boolean Following()**  
+  
+Opis:  
+  
+**Returns True if currently following a target**  
+  
+Przykład:  
+  
+```python  
+if not Following():
+ Follow('enemy')  
+```  
+  
 ### Pathfind  
   
 Sygnatura metody:  

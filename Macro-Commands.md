@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/20/2021 11:40:14 PM  
-Version: 0.4.347  
+Generated on 8/21/2021 2:01:03 AM  
+Version: 0.4.348  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -192,6 +192,8 @@ Version: 0.4.347
 [WhisperMsg](Messages#WhisperMsg)  
 [YellMsg](Messages#YellMsg)  
 ## [Movement](Movement)  
+[Follow](Movement#Follow)  
+[Following](Movement#Following)  
 [Pathfind](Movement#Pathfind)  
 [Pathfind](Movement#Pathfind)  
 [Run](Movement#Run)  

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 20/08/2021 23:40:14  
-Versione: 0.4.347  
+Generato il 21/08/2021 02:01:03  
+Versione: 0.4.348  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -174,6 +174,8 @@ Tradotto da riin4
 [WhisperMsg](Messages-it-IT#WhisperMsg)  
 [YellMsg](Messages-it-IT#YellMsg)  
 ## [Movimento](Movement-it-IT)  
+[Follow](Movement-it-IT#Follow)  
+[Following](Movement-it-IT#Following)  
 [Pathfind](Movement-it-IT#Pathfind)  
 [Pathfind](Movement-it-IT#Pathfind)  
 [Run](Movement-it-IT#Run)  
