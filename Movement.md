@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/21/2021 2:01:03 AM  
-Version: 0.4.348  
+Generated on 8/22/2021 11:50:45 PM  
+Version: 0.4.349  
   
 ## Movement  
 ### Follow  
@@ -92,6 +92,28 @@ Pathfind(1438, 1630, 20)
 #Pathfind to entity
 SetEnemy(0x3c9)
 Pathfind('enemy')  
+```  
+  
+### Pathfinding  
+  
+Method Signature:  
+  
+**Boolean Pathfinding()**  
+  
+Description:  
+  
+**Returns True if ClassicUO is currently pathfinding**  
+  
+Example:  
+  
+```python  
+Pathfind('enemy')
+Pause(25) # there is a delay between calling Pathfind() and Pathfinding() being True
+
+while Pathfinding():
+ Pause(50)
+ 
+HeadMsg("die scum", "self")  
 ```  
   
 ### Run  

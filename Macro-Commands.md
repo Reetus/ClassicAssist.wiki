@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/21/2021 2:01:03 AM  
-Version: 0.4.348  
+Generated on 8/22/2021 11:50:45 PM  
+Version: 0.4.349  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -196,6 +196,7 @@ Version: 0.4.348
 [Following](Movement#Following)  
 [Pathfind](Movement#Pathfind)  
 [Pathfind](Movement#Pathfind)  
+[Pathfinding](Movement#Pathfinding)  
 [Run](Movement#Run)  
 [SetForceWalk](Movement#SetForceWalk)  
 [ToggleForceWalk](Movement#ToggleForceWalk)  

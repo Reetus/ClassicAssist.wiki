@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/08/2021 02:01:03  
-Versione: 0.4.348  
+Generato il 22/08/2021 23:50:45  
+Versione: 0.4.349  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -178,6 +178,7 @@ Tradotto da riin4
 [Following](Movement-it-IT#Following)  
 [Pathfind](Movement-it-IT#Pathfind)  
 [Pathfind](Movement-it-IT#Pathfind)  
+[Pathfinding](Movement-it-IT#Pathfinding)  
 [Run](Movement-it-IT#Run)  
 [SetForceWalk](Movement-it-IT#SetForceWalk)  
 [ToggleForceWalk](Movement-it-IT#ToggleForceWalk)  

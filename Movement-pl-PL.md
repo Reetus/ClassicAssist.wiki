@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.08.2021 02:01:03  
-Wersja: 0.4.348  
+Utworzono na 22.08.2021 23:50:45  
+Wersja: 0.4.349  
 Aru (ŁCh)  
   
 ## Poruszanie  
@@ -93,6 +93,28 @@ Pathfind(1438, 1630, 20)
 #Znajdywanie drogi do postaci
 SetEnemy(0x3c9)
 Pathfind('enemy')  
+```  
+  
+### Pathfinding  
+  
+Sygnatura metody:  
+  
+**Boolean Pathfinding()**  
+  
+Opis:  
+  
+**Returns True if ClassicUO is currently pathfinding**  
+  
+Przykład:  
+  
+```python  
+Pathfind('enemy')
+Pause(25) # there is a delay between calling Pathfind() and Pathfinding() being True
+
+while Pathfinding():
+ Pause(50)
+ 
+HeadMsg("die scum", "self")  
 ```  
   
 ### Run  

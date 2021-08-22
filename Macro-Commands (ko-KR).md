@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-08-21 오전 2:01:03  
-버전: 0.4.348  
+생성된 2021-08-22 오후 11:50:45  
+버전: 0.4.349  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -88,18 +88,18 @@ Translated by Mark Hunt & Andy H.
 [Replay](Macros-ko-KR#Replay)  
 [Stop](Macros-ko-KR#Stop)  
 [StopAll](Macros-ko-KR#StopAll)  
-## [메뉴](Menu-ko-KR)  
-[CloseMenu](Menu-ko-KR#CloseMenu)  
-[InMenu](Menu-ko-KR#InMenu)  
-[MenuExists](Menu-ko-KR#MenuExists)  
-[ReplyMenu](Menu-ko-KR#ReplyMenu)  
-[WaitForMenu](Menu-ko-KR#WaitForMenu)  
 ## [메뉴](Menus-ko-KR)  
 [CloseMenu](Menus-ko-KR#CloseMenu)  
 [InMenu](Menus-ko-KR#InMenu)  
 [MenuExists](Menus-ko-KR#MenuExists)  
 [ReplyMenu](Menus-ko-KR#ReplyMenu)  
 [WaitForMenu](Menus-ko-KR#WaitForMenu)  
+## [메뉴](Menu-ko-KR)  
+[CloseMenu](Menu-ko-KR#CloseMenu)  
+[InMenu](Menu-ko-KR#InMenu)  
+[MenuExists](Menu-ko-KR#MenuExists)  
+[ReplyMenu](Menu-ko-KR#ReplyMenu)  
+[WaitForMenu](Menu-ko-KR#WaitForMenu)  
 ## [메시지](Messages-ko-KR)  
 [AllyMsg](Messages-ko-KR#AllyMsg)  
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  
@@ -177,6 +177,7 @@ Translated by Mark Hunt & Andy H.
 [Following](Movement-ko-KR#Following)  
 [Pathfind](Movement-ko-KR#Pathfind)  
 [Pathfind](Movement-ko-KR#Pathfind)  
+[Pathfinding](Movement-ko-KR#Pathfinding)  
 [Run](Movement-ko-KR#Run)  
 [SetForceWalk](Movement-ko-KR#SetForceWalk)  
 [ToggleForceWalk](Movement-ko-KR#ToggleForceWalk)  

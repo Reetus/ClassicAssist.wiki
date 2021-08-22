@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/08/2021 02:01:03  
-Versione: 0.4.348  
+Generato il 22/08/2021 23:50:45  
+Versione: 0.4.349  
 Tradotto da riin4  
   
 ## Movimento  
@@ -93,6 +93,28 @@ Pathfind(1438, 1630, 20)
 #Pathfind to entity
 SetEnemy(0x3c9)
 Pathfind('enemy')  
+```  
+  
+### Pathfinding  
+  
+Sintassi del comando:  
+  
+**Boolean Pathfinding()**  
+  
+Descrizione:  
+  
+**Returns True if ClassicUO is currently pathfinding**  
+  
+Esempio:  
+  
+```python  
+Pathfind('enemy')
+Pause(25) # there is a delay between calling Pathfind() and Pathfinding() being True
+
+while Pathfinding():
+ Pause(50)
+ 
+HeadMsg("die scum", "self")  
 ```  
   
 ### Run  
