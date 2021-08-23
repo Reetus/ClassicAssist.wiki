@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/22/2021 11:50:45 PM  
-Version: 0.4.349  
+Generated on 8/23/2021 5:27:18 AM  
+Version: 0.4.350  
   
 ## Main  
 ### DisplayQuestPointer  

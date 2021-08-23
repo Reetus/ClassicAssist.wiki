@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-08-22 오후 11:50:45  
-버전: 0.4.349  
+생성된 2021-08-23 오전 5:27:18  
+버전: 0.4.350  
 Translated by Mark Hunt & Andy H.  
   
 ## 목록  
@@ -46,7 +46,7 @@ CreateList("list")
   
 메서드 시그니처:  
   
-**Int32[] GetList(System.String)**  
+**System.Object[] GetList(System.String)**  
   
 #### 파라미터  
 * listname: 리스트 이름.  
@@ -65,7 +65,7 @@ GetList("list")
   
 메서드 시그니처:  
   
-**Boolean InList(System.String, Int32)**  
+**Boolean InList(System.String, System.Object)**  
   
 #### 파라미터  
 * listname: 리스트 이름.  
@@ -123,7 +123,7 @@ if ListExists("list"):
   
 메서드 시그니처:  
   
-**Int32 PopList(System.String, System.String)**  
+**Int32 PopList(System.String, System.Object)**  
   
 #### 파라미터  
 * listname: 리스트 이름.  
@@ -155,7 +155,7 @@ for x in GetList("hippies"):
   
 메서드 시그니처:  
   
-**Void PushList(System.String, Int32)**  
+**Void PushList(System.String, System.Object)**  
   
 #### 파라미터  
 * listname: 리스트 이름.  

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 22.08.2021 23:50:45  
-Wersja: 0.4.349  
+Utworzono na 23.08.2021 05:27:18  
+Wersja: 0.4.350  
 Aru (ŁCh)  
   
 ## Listy  
@@ -46,7 +46,7 @@ CreateList("list")
   
 Sygnatura metody:  
   
-**Int32[] GetList(System.String)**  
+**System.Object[] GetList(System.String)**  
   
 #### Parametry  
 * listname: Nazwa listy.  
@@ -65,7 +65,7 @@ GetList("list")
   
 Sygnatura metody:  
   
-**Boolean InList(System.String, Int32)**  
+**Boolean InList(System.String, System.Object)**  
   
 #### Parametry  
 * listname: Nazwa listy.  
@@ -123,7 +123,7 @@ if ListExists("list"):
   
 Sygnatura metody:  
   
-**Int32 PopList(System.String, System.String)**  
+**Int32 PopList(System.String, System.Object)**  
   
 #### Parametry  
 * listname: Nazwa listy.  
@@ -155,7 +155,7 @@ for x in GetList("hippies"):
   
 Sygnatura metody:  
   
-**Void PushList(System.String, Int32)**  
+**Void PushList(System.String, System.Object)**  
   
 #### Parametry  
 * listname: Nazwa listy.  

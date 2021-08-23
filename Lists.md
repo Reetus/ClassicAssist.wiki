@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/22/2021 11:50:45 PM  
-Version: 0.4.349  
+Generated on 8/23/2021 5:27:18 AM  
+Version: 0.4.350  
   
 ## Lists  
 ### ClearList  
@@ -45,7 +45,7 @@ CreateList("list")
   
 Method Signature:  
   
-**Int32[] GetList(System.String)**  
+**System.Object[] GetList(System.String)**  
   
 #### Parameters  
 * listname: List name.  
@@ -64,7 +64,7 @@ GetList("list")
   
 Method Signature:  
   
-**Boolean InList(System.String, Int32)**  
+**Boolean InList(System.String, System.Object)**  
   
 #### Parameters  
 * listname: List name.  
@@ -122,7 +122,7 @@ if ListExists("list"):
   
 Method Signature:  
   
-**Int32 PopList(System.String, System.String)**  
+**Int32 PopList(System.String, System.Object)**  
   
 #### Parameters  
 * listname: List name.  
@@ -154,7 +154,7 @@ for x in GetList("hippies"):
   
 Method Signature:  
   
-**Void PushList(System.String, Int32)**  
+**Void PushList(System.String, System.Object)**  
   
 #### Parameters  
 * listname: List name.  

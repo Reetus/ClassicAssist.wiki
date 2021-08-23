@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 22/08/2021 23:50:45  
-Versione: 0.4.349  
+Generato il 23/08/2021 05:27:18  
+Versione: 0.4.350  
 Tradotto da riin4  
   
 ## Liste  
@@ -46,7 +46,7 @@ CreateList("list")
   
 Sintassi del comando:  
   
-**Int32[] GetList(System.String)**  
+**System.Object[] GetList(System.String)**  
   
 #### Parametri  
 * listname: Nome Lista.  
@@ -65,7 +65,7 @@ GetList("list")
   
 Sintassi del comando:  
   
-**Boolean InList(System.String, Int32)**  
+**Boolean InList(System.String, System.Object)**  
   
 #### Parametri  
 * listname: Nome Lista.  
@@ -123,7 +123,7 @@ if ListExists("list"):
   
 Sintassi del comando:  
   
-**Int32 PopList(System.String, System.String)**  
+**Int32 PopList(System.String, System.Object)**  
   
 #### Parametri  
 * listname: Nome Lista.  
@@ -155,7 +155,7 @@ for x in GetList("hippies"):
   
 Sintassi del comando:  
   
-**Void PushList(System.String, Int32)**  
+**Void PushList(System.String, System.Object)**  
   
 #### Parametri  
 * listname: Nome Lista.  
