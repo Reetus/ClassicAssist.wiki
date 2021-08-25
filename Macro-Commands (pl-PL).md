@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.08.2021 00:59:17  
-Wersja: 0.4.352  
+Utworzono na 25.08.2021 23:11:47  
+Wersja: 0.4.353  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -75,6 +75,7 @@ Aru (ŁCh)
 ## [Dziennik](Journal-pl-PL)  
 [ClearJournal](Journal-pl-PL#ClearJournal)  
 [InJournal](Journal-pl-PL#InJournal)  
+[WaitForJournal](Journal-pl-PL#WaitForJournal)  
 [WaitForJournal](Journal-pl-PL#WaitForJournal)  
 ## [Entity](Entity-pl-PL)  
 [AddFriend](Entity-pl-PL#AddFriend)  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/25/2021 12:59:17 AM  
-Version: 0.4.352  
+Generated on 8/25/2021 11:11:47 PM  
+Version: 0.4.353  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -135,6 +135,7 @@ Version: 0.4.352
 ## [Journal](Journal)  
 [ClearJournal](Journal#ClearJournal)  
 [InJournal](Journal#InJournal)  
+[WaitForJournal](Journal#WaitForJournal)  
 [WaitForJournal](Journal#WaitForJournal)  
 ## [Lists](Lists)  
 [ClearList](Lists#ClearList)  

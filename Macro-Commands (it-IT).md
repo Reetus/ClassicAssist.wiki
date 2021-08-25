@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/08/2021 00:59:17  
-Versione: 0.4.352  
+Generato il 25/08/2021 23:11:47  
+Versione: 0.4.353  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -136,6 +136,7 @@ Tradotto da riin4
 ## [Journal](Journal-it-IT)  
 [ClearJournal](Journal-it-IT#ClearJournal)  
 [InJournal](Journal-it-IT#InJournal)  
+[WaitForJournal](Journal-it-IT#WaitForJournal)  
 [WaitForJournal](Journal-it-IT#WaitForJournal)  
 ## [Liste](Lists-it-IT)  
 [ClearList](Lists-it-IT#ClearList)  

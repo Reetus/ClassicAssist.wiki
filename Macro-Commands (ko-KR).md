@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-08-25 오전 12:59:17  
-버전: 0.4.352  
+생성된 2021-08-25 오후 11:11:47  
+버전: 0.4.353  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -186,6 +186,7 @@ Translated by Mark Hunt & Andy H.
 ## [저널](Journal-ko-KR)  
 [ClearJournal](Journal-ko-KR#ClearJournal)  
 [InJournal](Journal-ko-KR#InJournal)  
+[WaitForJournal](Journal-ko-KR#WaitForJournal)  
 [WaitForJournal](Journal-ko-KR#WaitForJournal)  
 ## [주문](Spells-ko-KR)  
 [Cast](Spells-ko-KR#Cast)  

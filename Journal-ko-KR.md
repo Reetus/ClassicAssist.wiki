@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-08-25 오전 12:59:17  
-버전: 0.4.352  
+생성된 2021-08-25 오후 11:11:47  
+버전: 0.4.353  
 Translated by Mark Hunt & Andy H.  
   
 ## 저널  
@@ -50,6 +50,27 @@ if InJournal("town guards", "system"):
   
 ```python  
 if WaitForJournal("town guards", 5000, "system"):  
+```  
+  
+### WaitForJournal  
+  
+메서드 시그니처:  
+  
+**System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
+  
+설명:  
+  
+**Wait up the given timeout for one of any of provided array of string to appear in journal**  
+  
+예시:  
+  
+```python  
+(idx, text) = WaitForJournal(['sex', 'drugs'], 5000)
+
+if idx != None:
+ print "Found text '{}' at index {}".format(text, idx)
+else:
+ print 'None of them were found :('  
 ```  
   
 

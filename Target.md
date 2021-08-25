@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/25/2021 12:59:17 AM  
-Version: 0.4.352  
+Generated on 8/25/2021 11:11:47 PM  
+Version: 0.4.353  
   
 ## Target  
 ### CancelTarget  

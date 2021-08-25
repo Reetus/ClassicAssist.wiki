@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.08.2021 00:59:17  
-Wersja: 0.4.352  
+Utworzono na 25.08.2021 23:11:47  
+Wersja: 0.4.353  
 Aru (ŁCh)  
   
 ## Dziennik  
@@ -34,6 +34,27 @@ Przykład:
   
 ```python  
 if InJournal("town guards", "system"):  
+```  
+  
+### WaitForJournal  
+  
+Sygnatura metody:  
+  
+**System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
+  
+Opis:  
+  
+**Wait up the given timeout for one of any of provided array of string to appear in journal**  
+  
+Przykład:  
+  
+```python  
+(idx, text) = WaitForJournal(['sex', 'drugs'], 5000)
+
+if idx != None:
+ print "Found text '{}' at index {}".format(text, idx)
+else:
+ print 'None of them were found :('  
 ```  
   
 ### WaitForJournal  

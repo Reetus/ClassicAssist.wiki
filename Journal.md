@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 8/25/2021 12:59:17 AM  
-Version: 0.4.352  
+Generated on 8/25/2021 11:11:47 PM  
+Version: 0.4.353  
   
 ## Journal  
 ### ClearJournal  
@@ -49,6 +49,27 @@ Example:
   
 ```python  
 if WaitForJournal("town guards", 5000, "system"):  
+```  
+  
+### WaitForJournal  
+  
+Method Signature:  
+  
+**System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
+  
+Description:  
+  
+**Wait up the given timeout for one of any of provided array of string to appear in journal**  
+  
+Example:  
+  
+```python  
+(idx, text) = WaitForJournal(['sex', 'drugs'], 5000)
+
+if idx != None:
+ print "Found text '{}' at index {}".format(text, idx)
+else:
+ print 'None of them were found :('  
 ```  
   
 
