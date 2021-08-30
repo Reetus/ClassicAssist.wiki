@@ -1,0 +1,136 @@
+# Seznam příkazů ClassicAssist  
+Generováno na 30.08.2021 14:05:47  
+Verze: 0.4.354  
+PoodyCZ(Dorchaide)  
+  
+## Dovednosti  
+### SetSkill  
+  
+Podpis metody:  
+  
+**Void SetSkill(System.String, System.String)**  
+  
+#### Parametry  
+* skill: Název dovednosti.  
+* status: Stav zámku - "up", "down" nebo "locked". Viz také: [LockStatus](#LockStatus)  
+  
+Popis:  
+  
+**Nastaví zámek dané dovednosti, "up", "down", nebo "locked".**  
+  
+Příklad:  
+  
+```python  
+SetSkill("hiding", "locked")  
+```  
+  
+### SetStatus  
+  
+Podpis metody:  
+  
+**Void SetStatus(System.String, System.String)**  
+  
+#### Parametry  
+* stat: Řetězec - viz popisek. Viz také: [StatType](#StatType)  
+* lockstatus: Stav zámku - "up", "down" nebo "locked". Viz také: [LockStatus](#LockStatus)  
+  
+Popis:  
+  
+**Nastaví zámek statu, "up", "down" nebo "locked".**  
+  
+Příklad:  
+  
+```python  
+SetStatus('str', 'locked')  
+```  
+  
+### Skill  
+  
+Podpis metody:  
+  
+**Double Skill(System.String)**  
+  
+#### Parametry  
+* name: Název dovednosti.  
+  
+Popis:  
+  
+**Vrátí základní hodnotu dané dovednosti.**  
+  
+Příklad:  
+  
+```python  
+if Skill("hiding") < 100:  
+```  
+  
+### SkillCap  
+  
+Podpis metody:  
+  
+**Double SkillCap(System.String)**  
+  
+#### Parametry  
+* name: Název dovednosti.  
+  
+Popis:  
+  
+**Vrátí skillcap dané dovednosti**  
+  
+Příklad:  
+  
+```python  
+if SkillCap("Blacksmithy") == 120:  
+```  
+  
+### SkillState  
+  
+Podpis metody:  
+  
+**System.String SkillState(System.String)**  
+  
+#### Parametry  
+* name: Název dovednosti.  
+  
+Popis:  
+  
+**Vrátí stav zámku dané dovednosti, "up", "down", nebo "locked".**  
+  
+Příklad:  
+  
+```python  
+if SkillState("hiding') == "locked":  
+```  
+  
+### UseSkill  
+  
+Podpis metody:  
+  
+**Void UseSkill(System.String)**  
+  
+#### Parametry  
+* skill: Název dovednosti.  
+  
+Popis:  
+  
+**Vyvolá danou dovednost.**  
+  
+Příklad:  
+  
+```python  
+UseSkill("Hiding")  
+```  
+  
+
+
+
+## Typy  
+### LockStatus  
+* Up  
+* Down  
+* Locked  
+  
+### StatType  
+* Str  
+* Dex  
+* Int  
+  

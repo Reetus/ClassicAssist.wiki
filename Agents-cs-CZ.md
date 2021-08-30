@@ -1,0 +1,200 @@
+# Seznam příkazů ClassicAssist  
+Generováno na 30.08.2021 14:05:47  
+Verze: 0.4.354  
+PoodyCZ(Dorchaide)  
+  
+## Agenti  
+### Counter  
+  
+Podpis metody:  
+  
+**Int32 Counter(System.String)**  
+  
+#### Parametry  
+* name: Název agenta.  
+  
+Popis:  
+  
+**Vrátí počet daného počítadla.**  
+  
+Příklad:  
+  
+```python  
+Counter("bm")  
+```  
+  
+### Dress  
+  
+Podpis metody:  
+  
+**Void Dress(System.String)**  
+  
+#### Parametry  
+* name: Název agenta. (Volitelný)  
+  
+Popis:  
+  
+**Oblékne všechny předměty definované v agentu oblékání.**  
+  
+Příklad:  
+  
+```python  
+Dress("Dress-1")  
+```  
+  
+### DressConfig  
+  
+Podpis metody:  
+  
+**Void DressConfig()**  
+  
+Popis:  
+  
+**Přidá všechny oblečené předměty do dočasného seznamu, který je po vypnutí klienta smazán.**  
+  
+Příklad:  
+  
+```python  
+DressConfig()  
+```  
+  
+### Dressing  
+  
+Podpis metody:  
+  
+**Boolean Dressing()**  
+  
+Popis:  
+  
+**Vrátí True pokud agent oblékání právě obléká nebo svléká.**  
+  
+Příklad:  
+  
+```python  
+if Dressing():  
+```  
+  
+### Organizer  
+  
+Podpis metody:  
+  
+**Void Organizer(System.String, System.Object, System.Object)**  
+  
+#### Parametry  
+* name: Název agenta.  
+* sourcecontainer: Serial entinty jako číslo nebo hex, nebo alias jako např. "self". (Volitelný)  
+* destinationcontainer: Serial entinty jako číslo nebo hex, nebo alias jako např. "self". (Volitelný)  
+  
+Popis:  
+  
+**Spustí agenta organizování.**  
+  
+Příklad:  
+  
+```python  
+Organizer("Organizer-1")  
+```  
+  
+### Organizing  
+  
+Podpis metody:  
+  
+**Boolean Organizing()**  
+  
+Popis:  
+  
+**Vrátí True pokud právě běží agent organizování.**  
+  
+Příklad:  
+  
+```python  
+if Organizing():  
+```  
+  
+### SetAutolootContainer  
+  
+Podpis metody:  
+  
+**Void SetAutolootContainer(System.Object)**  
+  
+#### Parametry  
+* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
+  
+Popis:  
+  
+**Nastaví kontejner pro autoloot agenta.**  
+  
+Příklad:  
+  
+```python  
+SetAutolootContainer("backpack")  
+```  
+  
+### SetOrganizerContainers  
+  
+Podpis metody:  
+  
+**Void SetOrganizerContainers(System.String, System.Object, System.Object)**  
+  
+#### Parametry  
+* entryname: Název agenta.  
+* sourcecontainer: Serial entinty jako číslo nebo hex, nebo alias jako např. "self". (Volitelný)  
+* destinationcontainer: Serial entinty jako číslo nebo hex, nebo alias jako např. "self". (Volitelný)  
+  
+Popis:  
+  
+**Nastaví zdroj a cíl pro daný organizér**  
+  
+Příklad:  
+  
+```python  
+SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetVendorBuyAutoBuy  
+  
+Podpis metody:  
+  
+**Void SetVendorBuyAutoBuy(System.String, System.String)**  
+  
+#### Parametry  
+* listname: Název seznamu.  
+* onoff: "on" nebo "off". (Volitelný)  
+  
+Popis:  
+  
+**Zapne nebo vypne automatické nakupování od daného vendora...**  
+  
+Příklad:  
+  
+```python  
+# zapnout
+SetVendorBuyAutoBuy("regs", "on")
+# vypnout
+SetVendorBuyAutoBuy("regs", "off")
+# přepne on/off
+SetVendorBuyAutoBuy("regs")  
+```  
+  
+### Undress  
+  
+Podpis metody:  
+  
+**Void Undress(System.String)**  
+  
+#### Parametry  
+* name: Název agenta.  
+  
+Popis:  
+  
+**Svlékne všechny předměty definované v agentu oblékání.**  
+  
+Příklad:  
+  
+```python  
+Undress("Dress-1")  
+```  
+  
+
+
+
