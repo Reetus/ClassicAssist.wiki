@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 03/09/2021 09:04:49  
-Versione: 0.4.357  
+Generato il 05/09/2021 01:50:31  
+Versione: 0.4.358  
 Tradotto da riin4  
   
 ## Skills  
@@ -48,10 +48,11 @@ SetStatus('str', 'locked')
   
 Sintassi del comando:  
   
-**Double Skill(System.String)**  
+**Double Skill(System.String, Boolean)**  
   
 #### Parametri  
 * name: Nome Skill.  
+* baseskill: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   

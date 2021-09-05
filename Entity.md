@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 9/3/2021 9:04:49 AM  
-Version: 0.4.357  
+Generated on 9/5/2021 1:50:31 AM  
+Version: 0.4.358  
   
 ## Entity  
 ### AddFriend  
@@ -966,7 +966,7 @@ MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)
   
 Method Signature:  
   
-**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
+**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
   
 #### Parameters  
 * id: ItemID / Graphic such as  0x3db.  
@@ -975,6 +975,8 @@ Method Signature:
 * yoffset: Y Coordinate offset.  
 * zoffset: Z Coordinate offset.  
 * amount: Integer representing an amount, ie 10. (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
+* range: Distance. (Optional)  
   
 Description:  
   

@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-09-03 오전 9:04:49  
-버전: 0.4.357  
+생성된 2021-09-05 오전 1:50:31  
+버전: 0.4.358  
 Translated by Mark Hunt & Andy H.  
   
 ## 스킬  
@@ -48,10 +48,11 @@ SetStatus('str', 'locked')
   
 메서드 시그니처:  
   
-**Double Skill(System.String)**  
+**Double Skill(System.String, Boolean)**  
   
 #### 파라미터  
 * name: 스킬 이름.  
+* baseskill: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
   
 설명:  
   

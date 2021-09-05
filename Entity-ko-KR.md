@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-09-03 오전 9:04:49  
-버전: 0.4.357  
+생성된 2021-09-05 오전 1:50:31  
+버전: 0.4.358  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -966,7 +966,7 @@ MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)
   
 메서드 시그니처:  
   
-**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
+**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
   
 #### 파라미터  
 * id: 아이템ID/그래픽 예시) 0x3db .  
@@ -975,6 +975,8 @@ MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)
 * yoffset: Y 좌표 변수.  
 * zoffset: Z 좌표 변수.  
 * amount: 수량을 나타내는 정수, 예) 10. (옵션)  
+* hue: 아이탬 색조 또는 모든 값에 -1. (옵션)  
+* range: 거리. (옵션)  
   
 설명:  
   

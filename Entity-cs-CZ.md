@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 03.09.2021 9:04:49  
-Verze: 0.4.357  
+Generováno na 05.09.2021 1:50:31  
+Verze: 0.4.358  
 PoodyCZ(Dorchaide)  
   
 ## Entita  
@@ -967,7 +967,7 @@ MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)
   
 Podpis metody:  
   
-**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
+**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
 * id: ItemID/Graphic např. 0x3db.  
@@ -976,6 +976,8 @@ Podpis metody:
 * yoffset: Ofset souřadnice Y.  
 * zoffset: Ofset souřadnice Z.  
 * amount: Číslo reprezentující množství, např. 10. (Volitelný)  
+* hue: Barva předmětu nebo -1 pro libovolnou. (Volitelný)  
+* range: Vzdálenost. (Volitelný)  
   
 Popis:  
   

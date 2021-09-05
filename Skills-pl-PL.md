@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 03.09.2021 09:04:49  
-Wersja: 0.4.357  
+Utworzono na 05.09.2021 01:50:31  
+Wersja: 0.4.358  
 Aru (ŁCh)  
   
 ## Skille  
@@ -48,10 +48,11 @@ SetStatus('str', 'locked')
   
 Sygnatura metody:  
   
-**Double Skill(System.String)**  
+**Double Skill(System.String, Boolean)**  
   
 #### Parametry  
 * name: Nazwa skilla.  
+* baseskill: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   

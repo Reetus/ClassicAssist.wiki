@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 9/3/2021 9:04:49 AM  
-Version: 0.4.357  
+Generated on 9/5/2021 1:50:31 AM  
+Version: 0.4.358  
   
 ## Skills  
 ### SetSkill  
@@ -47,14 +47,15 @@ SetStatus('str', 'locked')
   
 Method Signature:  
   
-**Double Skill(System.String)**  
+**Double Skill(System.String, Boolean)**  
   
 #### Parameters  
 * name: Skill name.  
+* baseskill: Not specified - See description for usage. (Optional)  
   
 Description:  
   
-**Returns the base value of the given skill name.**  
+**Returns the value of the given skill name.**  
   
 Example:  
   

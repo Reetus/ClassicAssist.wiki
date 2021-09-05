@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 03/09/2021 09:04:49  
-Versione: 0.4.357  
+Generato il 05/09/2021 01:50:31  
+Versione: 0.4.358  
 Tradotto da riin4  
   
 ## Elemento  
@@ -966,7 +966,7 @@ MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)
   
 Sintassi del comando:  
   
-**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
+**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
   
 #### Parametri  
 * id: ID oggetto o ID grafico, per esempio 0x3db.  
@@ -975,6 +975,8 @@ Sintassi del comando:
 * yoffset: Y Coordinate offset.  
 * zoffset: Z Coordinate offset.  
 * amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+* range: Distanza. (Opzionale)  
   
 Descrizione:  
   

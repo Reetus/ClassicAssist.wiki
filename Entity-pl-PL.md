@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 03.09.2021 09:04:49  
-Wersja: 0.4.357  
+Utworzono na 05.09.2021 01:50:31  
+Wersja: 0.4.358  
 Aru (ŁCh)  
   
 ## Entity  
@@ -968,7 +968,7 @@ MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)
   
 Sygnatura metody:  
   
-**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32)**  
+**Boolean MoveTypeOffset(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
   
 #### Parametry  
 * id: ItemId/Grafika np. 0x3db.  
@@ -977,6 +977,8 @@ Sygnatura metody:
 * yoffset: Odstęp dla koordynaty Y.  
 * zoffset: Odstęp dla koordynaty Z.  
 * amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
+* range: Dystans. (Opcjonalny)  
   
 Opis:  
   
