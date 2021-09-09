@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 09.09.2021 10:43:46  
-Verze: 0.4.359  
+Generováno na 09.09.2021 10:55:58  
+Verze: 0.4.360  
 PoodyCZ(Dorchaide)  
   
 ## Dovednosti  
