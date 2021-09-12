@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 09.09.2021 13:42:33  
-Verze: 0.4.362  
+Generováno na 12.09.2021 3:35:16  
+Verze: 0.4.363  
 PoodyCZ(Dorchaide)  
   
 ## Cíl  
@@ -40,13 +40,14 @@ ClearTargetQueue()
   
 Podpis metody:  
   
-**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### Parametry  
 * notorieties:  . Viz také: [TargetNotoriety](#TargetNotoriety)  
 * bodytype:  . (Volitelný) Viz také: [TargetBodyType](#TargetBodyType)  
 * distance:  . (Volitelný) Viz také: [TargetDistance](#TargetDistance)  
 * infliction:  . (Volitelný) Viz také: [TargetInfliction](#TargetInfliction)  
+* maxdistance: Vzdálenost. (Volitelný)  
   
 Popis:  
   
@@ -67,13 +68,14 @@ GetEnemy(['Any'], 'Both', 'Next', 'Unmounted')
   
 Podpis metody:  
   
-**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### Parametry  
 * notorieties:  . Viz také: [TargetNotoriety](#TargetNotoriety)  
 * bodytype:  . (Volitelný) Viz také: [TargetBodyType](#TargetBodyType)  
 * distance:  . (Volitelný) Viz také: [TargetDistance](#TargetDistance)  
 * infliction:  . (Volitelný) Viz také: [TargetInfliction](#TargetInfliction)  
+* maxdistance: Vzdálenost. (Volitelný)  
   
 Popis:  
   
@@ -89,12 +91,13 @@ GetFriend(["Murderer"])
   
 Podpis metody:  
   
-**Boolean GetFriendListOnly(System.String, System.String, System.String)**  
+**Boolean GetFriendListOnly(System.String, System.String, System.String, Int32)**  
   
 #### Parametry  
 * distance:  . (Volitelný) Viz také: [TargetDistance](#TargetDistance)  
 * targetinfliction:  . (Volitelný) Viz také: [TargetInfliction](#TargetInfliction)  
 * bodytype:  . (Volitelný) Viz také: [TargetBodyType](#TargetBodyType)  
+* maxdistance: Vzdálenost. (Volitelný)  
   
 Popis:  
   

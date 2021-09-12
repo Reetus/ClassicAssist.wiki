@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 9/9/2021 1:42:33 PM  
-Version: 0.4.362  
+Generated on 9/12/2021 3:35:16 AM  
+Version: 0.4.363  
   
 ## Target  
 ### CancelTarget  
@@ -39,13 +39,14 @@ ClearTargetQueue()
   
 Method Signature:  
   
-**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### Parameters  
 * notorieties:  . See Also: [TargetNotoriety](#TargetNotoriety)  
 * bodytype:  . (Optional) See Also: [TargetBodyType](#TargetBodyType)  
 * distance:  . (Optional) See Also: [TargetDistance](#TargetDistance)  
 * infliction:  . (Optional) See Also: [TargetInfliction](#TargetInfliction)  
+* maxdistance: Distance. (Optional)  
   
 Description:  
   
@@ -66,13 +67,14 @@ GetEnemy(['Any'], 'Both', 'Next', 'Unmounted')
   
 Method Signature:  
   
-**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### Parameters  
 * notorieties:  . See Also: [TargetNotoriety](#TargetNotoriety)  
 * bodytype:  . (Optional) See Also: [TargetBodyType](#TargetBodyType)  
 * distance:  . (Optional) See Also: [TargetDistance](#TargetDistance)  
 * infliction:  . (Optional) See Also: [TargetInfliction](#TargetInfliction)  
+* maxdistance: Distance. (Optional)  
   
 Description:  
   
@@ -88,12 +90,13 @@ GetFriend(["Murderer"])
   
 Method Signature:  
   
-**Boolean GetFriendListOnly(System.String, System.String, System.String)**  
+**Boolean GetFriendListOnly(System.String, System.String, System.String, Int32)**  
   
 #### Parameters  
 * distance:  . (Optional) See Also: [TargetDistance](#TargetDistance)  
 * targetinfliction:  . (Optional) See Also: [TargetInfliction](#TargetInfliction)  
 * bodytype:  . (Optional) See Also: [TargetBodyType](#TargetBodyType)  
+* maxdistance: Distance. (Optional)  
   
 Description:  
   

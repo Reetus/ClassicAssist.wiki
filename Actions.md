@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 9/9/2021 1:42:33 PM  
-Version: 0.4.362  
+Generated on 9/12/2021 3:35:15 AM  
+Version: 0.4.363  
   
 ## Actions  
 ### Attack  

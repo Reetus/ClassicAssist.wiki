@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 09.09.2021 13:42:33  
-Wersja: 0.4.362  
+Utworzono na 12.09.2021 03:35:16  
+Wersja: 0.4.363  
 Aru (ŁCh)  
   
 ## Cel  
@@ -40,13 +40,14 @@ ClearTargetQueue()
   
 Sygnatura metody:  
   
-**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### Parametry  
 * notorieties: Zobacz również: {0}. Zobacz też: [TargetNotoriety](#TargetNotoriety)  
 * bodytype: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
 * distance: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
 * infliction: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
+* maxdistance: Dystans. (Opcjonalny)  
   
 Opis:  
   
@@ -67,13 +68,14 @@ GetEnemy(['Any'], 'Both', 'Next', 'Unmounted')
   
 Sygnatura metody:  
   
-**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### Parametry  
 * notorieties: Zobacz również: {0}. Zobacz też: [TargetNotoriety](#TargetNotoriety)  
 * bodytype: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
 * distance: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
 * infliction: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
+* maxdistance: Dystans. (Opcjonalny)  
   
 Opis:  
   
@@ -89,12 +91,13 @@ GetFriend(["Murderer"])
   
 Sygnatura metody:  
   
-**Boolean GetFriendListOnly(System.String, System.String, System.String)**  
+**Boolean GetFriendListOnly(System.String, System.String, System.String, Int32)**  
   
 #### Parametry  
 * distance: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetDistance](#TargetDistance)  
 * targetinfliction: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetInfliction](#TargetInfliction)  
 * bodytype: Zobacz również: {0}. (Opcjonalny) Zobacz też: [TargetBodyType](#TargetBodyType)  
+* maxdistance: Dystans. (Opcjonalny)  
   
 Opis:  
   

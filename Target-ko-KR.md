@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-09-09 오후 1:42:33  
-버전: 0.4.362  
+생성된 2021-09-12 오전 3:35:16  
+버전: 0.4.363  
 Translated by Mark Hunt & Andy H.  
   
 ## 타겟  
@@ -40,13 +40,14 @@ ClearTargetQueue()
   
 메서드 시그니처:  
   
-**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### 파라미터  
 * notorieties:  . 참조: [TargetNotoriety](#TargetNotoriety)  
 * bodytype:  . (옵션) 참조: [TargetBodyType](#TargetBodyType)  
 * distance:  . (옵션) 참조: [TargetDistance](#TargetDistance)  
 * infliction:  . (옵션) 참조: [TargetInfliction](#TargetInfliction)  
+* maxdistance: 거리. (옵션)  
   
 설명:  
   
@@ -67,13 +68,14 @@ GetEnemy(['Any'], 'Both', 'Next', 'Unmounted')
   
 메서드 시그니처:  
   
-**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### 파라미터  
 * notorieties:  . 참조: [TargetNotoriety](#TargetNotoriety)  
 * bodytype:  . (옵션) 참조: [TargetBodyType](#TargetBodyType)  
 * distance:  . (옵션) 참조: [TargetDistance](#TargetDistance)  
 * infliction:  . (옵션) 참조: [TargetInfliction](#TargetInfliction)  
+* maxdistance: 거리. (옵션)  
   
 설명:  
   
@@ -89,12 +91,13 @@ GetFriend(["Murderer"])
   
 메서드 시그니처:  
   
-**Boolean GetFriendListOnly(System.String, System.String, System.String)**  
+**Boolean GetFriendListOnly(System.String, System.String, System.String, Int32)**  
   
 #### 파라미터  
 * distance:  . (옵션) 참조: [TargetDistance](#TargetDistance)  
 * targetinfliction:  . (옵션) 참조: [TargetInfliction](#TargetInfliction)  
 * bodytype:  . (옵션) 참조: [TargetBodyType](#TargetBodyType)  
+* maxdistance: 거리. (옵션)  
   
 설명:  
   

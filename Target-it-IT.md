@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 09/09/2021 13:42:33  
-Versione: 0.4.362  
+Generato il 12/09/2021 03:35:16  
+Versione: 0.4.363  
 Tradotto da riin4  
   
 ## Target  
@@ -40,13 +40,14 @@ ClearTargetQueue()
   
 Sintassi del comando:  
   
-**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetEnemy(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### Parametri  
 * notorieties:  . Guarda anche: [TargetNotoriety](#TargetNotoriety)  
 * bodytype:  . (Opzionale) Guarda anche: [TargetBodyType](#TargetBodyType)  
 * distance:  . (Opzionale) Guarda anche: [TargetDistance](#TargetDistance)  
 * infliction:  . (Opzionale) Guarda anche: [TargetInfliction](#TargetInfliction)  
+* maxdistance: Distanza. (Opzionale)  
   
 Descrizione:  
   
@@ -67,13 +68,14 @@ GetEnemy(['Any'], 'Both', 'Next', 'Unmounted')
   
 Sintassi del comando:  
   
-**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String)**  
+**Boolean GetFriend(System.Collections.Generic.IEnumerable`1[System.String], System.String, System.String, System.String, Int32)**  
   
 #### Parametri  
 * notorieties:  . Guarda anche: [TargetNotoriety](#TargetNotoriety)  
 * bodytype:  . (Opzionale) Guarda anche: [TargetBodyType](#TargetBodyType)  
 * distance:  . (Opzionale) Guarda anche: [TargetDistance](#TargetDistance)  
 * infliction:  . (Opzionale) Guarda anche: [TargetInfliction](#TargetInfliction)  
+* maxdistance: Distanza. (Opzionale)  
   
 Descrizione:  
   
@@ -89,12 +91,13 @@ GetFriend(["Murderer"])
   
 Sintassi del comando:  
   
-**Boolean GetFriendListOnly(System.String, System.String, System.String)**  
+**Boolean GetFriendListOnly(System.String, System.String, System.String, Int32)**  
   
 #### Parametri  
 * distance:  . (Opzionale) Guarda anche: [TargetDistance](#TargetDistance)  
 * targetinfliction:  . (Opzionale) Guarda anche: [TargetInfliction](#TargetInfliction)  
 * bodytype:  . (Opzionale) Guarda anche: [TargetBodyType](#TargetBodyType)  
+* maxdistance: Distanza. (Opzionale)  
   
 Descrizione:  
   
