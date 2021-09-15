@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 12.09.2021 3:35:16  
-Verze: 0.4.363  
+Generováno na 15.09.2021 9:18:33  
+Verze: 0.4.364  
 PoodyCZ(Dorchaide)  
   
 ## Kouzla  

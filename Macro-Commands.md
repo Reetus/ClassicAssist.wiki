@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 9/12/2021 3:35:15 AM  
-Version: 0.4.363  
+Generated on 9/15/2021 9:18:32 AM  
+Version: 0.4.364  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
