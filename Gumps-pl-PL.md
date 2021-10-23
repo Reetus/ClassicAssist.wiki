@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 12.10.2021 00:29:57  
-Wersja: 0.4.366  
+Utworzono na 23.10.2021 03:54:04  
+Wersja: 0.4.367  
 Aru (ŁCh)  
   
 ## Gumps  
