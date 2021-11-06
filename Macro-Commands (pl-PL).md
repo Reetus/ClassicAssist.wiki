@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.10.2021 15:31:02  
-Wersja: 0.4.368  
+Utworzono na 06.11.2021 03:35:20  
+Wersja: 0.4.369  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -84,6 +84,7 @@ Aru (ŁCh)
 [BuffExists](Entity-pl-PL#BuffExists)  
 [BuffTime](Entity-pl-PL#BuffTime)  
 [ClearIgnoreList](Entity-pl-PL#ClearIgnoreList)  
+[ClearObjectQueue](Entity-pl-PL#ClearObjectQueue)  
 [CountType](Entity-pl-PL#CountType)  
 [CountTypeGround](Entity-pl-PL#CountTypeGround)  
 [Criminal](Entity-pl-PL#Criminal)  

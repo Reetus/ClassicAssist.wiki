@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 26/10/2021 15:31:02  
-Versione: 0.4.368  
+Generato il 06/11/2021 03:35:20  
+Versione: 0.4.369  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -61,6 +61,7 @@ Tradotto da riin4
 [BuffExists](Entity-it-IT#BuffExists)  
 [BuffTime](Entity-it-IT#BuffTime)  
 [ClearIgnoreList](Entity-it-IT#ClearIgnoreList)  
+[ClearObjectQueue](Entity-it-IT#ClearObjectQueue)  
 [CountType](Entity-it-IT#CountType)  
 [CountTypeGround](Entity-it-IT#CountTypeGround)  
 [Criminal](Entity-it-IT#Criminal)  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 10/26/2021 3:31:02 PM  
-Version: 0.4.368  
+Generated on 11/6/2021 3:35:20 AM  
+Version: 0.4.369  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -60,6 +60,7 @@ Version: 0.4.368
 [BuffExists](Entity#BuffExists)  
 [BuffTime](Entity#BuffTime)  
 [ClearIgnoreList](Entity#ClearIgnoreList)  
+[ClearObjectQueue](Entity#ClearObjectQueue)  
 [CountType](Entity#CountType)  
 [CountTypeGround](Entity#CountTypeGround)  
 [Criminal](Entity#Criminal)  

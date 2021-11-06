@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-10-26 오후 3:31:02  
-버전: 0.4.368  
+생성된 2021-11-06 오전 3:35:20  
+버전: 0.4.369  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -118,6 +118,22 @@ if not BuffExists('Enemy Of One') or BuffTime('Enemy Of One') < 5000:
   
 ```python  
 ClearIgnoreList()  
+```  
+  
+### ClearObjectQueue  
+  
+메서드 시그니처:  
+  
+**Void ClearObjectQueue()**  
+  
+설명:  
+  
+**Clears all actions in action packet queue**  
+  
+예시:  
+  
+```python  
+ClearObjectQueue()  
 ```  
   
 ### CountType  

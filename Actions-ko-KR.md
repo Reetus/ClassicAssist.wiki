@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-10-26 오후 3:31:02  
-버전: 0.4.368  
+생성된 2021-11-06 오전 3:35:20  
+버전: 0.4.369  
 Translated by Mark Hunt & Andy H.  
   
 ## 행동  
@@ -427,11 +427,11 @@ WaitForContents("backpack", 5000)
   
 메서드 시그니처:  
   
-**Boolean WaitForContext(System.Object, Int32, Int32)**  
+**Boolean WaitForContext(System.Object, System.String, Int32)**  
   
 #### 파라미터  
 * obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
-* entry: 메뉴 화면 인덱스 숫자.  
+* entryname: 문자열 값 - 사용 방법에 대한 설명을 보세요.  
 * timeout: milliseconds 지정된 시간초과됨.  
   
 설명:  
@@ -451,11 +451,11 @@ WaitForContext('self', "Open Item Insurance Menu", 5000)
   
 메서드 시그니처:  
   
-**Boolean WaitForContext(System.Object, System.String, Int32)**  
+**Boolean WaitForContext(System.Object, Int32, Int32)**  
   
 #### 파라미터  
 * obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
-* entryname: 문자열 값 - 사용 방법에 대한 설명을 보세요.  
+* entry: 메뉴 화면 인덱스 숫자.  
 * timeout: milliseconds 지정된 시간초과됨.  
   
 설명:  

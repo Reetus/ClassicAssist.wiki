@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-10-26 오후 3:31:02  
-버전: 0.4.368  
+생성된 2021-11-06 오전 3:35:20  
+버전: 0.4.369  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -22,6 +22,7 @@ Translated by Mark Hunt & Andy H.
 [BuffExists](Entity-ko-KR#BuffExists)  
 [BuffTime](Entity-ko-KR#BuffTime)  
 [ClearIgnoreList](Entity-ko-KR#ClearIgnoreList)  
+[ClearObjectQueue](Entity-ko-KR#ClearObjectQueue)  
 [CountType](Entity-ko-KR#CountType)  
 [CountTypeGround](Entity-ko-KR#CountTypeGround)  
 [Criminal](Entity-ko-KR#Criminal)  
@@ -88,18 +89,18 @@ Translated by Mark Hunt & Andy H.
 [Replay](Macros-ko-KR#Replay)  
 [Stop](Macros-ko-KR#Stop)  
 [StopAll](Macros-ko-KR#StopAll)  
-## [메뉴](Menus-ko-KR)  
-[CloseMenu](Menus-ko-KR#CloseMenu)  
-[InMenu](Menus-ko-KR#InMenu)  
-[MenuExists](Menus-ko-KR#MenuExists)  
-[ReplyMenu](Menus-ko-KR#ReplyMenu)  
-[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메뉴](Menu-ko-KR)  
 [CloseMenu](Menu-ko-KR#CloseMenu)  
 [InMenu](Menu-ko-KR#InMenu)  
 [MenuExists](Menu-ko-KR#MenuExists)  
 [ReplyMenu](Menu-ko-KR#ReplyMenu)  
 [WaitForMenu](Menu-ko-KR#WaitForMenu)  
+## [메뉴](Menus-ko-KR)  
+[CloseMenu](Menus-ko-KR#CloseMenu)  
+[InMenu](Menus-ko-KR#InMenu)  
+[MenuExists](Menus-ko-KR#MenuExists)  
+[ReplyMenu](Menus-ko-KR#ReplyMenu)  
+[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메시지](Messages-ko-KR)  
 [AllyMsg](Messages-ko-KR#AllyMsg)  
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  

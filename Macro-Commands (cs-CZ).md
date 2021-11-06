@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 26.10.2021 15:31:02  
-Verze: 0.4.368  
+Generováno na 06.11.2021 3:35:20  
+Verze: 0.4.369  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -94,6 +94,7 @@ PoodyCZ(Dorchaide)
 [BuffExists](Entity-cs-CZ#BuffExists)  
 [BuffTime](Entity-cs-CZ#BuffTime)  
 [ClearIgnoreList](Entity-cs-CZ#ClearIgnoreList)  
+[ClearObjectQueue](Entity-cs-CZ#ClearObjectQueue)  
 [CountType](Entity-cs-CZ#CountType)  
 [CountTypeGround](Entity-cs-CZ#CountTypeGround)  
 [Criminal](Entity-cs-CZ#Criminal)  

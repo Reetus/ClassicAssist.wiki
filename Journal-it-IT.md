@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 26/10/2021 15:31:02  
-Versione: 0.4.368  
+Generato il 06/11/2021 03:35:20  
+Versione: 0.4.369  
 Tradotto da riin4  
   
 ## Journal  
@@ -40,6 +40,22 @@ if InJournal("town guards", "system"):
   
 Sintassi del comando:  
   
+**Boolean WaitForJournal(System.String, Int32, System.String)**  
+  
+Descrizione:  
+  
+**Attendi per un dato ammontare di tempo che si presenti nel Journal il testo desiderato**  
+  
+Esempio:  
+  
+```python  
+if WaitForJournal("town guards", 5000, "system"):  
+```  
+  
+### WaitForJournal  
+  
+Sintassi del comando:  
+  
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
   
 Descrizione:  
@@ -55,22 +71,6 @@ if idx != None:
  print "Found text '{}' at index {}".format(text, idx)
 else:
  print 'None of them were found :('  
-```  
-  
-### WaitForJournal  
-  
-Sintassi del comando:  
-  
-**Boolean WaitForJournal(System.String, Int32, System.String)**  
-  
-Descrizione:  
-  
-**Attendi per un dato ammontare di tempo che si presenti nel Journal il testo desiderato**  
-  
-Esempio:  
-  
-```python  
-if WaitForJournal("town guards", 5000, "system"):  
 ```  
   
 
