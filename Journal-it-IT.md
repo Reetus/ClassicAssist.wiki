@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 13/11/2021 15:08:14  
-Versione: 0.4.371  
+Generato il 16/11/2021 05:57:50  
+Versione: 0.4.372  
 Tradotto da riin4  
   
 ## Journal  
@@ -26,6 +26,11 @@ Sintassi del comando:
   
 **Boolean InJournal(System.String, System.String, Int32)**  
   
+#### Parametri  
+* text: Valore stringa: vedere la descrizione per l'utilizzo.  
+* author: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+  
 Descrizione:  
   
 **Cerca del testo all'interno del Journal, il tipo di font del testo è opzionale (system, nome pg..)**  
@@ -42,6 +47,11 @@ Sintassi del comando:
   
 **Boolean WaitForJournal(System.String, Int32, System.String)**  
   
+#### Parametri  
+* text: Valore stringa: vedere la descrizione per l'utilizzo.  
+* timeout: Timeout specificato in millisecondi.  
+* author: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
+  
 Descrizione:  
   
 **Attendi per un dato ammontare di tempo che si presenti nel Journal il testo desiderato**  
@@ -57,6 +67,11 @@ if WaitForJournal("town guards", 5000, "system"):
 Sintassi del comando:  
   
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
+  
+#### Parametri  
+* entries: An array of strings.  
+* timeout: Timeout specificato in millisecondi.  
+* author: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   

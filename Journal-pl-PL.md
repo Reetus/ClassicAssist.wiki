@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 13.11.2021 15:08:14  
-Wersja: 0.4.371  
+Utworzono na 16.11.2021 05:57:50  
+Wersja: 0.4.372  
 Aru (ŁCh)  
   
 ## Dziennik  
@@ -26,6 +26,11 @@ Sygnatura metody:
   
 **Boolean InJournal(System.String, System.String, Int32)**  
   
+#### Parametry  
+* text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
+  
 Opis:  
   
 **Sprawdź czy podany tekst występuje w dzienniku. Opcjonalnie można podać źródło wpisu do dziennika.**  
@@ -42,6 +47,11 @@ Sygnatura metody:
   
 **Boolean WaitForJournal(System.String, Int32, System.String)**  
   
+#### Parametry  
+* text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* timeout: Timeout w milisekundach.  
+* author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+  
 Opis:  
   
 **Czeka określoną ilość czasu aż pojawi się szukany tekst w dzienniku.**  
@@ -57,6 +67,11 @@ if WaitForJournal("town guards", 5000, "system"):
 Sygnatura metody:  
   
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
+  
+#### Parametry  
+* entries: lista stringów.  
+* timeout: Timeout w milisekundach.  
+* author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   

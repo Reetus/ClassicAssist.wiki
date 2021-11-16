@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 13.11.2021 15:08:14  
-Verze: 0.4.371  
+Generováno na 16.11.2021 5:57:50  
+Verze: 0.4.372  
 PoodyCZ(Dorchaide)  
   
 ## Deník  
@@ -26,6 +26,11 @@ Podpis metody:
   
 **Boolean InJournal(System.String, System.String, Int32)**  
   
+#### Parametry  
+* text: Řetězec - viz popisek.  
+* author: Řetězec - viz popisek. (Volitelný)  
+* hue: Barva předmětu nebo -1 pro libovolnou. (Volitelný)  
+  
 Popis:  
   
 **Zkontroluje řetězec v deníku, volitelně i název zdroje.**  
@@ -42,6 +47,11 @@ Podpis metody:
   
 **Boolean WaitForJournal(System.String, Int32, System.String)**  
   
+#### Parametry  
+* text: Řetězec - viz popisek.  
+* timeout: Časový limit v milisekundách.  
+* author: Řetězec - viz popisek. (Volitelný)  
+  
 Popis:  
   
 **Pozastaví skript na danou dobu nebo dokud se neobjeví daný řetězec.**  
@@ -57,6 +67,11 @@ if WaitForJournal("town guards", 5000, "system"):
 Podpis metody:  
   
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
+  
+#### Parametry  
+* entries: Seznam řetězců.  
+* timeout: Časový limit v milisekundách.  
+* author: Řetězec - viz popisek. (Volitelný)  
   
 Popis:  
   

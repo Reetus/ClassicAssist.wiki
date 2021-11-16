@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/13/2021 3:08:14 PM  
-Version: 0.4.371  
+Generated on 11/16/2021 5:57:50 AM  
+Version: 0.4.372  
   
 ## Journal  
 ### ClearJournal  
@@ -25,6 +25,11 @@ Method Signature:
   
 **Boolean InJournal(System.String, System.String, Int32)**  
   
+#### Parameters  
+* text: String value - See description for usage.  
+* author: String value - See description for usage. (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
+  
 Description:  
   
 **Check for a text in journal, optional source name.**  
@@ -41,6 +46,11 @@ Method Signature:
   
 **Boolean WaitForJournal(System.String, Int32, System.String)**  
   
+#### Parameters  
+* text: String value - See description for usage.  
+* timeout: Timeout specified in milliseconds.  
+* author: String value - See description for usage. (Optional)  
+  
 Description:  
   
 **Wait the given timeout for the journal text to appear.**  
@@ -56,6 +66,11 @@ if WaitForJournal("town guards", 5000, "system"):
 Method Signature:  
   
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
+  
+#### Parameters  
+* entries: An array of strings.  
+* timeout: Timeout specified in milliseconds.  
+* author: String value - See description for usage. (Optional)  
   
 Description:  
   
