@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 16.11.2021 5:57:50  
-Verze: 0.4.372  
+Generováno na 19.11.2021 2:13:41  
+Verze: 0.4.373  
 PoodyCZ(Dorchaide)  
   
 ## Časovače  
