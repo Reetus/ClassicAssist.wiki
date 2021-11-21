@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-11-19 오전 2:13:41  
-버전: 0.4.373  
+생성된 2021-11-21 오전 12:56:22  
+버전: 0.4.374  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -89,18 +89,18 @@ Translated by Mark Hunt & Andy H.
 [Replay](Macros-ko-KR#Replay)  
 [Stop](Macros-ko-KR#Stop)  
 [StopAll](Macros-ko-KR#StopAll)  
-## [메뉴](Menu-ko-KR)  
-[CloseMenu](Menu-ko-KR#CloseMenu)  
-[InMenu](Menu-ko-KR#InMenu)  
-[MenuExists](Menu-ko-KR#MenuExists)  
-[ReplyMenu](Menu-ko-KR#ReplyMenu)  
-[WaitForMenu](Menu-ko-KR#WaitForMenu)  
 ## [메뉴](Menus-ko-KR)  
 [CloseMenu](Menus-ko-KR#CloseMenu)  
 [InMenu](Menus-ko-KR#InMenu)  
 [MenuExists](Menus-ko-KR#MenuExists)  
 [ReplyMenu](Menus-ko-KR#ReplyMenu)  
 [WaitForMenu](Menus-ko-KR#WaitForMenu)  
+## [메뉴](Menu-ko-KR)  
+[CloseMenu](Menu-ko-KR#CloseMenu)  
+[InMenu](Menu-ko-KR#InMenu)  
+[MenuExists](Menu-ko-KR#MenuExists)  
+[ReplyMenu](Menu-ko-KR#ReplyMenu)  
+[WaitForMenu](Menu-ko-KR#WaitForMenu)  
 ## [메시지](Messages-ko-KR)  
 [AllyMsg](Messages-ko-KR#AllyMsg)  
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  
@@ -163,6 +163,7 @@ Translated by Mark Hunt & Andy H.
 [SkillState](Skills-ko-KR#SkillState)  
 [UseSkill](Skills-ko-KR#UseSkill)  
 ## [에이전트](Agents-ko-KR)  
+[Autoloot](Agents-ko-KR#Autoloot)  
 [Counter](Agents-ko-KR#Counter)  
 [Dress](Agents-ko-KR#Dress)  
 [DressConfig](Agents-ko-KR#DressConfig)  

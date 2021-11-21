@@ -1,9 +1,28 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 19/11/2021 02:13:41  
-Versione: 0.4.373  
+Generato il 21/11/2021 00:56:22  
+Versione: 0.4.374  
 Tradotto da riin4  
   
 ## Agenti  
+### Autoloot  
+  
+Sintassi del comando:  
+  
+**Void Autoloot(System.Object)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+  
+Descrizione:  
+  
+**Causes autoloot to check a particular container, even when not enabled, and bypassing the corpse type check**  
+  
+Esempio:  
+  
+```python  
+Autoloot("found")  
+```  
+  
 ### Counter  
   
 Sintassi del comando:  

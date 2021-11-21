@@ -1,9 +1,28 @@
 # Lista komend makr  
-Utworzono na 19.11.2021 02:13:41  
-Wersja: 0.4.373  
+Utworzono na 21.11.2021 00:56:22  
+Wersja: 0.4.374  
 Aru (ŁCh)  
   
 ## Agenci  
+### Autoloot  
+  
+Sygnatura metody:  
+  
+**Void Autoloot(System.Object)**  
+  
+#### Parametry  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
+  
+Opis:  
+  
+**Causes autoloot to check a particular container, even when not enabled, and bypassing the corpse type check**  
+  
+Przykład:  
+  
+```python  
+Autoloot("found")  
+```  
+  
 ### Counter  
   
 Sygnatura metody:  

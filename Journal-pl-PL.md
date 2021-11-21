@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 19.11.2021 02:13:41  
-Wersja: 0.4.373  
+Utworzono na 21.11.2021 00:56:22  
+Wersja: 0.4.374  
 Aru (ŁCh)  
   
 ## Dziennik  
@@ -45,27 +45,6 @@ if InJournal("town guards", "system"):
   
 Sygnatura metody:  
   
-**Boolean WaitForJournal(System.String, Int32, System.String)**  
-  
-#### Parametry  
-* text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
-* timeout: Timeout w milisekundach.  
-* author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
-  
-Opis:  
-  
-**Czeka określoną ilość czasu aż pojawi się szukany tekst w dzienniku.**  
-  
-Przykład:  
-  
-```python  
-if WaitForJournal("town guards", 5000, "system"):  
-```  
-  
-### WaitForJournal  
-  
-Sygnatura metody:  
-  
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
   
 #### Parametry  
@@ -86,6 +65,27 @@ if idx != None:
  print "Found text '{}' at index {}".format(text, idx)
 else:
  print 'None of them were found :('  
+```  
+  
+### WaitForJournal  
+  
+Sygnatura metody:  
+  
+**Boolean WaitForJournal(System.String, Int32, System.String)**  
+  
+#### Parametry  
+* text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* timeout: Timeout w milisekundach.  
+* author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+  
+Opis:  
+  
+**Czeka określoną ilość czasu aż pojawi się szukany tekst w dzienniku.**  
+  
+Przykład:  
+  
+```python  
+if WaitForJournal("town guards", 5000, "system"):  
 ```  
   
 

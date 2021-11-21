@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/19/2021 2:13:41 AM  
-Version: 0.4.373  
+Generated on 11/21/2021 12:56:22 AM  
+Version: 0.4.374  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -35,6 +35,7 @@ Version: 0.4.373
 [WaitForContext](Actions#WaitForContext)  
 [WaitForContext](Actions#WaitForContext)  
 ## [Agents](Agents)  
+[Autoloot](Agents#Autoloot)  
 [Counter](Agents#Counter)  
 [Dress](Agents#Dress)  
 [DressConfig](Agents#DressConfig)  

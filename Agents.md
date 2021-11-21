@@ -1,8 +1,27 @@
 # ClassicAssist Macro Commands  
-Generated on 11/19/2021 2:13:41 AM  
-Version: 0.4.373  
+Generated on 11/21/2021 12:56:22 AM  
+Version: 0.4.374  
   
 ## Agents  
+### Autoloot  
+  
+Method Signature:  
+  
+**Void Autoloot(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
+Description:  
+  
+**Causes autoloot to check a particular container, even when not enabled, and bypassing the corpse type check**  
+  
+Example:  
+  
+```python  
+Autoloot("found")  
+```  
+  
 ### Counter  
   
 Method Signature:  

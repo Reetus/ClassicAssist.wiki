@@ -1,9 +1,28 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-11-19 오전 2:13:41  
-버전: 0.4.373  
+생성된 2021-11-21 오전 12:56:22  
+버전: 0.4.374  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
+### Autoloot  
+  
+메서드 시그니처:  
+  
+**Void Autoloot(System.Object)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+  
+설명:  
+  
+**Causes autoloot to check a particular container, even when not enabled, and bypassing the corpse type check**  
+  
+예시:  
+  
+```python  
+Autoloot("found")  
+```  
+  
 ### Counter  
   
 메서드 시그니처:  
