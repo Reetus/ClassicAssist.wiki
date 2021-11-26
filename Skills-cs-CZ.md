@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 21.11.2021 0:56:22  
-Verze: 0.4.374  
+Generováno na 26.11.2021 7:09:22  
+Verze: 0.4.375  
 PoodyCZ(Dorchaide)  
   
 ## Dovednosti  
@@ -81,6 +81,26 @@ Příklad:
   
 ```python  
 if SkillCap("Blacksmithy") == 120:  
+```  
+  
+### SkillDelta  
+  
+Podpis metody:  
+  
+**Double SkillDelta(System.String)**  
+  
+#### Parametry  
+* name: Název dovednosti.  
+  
+Popis:  
+  
+**Returns the skill value delta since last reset**  
+  
+Příklad:  
+  
+```python  
+if SkillDelta('Hiding') > 0.5:
+    Stop()  
 ```  
   
 ### SkillState  

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.11.2021 00:56:22  
-Wersja: 0.4.374  
+Utworzono na 26.11.2021 07:09:22  
+Wersja: 0.4.375  
 Aru (ŁCh)  
   
 ## Skille  
@@ -81,6 +81,26 @@ Przykład:
   
 ```python  
 if SkillCap("Blacksmithy") == 120:  
+```  
+  
+### SkillDelta  
+  
+Sygnatura metody:  
+  
+**Double SkillDelta(System.String)**  
+  
+#### Parametry  
+* name: Nazwa skilla.  
+  
+Opis:  
+  
+**Returns the skill value delta since last reset**  
+  
+Przykład:  
+  
+```python  
+if SkillDelta('Hiding') > 0.5:
+    Stop()  
 ```  
   
 ### SkillState  

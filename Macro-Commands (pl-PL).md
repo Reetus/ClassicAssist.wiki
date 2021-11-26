@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.11.2021 00:56:22  
-Wersja: 0.4.374  
+Utworzono na 26.11.2021 07:09:22  
+Wersja: 0.4.375  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -96,6 +96,7 @@ Aru (ŁCh)
 [DiffWeight](Entity-pl-PL#DiffWeight)  
 [Direction](Entity-pl-PL#Direction)  
 [DirectionTo](Entity-pl-PL#DirectionTo)  
+[Distance](Entity-pl-PL#Distance)  
 [Distance](Entity-pl-PL#Distance)  
 [Enemy](Entity-pl-PL#Enemy)  
 [EquipWand](Entity-pl-PL#EquipWand)  
@@ -227,6 +228,7 @@ Aru (ŁCh)
 [SetStatus](Skills-pl-PL#SetStatus)  
 [Skill](Skills-pl-PL#Skill)  
 [SkillCap](Skills-pl-PL#SkillCap)  
+[SkillDelta](Skills-pl-PL#SkillDelta)  
 [SkillState](Skills-pl-PL#SkillState)  
 [UseSkill](Skills-pl-PL#UseSkill)  
 ## [Umiejętności...](Abilities-pl-PL)  

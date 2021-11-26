@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/21/2021 12:56:22 AM  
-Version: 0.4.374  
+Generated on 11/26/2021 7:09:22 AM  
+Version: 0.4.375  
   
 ## Skills  
 ### SetSkill  
@@ -80,6 +80,26 @@ Example:
   
 ```python  
 if SkillCap("Blacksmithy") == 120:  
+```  
+  
+### SkillDelta  
+  
+Method Signature:  
+  
+**Double SkillDelta(System.String)**  
+  
+#### Parameters  
+* name: Skill name.  
+  
+Description:  
+  
+**Returns the skill value delta since last reset**  
+  
+Example:  
+  
+```python  
+if SkillDelta('Hiding') > 0.5:
+    Stop()  
 ```  
   
 ### SkillState  

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.11.2021 00:56:22  
-Wersja: 0.4.374  
+Utworzono na 26.11.2021 07:09:22  
+Wersja: 0.4.375  
 Aru (ŁCh)  
   
 ## Entity  
@@ -323,6 +323,30 @@ Przykład:
   
 ```python  
 Run(DirectionTo("enemy"))  
+```  
+  
+### Distance  
+  
+Sygnatura metody:  
+  
+**Int32 Distance(Int32, Int32)**  
+  
+#### Parametry  
+* x: Koordynata X.  
+* y: Koordynata Y.  
+  
+Opis:  
+  
+**Returns the distance to the given coordinates.**  
+  
+Przykład:  
+  
+```python  
+location = (1000, 1000, 0)
+
+while Distance(location[0], location[1]):
+ Pathfind(location[0], location[1], location[2])
+ Pause(1000)  
 ```  
   
 ### Distance  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/21/2021 12:56:22 AM  
-Version: 0.4.374  
+Generated on 11/26/2021 7:09:22 AM  
+Version: 0.4.375  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -72,6 +72,7 @@ Version: 0.4.374
 [DiffWeight](Entity#DiffWeight)  
 [Direction](Entity#Direction)  
 [DirectionTo](Entity#DirectionTo)  
+[Distance](Entity#Distance)  
 [Distance](Entity#Distance)  
 [Enemy](Entity#Enemy)  
 [EquipWand](Entity#EquipWand)  
@@ -214,6 +215,7 @@ Version: 0.4.374
 [SetStatus](Skills#SetStatus)  
 [Skill](Skills#Skill)  
 [SkillCap](Skills#SkillCap)  
+[SkillDelta](Skills#SkillDelta)  
 [SkillState](Skills#SkillState)  
 [UseSkill](Skills#UseSkill)  
 ## [Spells](Spells)  

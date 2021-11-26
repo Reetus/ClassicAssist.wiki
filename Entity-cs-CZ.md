@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 21.11.2021 0:56:22  
-Verze: 0.4.374  
+Generováno na 26.11.2021 7:09:22  
+Verze: 0.4.375  
 PoodyCZ(Dorchaide)  
   
 ## Entita  
@@ -342,6 +342,30 @@ Příklad:
   
 ```python  
 if Distance("mount") < 4:  
+```  
+  
+### Distance  
+  
+Podpis metody:  
+  
+**Int32 Distance(Int32, Int32)**  
+  
+#### Parametry  
+* x: Souřadnice X.  
+* y: Souřadnice Y.  
+  
+Popis:  
+  
+**Returns the distance to the given coordinates.**  
+  
+Příklad:  
+  
+```python  
+location = (1000, 1000, 0)
+
+while Distance(location[0], location[1]):
+ Pathfind(location[0], location[1], location[2])
+ Pause(1000)  
 ```  
   
 ### Enemy  

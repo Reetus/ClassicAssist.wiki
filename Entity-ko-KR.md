@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-11-21 오전 12:56:22  
-버전: 0.4.374  
+생성된 2021-11-26 오전 7:09:22  
+버전: 0.4.375  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -341,6 +341,30 @@ Run(DirectionTo("enemy"))
   
 ```python  
 if Distance("mount") < 4:  
+```  
+  
+### Distance  
+  
+메서드 시그니처:  
+  
+**Int32 Distance(Int32, Int32)**  
+  
+#### 파라미터  
+* x: X 좌표.  
+* y: Y 좌표.  
+  
+설명:  
+  
+**Returns the distance to the given coordinates.**  
+  
+예시:  
+  
+```python  
+location = (1000, 1000, 0)
+
+while Distance(location[0], location[1]):
+ Pathfind(location[0], location[1], location[2])
+ Pause(1000)  
 ```  
   
 ### Enemy  

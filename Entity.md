@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/21/2021 12:56:22 AM  
-Version: 0.4.374  
+Generated on 11/26/2021 7:09:22 AM  
+Version: 0.4.375  
   
 ## Entity  
 ### AddFriend  
@@ -322,6 +322,30 @@ Example:
   
 ```python  
 Run(DirectionTo("enemy"))  
+```  
+  
+### Distance  
+  
+Method Signature:  
+  
+**Int32 Distance(Int32, Int32)**  
+  
+#### Parameters  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+  
+Description:  
+  
+**Returns the distance to the given coordinates.**  
+  
+Example:  
+  
+```python  
+location = (1000, 1000, 0)
+
+while Distance(location[0], location[1]):
+ Pathfind(location[0], location[1], location[2])
+ Pause(1000)  
 ```  
   
 ### Distance  

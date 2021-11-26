@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/11/2021 00:56:22  
-Versione: 0.4.374  
+Generato il 26/11/2021 07:09:22  
+Versione: 0.4.375  
 Tradotto da riin4  
   
 ## Skills  
@@ -81,6 +81,26 @@ Esempio:
   
 ```python  
 if SkillCap("Blacksmithy") == 120:  
+```  
+  
+### SkillDelta  
+  
+Sintassi del comando:  
+  
+**Double SkillDelta(System.String)**  
+  
+#### Parametri  
+* name: Nome Skill.  
+  
+Descrizione:  
+  
+**Returns the skill value delta since last reset**  
+  
+Esempio:  
+  
+```python  
+if SkillDelta('Hiding') > 0.5:
+    Stop()  
 ```  
   
 ### SkillState  

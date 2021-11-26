@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/11/2021 00:56:22  
-Versione: 0.4.374  
+Generato il 26/11/2021 07:09:22  
+Versione: 0.4.375  
 Tradotto da riin4  
   
 ## Elemento  
@@ -322,6 +322,30 @@ Esempio:
   
 ```python  
 Run(DirectionTo("enemy"))  
+```  
+  
+### Distance  
+  
+Sintassi del comando:  
+  
+**Int32 Distance(Int32, Int32)**  
+  
+#### Parametri  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+  
+Descrizione:  
+  
+**Returns the distance to the given coordinates.**  
+  
+Esempio:  
+  
+```python  
+location = (1000, 1000, 0)
+
+while Distance(location[0], location[1]):
+ Pathfind(location[0], location[1], location[2])
+ Pause(1000)  
 ```  
   
 ### Distance  

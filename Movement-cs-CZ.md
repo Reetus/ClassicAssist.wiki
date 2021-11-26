@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 21.11.2021 0:56:22  
-Verze: 0.4.374  
+Generováno na 26.11.2021 7:09:22  
+Verze: 0.4.375  
 PoodyCZ(Dorchaide)  
   
 ## Pohyb  
@@ -49,12 +49,10 @@ if not Following():
   
 Podpis metody:  
   
-**Boolean Pathfind(Int32, Int32, Int32)**  
+**Boolean Pathfind(System.Object)**  
   
 #### Parametry  
-* x: Souřadnice X.  
-* y: Souřadnice Y.  
-* z: Souřadnice Z.  
+* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
   
 Popis:  
   
@@ -75,10 +73,12 @@ Pathfind('enemy')
   
 Podpis metody:  
   
-**Boolean Pathfind(System.Object)**  
+**Boolean Pathfind(Int32, Int32, Int32)**  
   
 #### Parametry  
-* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
+* x: Souřadnice X.  
+* y: Souřadnice Y.  
+* z: Souřadnice Z.  
   
 Popis:  
   

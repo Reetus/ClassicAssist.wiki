@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-11-21 오전 12:56:22  
-버전: 0.4.374  
+생성된 2021-11-26 오전 7:09:22  
+버전: 0.4.375  
 Translated by Mark Hunt & Andy H.  
   
 ## 스킬  
@@ -81,6 +81,26 @@ if Skill("hiding") < 100:
   
 ```python  
 if SkillCap("Blacksmithy") == 120:  
+```  
+  
+### SkillDelta  
+  
+메서드 시그니처:  
+  
+**Double SkillDelta(System.String)**  
+  
+#### 파라미터  
+* name: 스킬 이름.  
+  
+설명:  
+  
+**Returns the skill value delta since last reset**  
+  
+예시:  
+  
+```python  
+if SkillDelta('Hiding') > 0.5:
+    Stop()  
 ```  
   
 ### SkillState  

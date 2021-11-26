@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-11-21 오전 12:56:22  
-버전: 0.4.374  
+생성된 2021-11-26 오전 7:09:22  
+버전: 0.4.375  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -33,6 +33,7 @@ Translated by Mark Hunt & Andy H.
 [DiffWeight](Entity-ko-KR#DiffWeight)  
 [Direction](Entity-ko-KR#Direction)  
 [DirectionTo](Entity-ko-KR#DirectionTo)  
+[Distance](Entity-ko-KR#Distance)  
 [Distance](Entity-ko-KR#Distance)  
 [Enemy](Entity-ko-KR#Enemy)  
 [EquipWand](Entity-ko-KR#EquipWand)  
@@ -89,18 +90,18 @@ Translated by Mark Hunt & Andy H.
 [Replay](Macros-ko-KR#Replay)  
 [Stop](Macros-ko-KR#Stop)  
 [StopAll](Macros-ko-KR#StopAll)  
-## [메뉴](Menus-ko-KR)  
-[CloseMenu](Menus-ko-KR#CloseMenu)  
-[InMenu](Menus-ko-KR#InMenu)  
-[MenuExists](Menus-ko-KR#MenuExists)  
-[ReplyMenu](Menus-ko-KR#ReplyMenu)  
-[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메뉴](Menu-ko-KR)  
 [CloseMenu](Menu-ko-KR#CloseMenu)  
 [InMenu](Menu-ko-KR#InMenu)  
 [MenuExists](Menu-ko-KR#MenuExists)  
 [ReplyMenu](Menu-ko-KR#ReplyMenu)  
 [WaitForMenu](Menu-ko-KR#WaitForMenu)  
+## [메뉴](Menus-ko-KR)  
+[CloseMenu](Menus-ko-KR#CloseMenu)  
+[InMenu](Menus-ko-KR#InMenu)  
+[MenuExists](Menus-ko-KR#MenuExists)  
+[ReplyMenu](Menus-ko-KR#ReplyMenu)  
+[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메시지](Messages-ko-KR)  
 [AllyMsg](Messages-ko-KR#AllyMsg)  
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  
@@ -160,6 +161,7 @@ Translated by Mark Hunt & Andy H.
 [SetStatus](Skills-ko-KR#SetStatus)  
 [Skill](Skills-ko-KR#Skill)  
 [SkillCap](Skills-ko-KR#SkillCap)  
+[SkillDelta](Skills-ko-KR#SkillDelta)  
 [SkillState](Skills-ko-KR#SkillState)  
 [UseSkill](Skills-ko-KR#UseSkill)  
 ## [에이전트](Agents-ko-KR)  
