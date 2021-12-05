@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 26/11/2021 07:09:22  
-Versione: 0.4.375  
+Generato il 05/12/2021 08:51:40  
+Versione: 0.4.376  
 Tradotto da riin4  
   
 ## Elemento  
@@ -343,7 +343,7 @@ Esempio:
 ```python  
 location = (1000, 1000, 0)
 
-while Distance(location[0], location[1]):
+while Distance(location[0], location[1]) > 2:
  Pathfind(location[0], location[1], location[2])
  Pause(1000)  
 ```  

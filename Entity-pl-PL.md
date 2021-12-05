@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.11.2021 07:09:22  
-Wersja: 0.4.375  
+Utworzono na 05.12.2021 08:51:40  
+Wersja: 0.4.376  
 Aru (ŁCh)  
   
 ## Entity  
@@ -344,7 +344,7 @@ Przykład:
 ```python  
 location = (1000, 1000, 0)
 
-while Distance(location[0], location[1]):
+while Distance(location[0], location[1]) > 2:
  Pathfind(location[0], location[1], location[2])
  Pause(1000)  
 ```  

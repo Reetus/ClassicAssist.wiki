@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 11/26/2021 7:09:22 AM  
-Version: 0.4.375  
+Generated on 12/5/2021 8:51:39 AM  
+Version: 0.4.376  
   
 ## Entity  
 ### AddFriend  
@@ -343,7 +343,7 @@ Example:
 ```python  
 location = (1000, 1000, 0)
 
-while Distance(location[0], location[1]):
+while Distance(location[0], location[1]) > 2:
  Pathfind(location[0], location[1], location[2])
  Pause(1000)  
 ```  
