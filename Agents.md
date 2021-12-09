@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 12/5/2021 8:51:39 AM  
-Version: 0.4.376  
+Generated on 12/9/2021 9:35:17 AM  
+Version: 0.4.377  
   
 ## Agents  
 ### Autoloot  
@@ -20,6 +20,22 @@ Example:
   
 ```python  
 Autoloot("found")  
+```  
+  
+### Autolooting  
+  
+Method Signature:  
+  
+**Boolean Autolooting()**  
+  
+Description:  
+  
+**Returns True if currently checking corpse / autolooting items.**  
+  
+Example:  
+  
+```python  
+if Autolooting():  
 ```  
   
 ### Counter  

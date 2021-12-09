@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/12/2021 08:51:40  
-Versione: 0.4.376  
+Generato il 09/12/2021 09:35:17  
+Versione: 0.4.377  
 Tradotto da riin4  
   
 ## Agenti  
@@ -21,6 +21,22 @@ Esempio:
   
 ```python  
 Autoloot("found")  
+```  
+  
+### Autolooting  
+  
+Sintassi del comando:  
+  
+**Boolean Autolooting()**  
+  
+Descrizione:  
+  
+**Returns True if currently checking corpse / autolooting items.**  
+  
+Esempio:  
+  
+```python  
+if Autolooting():  
 ```  
   
 ### Counter  

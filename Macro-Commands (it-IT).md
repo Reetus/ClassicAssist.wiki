@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/12/2021 08:51:40  
-Versione: 0.4.376  
+Generato il 09/12/2021 09:35:17  
+Versione: 0.4.377  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -12,6 +12,7 @@ Tradotto da riin4
 [SetAbility](Abilities-it-IT#SetAbility)  
 ## [Agenti](Agents-it-IT)  
 [Autoloot](Agents-it-IT#Autoloot)  
+[Autolooting](Agents-it-IT#Autolooting)  
 [Counter](Agents-it-IT#Counter)  
 [Dress](Agents-it-IT#Dress)  
 [DressConfig](Agents-it-IT#DressConfig)  

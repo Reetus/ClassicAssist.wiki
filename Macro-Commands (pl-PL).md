@@ -1,10 +1,11 @@
 # Lista komend makr  
-Utworzono na 05.12.2021 08:51:40  
-Wersja: 0.4.376  
+Utworzono na 09.12.2021 09:35:17  
+Wersja: 0.4.377  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
 [Autoloot](Agents-pl-PL#Autoloot)  
+[Autolooting](Agents-pl-PL#Autolooting)  
 [Counter](Agents-pl-PL#Counter)  
 [Dress](Agents-pl-PL#Dress)  
 [DressConfig](Agents-pl-PL#DressConfig)  

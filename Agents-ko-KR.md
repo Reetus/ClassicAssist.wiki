@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-12-05 오전 8:51:40  
-버전: 0.4.376  
+생성된 2021-12-09 오전 9:35:18  
+버전: 0.4.377  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
@@ -21,6 +21,22 @@ Translated by Mark Hunt & Andy H.
   
 ```python  
 Autoloot("found")  
+```  
+  
+### Autolooting  
+  
+메서드 시그니처:  
+  
+**Boolean Autolooting()**  
+  
+설명:  
+  
+**Returns True if currently checking corpse / autolooting items.**  
+  
+예시:  
+  
+```python  
+if Autolooting():  
 ```  
   
 ### Counter  

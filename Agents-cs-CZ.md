@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 05.12.2021 8:51:40  
-Verze: 0.4.376  
+Generováno na 09.12.2021 9:35:18  
+Verze: 0.4.377  
 PoodyCZ(Dorchaide)  
   
 ## Agenti  
@@ -21,6 +21,22 @@ Příklad:
   
 ```python  
 Autoloot("found")  
+```  
+  
+### Autolooting  
+  
+Podpis metody:  
+  
+**Boolean Autolooting()**  
+  
+Popis:  
+  
+**Returns True if currently checking corpse / autolooting items.**  
+  
+Příklad:  
+  
+```python  
+if Autolooting():  
 ```  
   
 ### Counter  
