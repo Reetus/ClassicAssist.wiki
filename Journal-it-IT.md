@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/12/2021 02:52:35  
-Versione: 0.4.380  
+Generato il 01/02/2022 07:40:22  
+Versione: 0.4.381  
 Tradotto da riin4  
   
 ## Journal  
@@ -24,12 +24,13 @@ ClearJournal()
   
 Sintassi del comando:  
   
-**Boolean InJournal(System.String, System.String, Int32)**  
+**Boolean InJournal(System.String, System.String, Int32, Int32)**  
   
 #### Parametri  
 * text: Valore stringa: vedere la descrizione per l'utilizzo.  
 * author: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
 * hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+* timeout: Timeout specificato in millisecondi. (Opzionale)  
   
 Descrizione:  
   
@@ -71,12 +72,13 @@ else:
   
 Sintassi del comando:  
   
-**Boolean WaitForJournal(System.String, Int32, System.String)**  
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
   
 #### Parametri  
 * text: Valore stringa: vedere la descrizione per l'utilizzo.  
 * timeout: Timeout specificato in millisecondi.  
 * author: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
   
 Descrizione:  
   

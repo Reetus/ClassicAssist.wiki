@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 24.12.2021 02:52:35  
-Wersja: 0.4.380  
+Utworzono na 01.02.2022 07:40:22  
+Wersja: 0.4.381  
 Aru (ŁCh)  
   
 ## Dziennik  
@@ -24,12 +24,13 @@ ClearJournal()
   
 Sygnatura metody:  
   
-**Boolean InJournal(System.String, System.String, Int32)**  
+**Boolean InJournal(System.String, System.String, Int32, Int32)**  
   
 #### Parametry  
 * text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
 * author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
+* timeout: Timeout w milisekundach. (Opcjonalny)  
   
 Opis:  
   
@@ -71,12 +72,13 @@ else:
   
 Sygnatura metody:  
   
-**Boolean WaitForJournal(System.String, Int32, System.String)**  
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
   
 #### Parametry  
 * text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
 * timeout: Timeout w milisekundach.  
 * author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
   
 Opis:  
   

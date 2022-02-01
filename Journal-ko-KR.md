@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2021-12-24 오전 2:52:35  
-버전: 0.4.380  
+생성된 2022-02-01 오전 7:40:22  
+버전: 0.4.381  
 Translated by Mark Hunt & Andy H.  
   
 ## 저널  
@@ -24,12 +24,13 @@ ClearJournal()
   
 메서드 시그니처:  
   
-**Boolean InJournal(System.String, System.String, Int32)**  
+**Boolean InJournal(System.String, System.String, Int32, Int32)**  
   
 #### 파라미터  
 * text: 문자열 값 - 사용 방법에 대한 설명을 보세요.  
 * author: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
 * hue: 아이탬 색조 또는 모든 값에 -1. (옵션)  
+* timeout: milliseconds 지정된 시간초과됨. (옵션)  
   
 설명:  
   
@@ -45,12 +46,13 @@ if InJournal("town guards", "system"):
   
 메서드 시그니처:  
   
-**Boolean WaitForJournal(System.String, Int32, System.String)**  
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
   
 #### 파라미터  
 * text: 문자열 값 - 사용 방법에 대한 설명을 보세요.  
 * timeout: milliseconds 지정된 시간초과됨.  
 * author: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
+* hue: 아이탬 색조 또는 모든 값에 -1. (옵션)  
   
 설명:  
   

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 12/24/2021 2:52:35 AM  
-Version: 0.4.380  
+Generated on 2/1/2022 7:40:22 AM  
+Version: 0.4.381  
   
 ## Journal  
 ### ClearJournal  
@@ -23,12 +23,13 @@ ClearJournal()
   
 Method Signature:  
   
-**Boolean InJournal(System.String, System.String, Int32)**  
+**Boolean InJournal(System.String, System.String, Int32, Int32)**  
   
 #### Parameters  
 * text: String value - See description for usage.  
 * author: String value - See description for usage. (Optional)  
 * hue: Item Hue or -1 for any. (Optional)  
+* timeout: Timeout specified in milliseconds. (Optional)  
   
 Description:  
   
@@ -44,12 +45,13 @@ if InJournal("town guards", "system"):
   
 Method Signature:  
   
-**Boolean WaitForJournal(System.String, Int32, System.String)**  
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
   
 #### Parameters  
 * text: String value - See description for usage.  
 * timeout: Timeout specified in milliseconds.  
 * author: String value - See description for usage. (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
   
 Description:  
   

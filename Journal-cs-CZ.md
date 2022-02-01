@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 24.12.2021 2:52:35  
-Verze: 0.4.380  
+Generováno na 01.02.2022 7:40:22  
+Verze: 0.4.381  
 PoodyCZ(Dorchaide)  
   
 ## Deník  
@@ -24,12 +24,13 @@ ClearJournal()
   
 Podpis metody:  
   
-**Boolean InJournal(System.String, System.String, Int32)**  
+**Boolean InJournal(System.String, System.String, Int32, Int32)**  
   
 #### Parametry  
 * text: Řetězec - viz popisek.  
 * author: Řetězec - viz popisek. (Volitelný)  
 * hue: Barva předmětu nebo -1 pro libovolnou. (Volitelný)  
+* timeout: Časový limit v milisekundách. (Volitelný)  
   
 Popis:  
   
@@ -45,12 +46,13 @@ if InJournal("town guards", "system"):
   
 Podpis metody:  
   
-**Boolean WaitForJournal(System.String, Int32, System.String)**  
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
   
 #### Parametry  
 * text: Řetězec - viz popisek.  
 * timeout: Časový limit v milisekundách.  
 * author: Řetězec - viz popisek. (Volitelný)  
+* hue: Barva předmětu nebo -1 pro libovolnou. (Volitelný)  
   
 Popis:  
   
