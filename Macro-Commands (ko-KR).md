@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-02-23 오전 7:59:28  
-버전: 0.4.382  
+생성된 2022-02-26 오전 4:44:42  
+버전: 0.4.383  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -163,6 +163,7 @@ Translated by Mark Hunt & Andy H.
 [SkillCap](Skills-ko-KR#SkillCap)  
 [SkillDelta](Skills-ko-KR#SkillDelta)  
 [SkillState](Skills-ko-KR#SkillState)  
+[UseLastSkill](Skills-ko-KR#UseLastSkill)  
 [UseSkill](Skills-ko-KR#UseSkill)  
 ## [에이전트](Agents-ko-KR)  
 [Autoloot](Agents-ko-KR#Autoloot)  

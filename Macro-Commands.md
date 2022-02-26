@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 2/23/2022 7:59:28 AM  
-Version: 0.4.382  
+Generated on 2/26/2022 4:44:41 AM  
+Version: 0.4.383  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -218,6 +218,7 @@ Version: 0.4.382
 [SkillCap](Skills#SkillCap)  
 [SkillDelta](Skills#SkillDelta)  
 [SkillState](Skills#SkillState)  
+[UseLastSkill](Skills#UseLastSkill)  
 [UseSkill](Skills#UseSkill)  
 ## [Spells](Spells)  
 [Cast](Spells#Cast)  

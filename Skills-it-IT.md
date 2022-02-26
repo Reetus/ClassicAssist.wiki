@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 23/02/2022 07:59:28  
-Versione: 0.4.382  
+Generato il 26/02/2022 04:44:42  
+Versione: 0.4.383  
 Tradotto da riin4  
   
 ## Skills  
@@ -120,6 +120,22 @@ Esempio:
   
 ```python  
 if SkillState("hiding') == "locked":  
+```  
+  
+### UseLastSkill  
+  
+Sintassi del comando:  
+  
+**Void UseLastSkill()**  
+  
+Descrizione:  
+  
+**Uses the last invoked skill**  
+  
+Esempio:  
+  
+```python  
+UseLastSkill()  
 ```  
   
 ### UseSkill  

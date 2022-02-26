@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 2/23/2022 7:59:28 AM  
-Version: 0.4.382  
+Generated on 2/26/2022 4:44:42 AM  
+Version: 0.4.383  
   
 ## Skills  
 ### SetSkill  
@@ -119,6 +119,22 @@ Example:
   
 ```python  
 if SkillState("hiding') == "locked":  
+```  
+  
+### UseLastSkill  
+  
+Method Signature:  
+  
+**Void UseLastSkill()**  
+  
+Description:  
+  
+**Uses the last invoked skill**  
+  
+Example:  
+  
+```python  
+UseLastSkill()  
 ```  
   
 ### UseSkill  

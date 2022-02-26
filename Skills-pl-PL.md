@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 23.02.2022 07:59:28  
-Wersja: 0.4.382  
+Utworzono na 26.02.2022 04:44:42  
+Wersja: 0.4.383  
 Aru (ŁCh)  
   
 ## Skille  
@@ -120,6 +120,22 @@ Przykład:
   
 ```python  
 if SkillState("hiding') == "locked":  
+```  
+  
+### UseLastSkill  
+  
+Sygnatura metody:  
+  
+**Void UseLastSkill()**  
+  
+Opis:  
+  
+**Uses the last invoked skill**  
+  
+Przykład:  
+  
+```python  
+UseLastSkill()  
 ```  
   
 ### UseSkill  
