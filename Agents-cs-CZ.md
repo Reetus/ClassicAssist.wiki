@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 27.02.2022 8:46:42  
-Verze: 0.4.385  
+Generováno na 27.02.2022 17:50:33  
+Verze: 0.4.386  
 PoodyCZ(Dorchaide)  
   
 ## Agenti  
