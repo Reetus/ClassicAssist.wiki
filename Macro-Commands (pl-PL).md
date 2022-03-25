@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 24.03.2022 12:35:18  
-Wersja: 0.4.389  
+Utworzono na 25.03.2022 06:27:49  
+Wersja: 0.4.390  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -156,6 +156,7 @@ Aru (ŁCh)
 [InvokeVirtue](Main-pl-PL#InvokeVirtue)  
 [Logout](Main-pl-PL#Logout)  
 [MessageBox](Main-pl-PL#MessageBox)  
+[OpenECV](Main-pl-PL#OpenECV)  
 [Pause](Main-pl-PL#Pause)  
 [Playing](Main-pl-PL#Playing)  
 [Playing](Main-pl-PL#Playing)  

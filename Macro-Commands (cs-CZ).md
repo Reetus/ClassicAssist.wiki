@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 24.03.2022 12:35:18  
-Verze: 0.4.389  
+Generováno na 25.03.2022 6:27:49  
+Verze: 0.4.390  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -180,6 +180,7 @@ PoodyCZ(Dorchaide)
 [InvokeVirtue](Main-cs-CZ#InvokeVirtue)  
 [Logout](Main-cs-CZ#Logout)  
 [MessageBox](Main-cs-CZ#MessageBox)  
+[OpenECV](Main-cs-CZ#OpenECV)  
 [Pause](Main-cs-CZ#Pause)  
 [Playing](Main-cs-CZ#Playing)  
 [Playing](Main-cs-CZ#Playing)  

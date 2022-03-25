@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-03-24 오후 12:35:18  
-버전: 0.4.389  
+생성된 2022-03-25 오전 6:27:49  
+버전: 0.4.390  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -143,6 +143,25 @@ Logout()
   
 ```python  
 MessageBox("title", "message")  
+```  
+  
+### OpenECV  
+  
+메서드 시그니처:  
+  
+**Void OpenECV(System.Object)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+  
+설명:  
+  
+**Open entity collection viewer for specified container serial/alias**  
+  
+예시:  
+  
+```python  
+OpenECV('backpack')  
 ```  
   
 ### Pause  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/24/2022 12:35:18 PM  
-Version: 0.4.389  
+Generated on 3/25/2022 6:27:49 AM  
+Version: 0.4.390  
   
 ## Entity  
 ### AddFriend  

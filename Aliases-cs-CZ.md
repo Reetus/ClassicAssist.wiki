@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 24.03.2022 12:35:18  
-Verze: 0.4.389  
+Generováno na 25.03.2022 6:27:49  
+Verze: 0.4.390  
 PoodyCZ(Dorchaide)  
   
 ## Aliasy  

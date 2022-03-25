@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 24.03.2022 12:35:18  
-Wersja: 0.4.389  
+Utworzono na 25.03.2022 06:27:49  
+Wersja: 0.4.390  
 Aru (ŁCh)  
   
 ## Główne  
@@ -145,6 +145,25 @@ Przykład:
 MessageBox("title", "message")  
 ```  
   
+### OpenECV  
+  
+Sygnatura metody:  
+  
+**Void OpenECV(System.Object)**  
+  
+#### Parametry  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
+  
+Opis:  
+  
+**Open entity collection viewer for specified container serial/alias**  
+  
+Przykład:  
+  
+```python  
+OpenECV('backpack')  
+```  
+  
 ### Pause  
   
 Sygnatura metody:  
@@ -168,10 +187,7 @@ Pause(1000)
   
 Sygnatura metody:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parametry  
-* macroname: Nazwa makra.  
+**Boolean Playing()**  
   
 Opis:  
   
@@ -187,7 +203,10 @@ if Playing():
   
 Sygnatura metody:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parametry  
+* macroname: Nazwa makra.  
   
 Opis:  
   

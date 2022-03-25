@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/03/2022 12:35:18  
-Versione: 0.4.389  
+Generato il 25/03/2022 06:27:49  
+Versione: 0.4.390  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -197,6 +197,7 @@ Tradotto da riin4
 [InvokeVirtue](Main-it-IT#InvokeVirtue)  
 [Logout](Main-it-IT#Logout)  
 [MessageBox](Main-it-IT#MessageBox)  
+[OpenECV](Main-it-IT#OpenECV)  
 [Pause](Main-it-IT#Pause)  
 [Playing](Main-it-IT#Playing)  
 [Playing](Main-it-IT#Playing)  

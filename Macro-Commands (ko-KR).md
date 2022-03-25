@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-03-24 오후 12:35:18  
-버전: 0.4.389  
+생성된 2022-03-25 오전 6:27:49  
+버전: 0.4.390  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -124,6 +124,7 @@ Translated by Mark Hunt & Andy H.
 [InvokeVirtue](Main-ko-KR#InvokeVirtue)  
 [Logout](Main-ko-KR#Logout)  
 [MessageBox](Main-ko-KR#MessageBox)  
+[OpenECV](Main-ko-KR#OpenECV)  
 [Pause](Main-ko-KR#Pause)  
 [Playing](Main-ko-KR#Playing)  
 [Playing](Main-ko-KR#Playing)  

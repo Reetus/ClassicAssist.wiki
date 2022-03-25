@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/24/2022 12:35:18 PM  
-Version: 0.4.389  
+Generated on 3/25/2022 6:27:49 AM  
+Version: 0.4.390  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -165,6 +165,7 @@ Version: 0.4.389
 [InvokeVirtue](Main#InvokeVirtue)  
 [Logout](Main#Logout)  
 [MessageBox](Main#MessageBox)  
+[OpenECV](Main#OpenECV)  
 [Pause](Main#Pause)  
 [Playing](Main#Playing)  
 [Playing](Main#Playing)  

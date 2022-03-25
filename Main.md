@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/24/2022 12:35:18 PM  
-Version: 0.4.389  
+Generated on 3/25/2022 6:27:49 AM  
+Version: 0.4.390  
   
 ## Main  
 ### DisplayQuestPointer  
@@ -142,6 +142,25 @@ Example:
   
 ```python  
 MessageBox("title", "message")  
+```  
+  
+### OpenECV  
+  
+Method Signature:  
+  
+**Void OpenECV(System.Object)**  
+  
+#### Parameters  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
+Description:  
+  
+**Open entity collection viewer for specified container serial/alias**  
+  
+Example:  
+  
+```python  
+OpenECV('backpack')  
 ```  
   
 ### Pause  

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 24/03/2022 12:35:18  
-Versione: 0.4.389  
+Generato il 25/03/2022 06:27:49  
+Versione: 0.4.390  
 Tradotto da riin4  
   
 ## Principale  
@@ -143,6 +143,25 @@ Esempio:
   
 ```python  
 MessageBox("title", "message")  
+```  
+  
+### OpenECV  
+  
+Sintassi del comando:  
+  
+**Void OpenECV(System.Object)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+  
+Descrizione:  
+  
+**Open entity collection viewer for specified container serial/alias**  
+  
+Esempio:  
+  
+```python  
+OpenECV('backpack')  
 ```  
   
 ### Pause  
