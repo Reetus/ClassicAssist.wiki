@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-03-25 오전 8:43:29  
-버전: 0.4.391  
+생성된 2022-03-31 오전 10:05:51  
+버전: 0.4.392  
 Translated by Mark Hunt & Andy H.  
   
 ## 이동  
@@ -114,7 +114,10 @@ Pause(25) # there is a delay between calling Pathfind() and Pathfinding() being 
 while Pathfinding():
  Pause(50)
  
-HeadMsg("die scum", "self")  
+HeadMsg("die scum", "self")
+
+# Cancel pathfind in progress
+Pathfind(-1)  
 ```  
   
 ### Run  

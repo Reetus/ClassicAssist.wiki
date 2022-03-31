@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/25/2022 8:43:28 AM  
-Version: 0.4.391  
+Generated on 3/31/2022 10:05:51 AM  
+Version: 0.4.392  
   
 ## Movement  
 ### Follow  
@@ -113,7 +113,10 @@ Pause(25) # there is a delay between calling Pathfind() and Pathfinding() being 
 while Pathfinding():
  Pause(50)
  
-HeadMsg("die scum", "self")  
+HeadMsg("die scum", "self")
+
+# Cancel pathfind in progress
+Pathfind(-1)  
 ```  
   
 ### Run  
