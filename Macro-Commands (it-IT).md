@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 31/03/2022 10:05:51  
-Versione: 0.4.392  
+Generato il 05/04/2022 12:10:22  
+Versione: 0.4.393  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -214,6 +214,7 @@ Tradotto da riin4
 [WaitForProperties](Properties-it-IT#WaitForProperties)  
 ## [Scripts](Macros-it-IT)  
 [IsRunning](Macros-it-IT#IsRunning)  
+[PlayCUOMacro](Macros-it-IT#PlayCUOMacro)  
 [PlayMacro](Macros-it-IT#PlayMacro)  
 [Replay](Macros-it-IT#Replay)  
 [Stop](Macros-it-IT#Stop)  

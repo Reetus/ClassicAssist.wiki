@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 31.03.2022 10:05:51  
-Verze: 0.4.392  
+Generováno na 05.04.2022 12:10:22  
+Verze: 0.4.393  
 PoodyCZ(Dorchaide)  
   
 ## Makra  
@@ -21,6 +21,25 @@ Příklad:
   
 ```python  
 if IsRunning('macro'):  
+```  
+  
+### PlayCUOMacro  
+  
+Podpis metody:  
+  
+**Void PlayCUOMacro(System.String)**  
+  
+#### Parametry  
+* name: Název makra.  
+  
+Popis:  
+  
+**Plays the specified CUO macro name**  
+  
+Příklad:  
+  
+```python  
+PlayCUOMacro('Paperdoll')  
 ```  
   
 ### PlayMacro  

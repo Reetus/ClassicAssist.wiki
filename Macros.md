@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/31/2022 10:05:51 AM  
-Version: 0.4.392  
+Generated on 4/5/2022 12:10:22 PM  
+Version: 0.4.393  
   
 ## Macros  
 ### IsRunning  
@@ -20,6 +20,25 @@ Example:
   
 ```python  
 if IsRunning('macro'):  
+```  
+  
+### PlayCUOMacro  
+  
+Method Signature:  
+  
+**Void PlayCUOMacro(System.String)**  
+  
+#### Parameters  
+* name: Macro name.  
+  
+Description:  
+  
+**Plays the specified CUO macro name**  
+  
+Example:  
+  
+```python  
+PlayCUOMacro('Paperdoll')  
 ```  
   
 ### PlayMacro  

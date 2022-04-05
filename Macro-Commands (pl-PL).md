@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 31.03.2022 10:05:51  
-Wersja: 0.4.392  
+Utworzono na 05.04.2022 12:10:22  
+Wersja: 0.4.393  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -198,6 +198,7 @@ Aru (ŁCh)
 [RemoveList](Lists-pl-PL#RemoveList)  
 ## [Makra](Macros-pl-PL)  
 [IsRunning](Macros-pl-PL#IsRunning)  
+[PlayCUOMacro](Macros-pl-PL#PlayCUOMacro)  
 [PlayMacro](Macros-pl-PL#PlayMacro)  
 [Replay](Macros-pl-PL#Replay)  
 [Stop](Macros-pl-PL#Stop)  

@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-03-31 오전 10:05:51  
-버전: 0.4.392  
+생성된 2022-04-05 오후 12:10:22  
+버전: 0.4.393  
 Translated by Mark Hunt & Andy H.  
   
 ## 매크로  
@@ -21,6 +21,25 @@ Translated by Mark Hunt & Andy H.
   
 ```python  
 if IsRunning('macro'):  
+```  
+  
+### PlayCUOMacro  
+  
+메서드 시그니처:  
+  
+**Void PlayCUOMacro(System.String)**  
+  
+#### 파라미터  
+* name: 매크로 이름.  
+  
+설명:  
+  
+**Plays the specified CUO macro name**  
+  
+예시:  
+  
+```python  
+PlayCUOMacro('Paperdoll')  
 ```  
   
 ### PlayMacro  

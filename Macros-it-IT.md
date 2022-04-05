@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 31/03/2022 10:05:51  
-Versione: 0.4.392  
+Generato il 05/04/2022 12:10:22  
+Versione: 0.4.393  
 Tradotto da riin4  
   
 ## Scripts  
@@ -21,6 +21,25 @@ Esempio:
   
 ```python  
 if IsRunning('macro'):  
+```  
+  
+### PlayCUOMacro  
+  
+Sintassi del comando:  
+  
+**Void PlayCUOMacro(System.String)**  
+  
+#### Parametri  
+* name: Nome Script.  
+  
+Descrizione:  
+  
+**Plays the specified CUO macro name**  
+  
+Esempio:  
+  
+```python  
+PlayCUOMacro('Paperdoll')  
 ```  
   
 ### PlayMacro  

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 31.03.2022 10:05:51  
-Wersja: 0.4.392  
+Utworzono na 05.04.2022 12:10:22  
+Wersja: 0.4.393  
 Aru (ŁCh)  
   
 ## Poruszanie  
@@ -114,10 +114,7 @@ Pause(25) # there is a delay between calling Pathfind() and Pathfinding() being 
 while Pathfinding():
  Pause(50)
  
-HeadMsg("die scum", "self")
-
-# Cancel pathfind in progress
-Pathfind(-1)  
+HeadMsg("die scum", "self")  
 ```  
   
 ### Run  

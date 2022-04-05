@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/31/2022 10:05:51 AM  
-Version: 0.4.392  
+Generated on 4/5/2022 12:10:22 PM  
+Version: 0.4.393  
   
 ## Movement  
 ### Follow  
@@ -65,7 +65,10 @@ Pathfind(1438, 1630, 20)
 
 #Pathfind to entity
 SetEnemy(0x3c9)
-Pathfind('enemy')  
+Pathfind('enemy')
+
+# Cancel pathfind in progress
+Pathfind(-1)  
 ```  
   
 ### Pathfind  
@@ -91,7 +94,10 @@ Pathfind(1438, 1630, 20)
 
 #Pathfind to entity
 SetEnemy(0x3c9)
-Pathfind('enemy')  
+Pathfind('enemy')
+
+# Cancel pathfind in progress
+Pathfind(-1)  
 ```  
   
 ### Pathfinding  
@@ -113,10 +119,7 @@ Pause(25) # there is a delay between calling Pathfind() and Pathfinding() being 
 while Pathfinding():
  Pause(50)
  
-HeadMsg("die scum", "self")
-
-# Cancel pathfind in progress
-Pathfind(-1)  
+HeadMsg("die scum", "self")  
 ```  
   
 ### Run  

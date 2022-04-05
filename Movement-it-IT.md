@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 31/03/2022 10:05:51  
-Versione: 0.4.392  
+Generato il 05/04/2022 12:10:22  
+Versione: 0.4.393  
 Tradotto da riin4  
   
 ## Movimento  
@@ -68,7 +68,10 @@ Pathfind(1438, 1630, 20)
 
 #Pathfind to entity
 SetEnemy(0x3c9)
-Pathfind('enemy')  
+Pathfind('enemy')
+
+# Cancel pathfind in progress
+Pathfind(-1)  
 ```  
   
 ### Pathfind  
@@ -92,7 +95,10 @@ Pathfind(1438, 1630, 20)
 
 #Pathfind to entity
 SetEnemy(0x3c9)
-Pathfind('enemy')  
+Pathfind('enemy')
+
+# Cancel pathfind in progress
+Pathfind(-1)  
 ```  
   
 ### Pathfinding  
@@ -114,10 +120,7 @@ Pause(25) # there is a delay between calling Pathfind() and Pathfinding() being 
 while Pathfinding():
  Pause(50)
  
-HeadMsg("die scum", "self")
-
-# Cancel pathfind in progress
-Pathfind(-1)  
+HeadMsg("die scum", "self")  
 ```  
   
 ### Run  

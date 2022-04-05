@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 31.03.2022 10:05:51  
-Verze: 0.4.392  
+Generováno na 05.04.2022 12:10:22  
+Verze: 0.4.393  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -197,6 +197,7 @@ PoodyCZ(Dorchaide)
 [InterruptSpell](Spells-cs-CZ#InterruptSpell)  
 ## [Makra](Macros-cs-CZ)  
 [IsRunning](Macros-cs-CZ#IsRunning)  
+[PlayCUOMacro](Macros-cs-CZ#PlayCUOMacro)  
 [PlayMacro](Macros-cs-CZ#PlayMacro)  
 [Replay](Macros-cs-CZ#Replay)  
 [Stop](Macros-cs-CZ#Stop)  

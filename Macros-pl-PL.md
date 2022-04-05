@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 31.03.2022 10:05:51  
-Wersja: 0.4.392  
+Utworzono na 05.04.2022 12:10:22  
+Wersja: 0.4.393  
 Aru (ŁCh)  
   
 ## Makra  
@@ -21,6 +21,25 @@ Przykład:
   
 ```python  
 if IsRunning('macro'):  
+```  
+  
+### PlayCUOMacro  
+  
+Sygnatura metody:  
+  
+**Void PlayCUOMacro(System.String)**  
+  
+#### Parametry  
+* name: Nazwa makra.  
+  
+Opis:  
+  
+**Plays the specified CUO macro name**  
+  
+Przykład:  
+  
+```python  
+PlayCUOMacro('Paperdoll')  
 ```  
   
 ### PlayMacro  
