@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 05.04.2022 12:10:22  
-Wersja: 0.4.393  
+Utworzono na 17.04.2022 09:09:49  
+Wersja: 0.4.394  
 Aru (ŁCh)  
   
 ## Umiejętności...  
