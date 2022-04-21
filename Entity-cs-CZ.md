@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 17.04.2022 9:26:47  
-Verze: 0.4.395  
+Generováno na 21.04.2022 1:31:19  
+Verze: 0.4.397  
 PoodyCZ(Dorchaide)  
   
 ## Entita  
@@ -329,25 +329,6 @@ Run(DirectionTo("enemy"))
   
 Podpis metody:  
   
-**Int32 Distance(System.Object)**  
-  
-#### Parametry  
-* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self". (Volitelný)  
-  
-Popis:  
-  
-**Vrátí vzdálenost k danému objektu.**  
-  
-Příklad:  
-  
-```python  
-if Distance("mount") < 4:  
-```  
-  
-### Distance  
-  
-Podpis metody:  
-  
 **Int32 Distance(Int32, Int32)**  
   
 #### Parametry  
@@ -366,6 +347,25 @@ location = (1000, 1000, 0)
 while Distance(location[0], location[1]) > 2:
  Pathfind(location[0], location[1], location[2])
  Pause(1000)  
+```  
+  
+### Distance  
+  
+Podpis metody:  
+  
+**Int32 Distance(System.Object)**  
+  
+#### Parametry  
+* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self". (Volitelný)  
+  
+Popis:  
+  
+**Vrátí vzdálenost k danému objektu.**  
+  
+Příklad:  
+  
+```python  
+if Distance("mount") < 4:  
 ```  
   
 ### Enemy  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/17/2022 9:26:47 AM  
-Version: 0.4.395  
+Generated on 4/21/2022 1:31:19 AM  
+Version: 0.4.397  
   
 ## Actions  
 ### Attack  
@@ -426,11 +426,11 @@ WaitForContents("backpack", 5000)
   
 Method Signature:  
   
-**Boolean WaitForContext(System.Object, System.String, Int32)**  
+**Boolean WaitForContext(System.Object, Int32, Int32)**  
   
 #### Parameters  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* entryname: String value - See description for usage.  
+* entry: Context menu entry index number.  
 * timeout: Timeout specified in milliseconds.  
   
 Description:  
@@ -450,11 +450,11 @@ WaitForContext('self', "Open Item Insurance Menu", 5000)
   
 Method Signature:  
   
-**Boolean WaitForContext(System.Object, Int32, Int32)**  
+**Boolean WaitForContext(System.Object, System.String, Int32)**  
   
 #### Parameters  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
-* entry: Context menu entry index number.  
+* entryname: String value - See description for usage.  
 * timeout: Timeout specified in milliseconds.  
   
 Description:  

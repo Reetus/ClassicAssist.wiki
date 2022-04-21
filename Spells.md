@@ -1,17 +1,16 @@
 # ClassicAssist Macro Commands  
-Generated on 4/17/2022 9:26:47 AM  
-Version: 0.4.395  
+Generated on 4/21/2022 1:31:19 AM  
+Version: 0.4.397  
   
 ## Spells  
 ### Cast  
   
 Method Signature:  
   
-**Boolean Cast(System.String, System.Object)**  
+**Void Cast(System.String)**  
   
 #### Parameters  
 * name: Spell name.  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -27,10 +26,11 @@ Cast("Recall", "runebook")
   
 Method Signature:  
   
-**Void Cast(System.String)**  
+**Boolean Cast(System.String, System.Object)**  
   
 #### Parameters  
 * name: Spell name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   

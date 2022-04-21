@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/17/2022 9:26:47 AM  
-Version: 0.4.395  
+Generated on 4/21/2022 1:31:19 AM  
+Version: 0.4.397  
   
 ## Main  
 ### DisplayQuestPointer  
@@ -186,10 +186,7 @@ Pause(1000)
   
 Method Signature:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parameters  
-* macroname: Macro name.  
+**Boolean Playing()**  
   
 Description:  
   
@@ -205,7 +202,10 @@ if Playing():
   
 Method Signature:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parameters  
+* macroname: Macro name.  
   
 Description:  
   
@@ -263,6 +263,22 @@ Example:
   
 ```python  
 Resync()  
+```  
+  
+### SetAutologin  
+  
+Method Signature:  
+  
+**Void SetAutologin(Boolean, System.String, Int32, Int32)**  
+  
+Description:  
+  
+**Configures autologin settings**  
+  
+Example:  
+  
+```python  
+SetAutologin(False)  
 ```  
   
 ### SetQuietMode  

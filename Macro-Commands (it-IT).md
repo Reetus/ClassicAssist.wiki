@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 17/04/2022 09:26:47  
-Versione: 0.4.395  
+Generato il 21/04/2022 01:31:19  
+Versione: 0.4.397  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -21,6 +21,7 @@ Tradotto da riin4
 [Organizing](Agents-it-IT#Organizing)  
 [SetAutolootContainer](Agents-it-IT#SetAutolootContainer)  
 [SetOrganizerContainers](Agents-it-IT#SetOrganizerContainers)  
+[SetScavenger](Agents-it-IT#SetScavenger)  
 [SetVendorBuyAutoBuy](Agents-it-IT#SetVendorBuyAutoBuy)  
 [Undress](Agents-it-IT#Undress)  
 ## [Alias](Aliases-it-IT)  
@@ -152,18 +153,18 @@ Tradotto da riin4
 [PopList](Lists-it-IT#PopList)  
 [PushList](Lists-it-IT#PushList)  
 [RemoveList](Lists-it-IT#RemoveList)  
-## [Menu](Menus-it-IT)  
-[CloseMenu](Menus-it-IT#CloseMenu)  
-[InMenu](Menus-it-IT#InMenu)  
-[MenuExists](Menus-it-IT#MenuExists)  
-[ReplyMenu](Menus-it-IT#ReplyMenu)  
-[WaitForMenu](Menus-it-IT#WaitForMenu)  
 ## [Menu](Menu-it-IT)  
 [CloseMenu](Menu-it-IT#CloseMenu)  
 [InMenu](Menu-it-IT#InMenu)  
 [MenuExists](Menu-it-IT#MenuExists)  
 [ReplyMenu](Menu-it-IT#ReplyMenu)  
 [WaitForMenu](Menu-it-IT#WaitForMenu)  
+## [Menu](Menus-it-IT)  
+[CloseMenu](Menus-it-IT#CloseMenu)  
+[InMenu](Menus-it-IT#InMenu)  
+[MenuExists](Menus-it-IT#MenuExists)  
+[ReplyMenu](Menus-it-IT#ReplyMenu)  
+[WaitForMenu](Menus-it-IT#WaitForMenu)  
 ## [Messaggi](Messages-it-IT)  
 [AllyMsg](Messages-it-IT#AllyMsg)  
 [CancelPrompt](Messages-it-IT#CancelPrompt)  
@@ -204,6 +205,7 @@ Tradotto da riin4
 [PlaySound](Main-it-IT#PlaySound)  
 [Quit](Main-it-IT#Quit)  
 [Resync](Main-it-IT#Resync)  
+[SetAutologin](Main-it-IT#SetAutologin)  
 [SetQuietMode](Main-it-IT#SetQuietMode)  
 [Snapshot](Main-it-IT#Snapshot)  
 [SysMessage](Main-it-IT#SysMessage)  
@@ -260,3 +262,8 @@ Tradotto da riin4
 [Timer](Timers-it-IT#Timer)  
 [TimerExists](Timers-it-IT#TimerExists)  
 [TimerMsg](Timers-it-IT#TimerMsg)  
+## [Trade](Trade-it-IT)  
+[TradeAccept](Trade-it-IT#TradeAccept)  
+[TradeClose](Trade-it-IT#TradeClose)  
+[TradeReject](Trade-it-IT#TradeReject)  
+[WaitForTradeWindow](Trade-it-IT#WaitForTradeWindow)  

@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 17.04.2022 9:26:47  
-Verze: 0.4.395  
+Generováno na 21.04.2022 1:31:19  
+Verze: 0.4.397  
 PoodyCZ(Dorchaide)  
   
 ## Agenti  
@@ -184,6 +184,25 @@ Příklad:
   
 ```python  
 SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetScavenger  
+  
+Podpis metody:  
+  
+**Void SetScavenger(System.String)**  
+  
+#### Parametry  
+* onoff: "on" nebo "off". (Volitelný)  
+  
+Popis:  
+  
+**Enable/Disable/Toggle the Scavenger agent**  
+  
+Příklad:  
+  
+```python  
+SetScavenger("off")  
 ```  
   
 ### SetVendorBuyAutoBuy  

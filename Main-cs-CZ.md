@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 17.04.2022 9:26:47  
-Verze: 0.4.395  
+Generováno na 21.04.2022 1:31:19  
+Verze: 0.4.397  
 PoodyCZ(Dorchaide)  
   
 ## Hlavní  
@@ -264,6 +264,22 @@ Příklad:
   
 ```python  
 Resync()  
+```  
+  
+### SetAutologin  
+  
+Podpis metody:  
+  
+**Void SetAutologin(Boolean, System.String, Int32, Int32)**  
+  
+Popis:  
+  
+**Configures autologin settings**  
+  
+Příklad:  
+  
+```python  
+SetAutologin(False)  
 ```  
   
 ### SetQuietMode  

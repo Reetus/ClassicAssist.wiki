@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.04.2022 09:26:47  
-Wersja: 0.4.395  
+Utworzono na 21.04.2022 01:31:19  
+Wersja: 0.4.397  
 Aru (ŁCh)  
   
 ## Główne  
@@ -264,6 +264,22 @@ Przykład:
   
 ```python  
 Resync()  
+```  
+  
+### SetAutologin  
+  
+Sygnatura metody:  
+  
+**Void SetAutologin(Boolean, System.String, Int32, Int32)**  
+  
+Opis:  
+  
+**Configures autologin settings**  
+  
+Przykład:  
+  
+```python  
+SetAutologin(False)  
 ```  
   
 ### SetQuietMode  

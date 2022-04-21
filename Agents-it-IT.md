@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 17/04/2022 09:26:47  
-Versione: 0.4.395  
+Generato il 21/04/2022 01:31:19  
+Versione: 0.4.397  
 Tradotto da riin4  
   
 ## Agenti  
@@ -184,6 +184,25 @@ Esempio:
   
 ```python  
 SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetScavenger  
+  
+Sintassi del comando:  
+  
+**Void SetScavenger(System.String)**  
+  
+#### Parametri  
+* onoff: "on" oppure "off". (Opzionale)  
+  
+Descrizione:  
+  
+**Enable/Disable/Toggle the Scavenger agent**  
+  
+Esempio:  
+  
+```python  
+SetScavenger("off")  
 ```  
   
 ### SetVendorBuyAutoBuy  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/17/2022 9:26:47 AM  
-Version: 0.4.395  
+Generated on 4/21/2022 1:31:19 AM  
+Version: 0.4.397  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -45,6 +45,7 @@ Version: 0.4.395
 [Organizing](Agents#Organizing)  
 [SetAutolootContainer](Agents#SetAutolootContainer)  
 [SetOrganizerContainers](Agents#SetOrganizerContainers)  
+[SetScavenger](Agents#SetScavenger)  
 [SetVendorBuyAutoBuy](Agents#SetVendorBuyAutoBuy)  
 [Undress](Agents#Undress)  
 ## [Aliases](Aliases)  
@@ -173,6 +174,7 @@ Version: 0.4.395
 [PlaySound](Main#PlaySound)  
 [Quit](Main#Quit)  
 [Resync](Main#Resync)  
+[SetAutologin](Main#SetAutologin)  
 [SetQuietMode](Main#SetQuietMode)  
 [Snapshot](Main#Snapshot)  
 [SysMessage](Main#SysMessage)  
@@ -254,3 +256,8 @@ Version: 0.4.395
 [Timer](Timers#Timer)  
 [TimerExists](Timers#TimerExists)  
 [TimerMsg](Timers#TimerMsg)  
+## [Trade](Trade)  
+[TradeAccept](Trade#TradeAccept)  
+[TradeClose](Trade#TradeClose)  
+[TradeReject](Trade#TradeReject)  
+[WaitForTradeWindow](Trade#WaitForTradeWindow)  

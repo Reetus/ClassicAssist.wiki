@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.04.2022 09:26:47  
-Wersja: 0.4.395  
+Utworzono na 21.04.2022 01:31:19  
+Wersja: 0.4.397  
 Aru (ŁCh)  
   
 ## Akcje  
@@ -427,11 +427,11 @@ WaitForContents("backpack", 5000)
   
 Sygnatura metody:  
   
-**Boolean WaitForContext(System.Object, System.String, Int32)**  
+**Boolean WaitForContext(System.Object, Int32, Int32)**  
   
 #### Parametry  
 * obj: identyfikator lub liczba lub hex albo alias np 'self'.  
-* entryname: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* entry: Numer indeksu kontekstowego menu.  
 * timeout: Timeout w milisekundach.  
   
 Opis:  
@@ -451,11 +451,11 @@ WaitForContext('self', "Open Item Insurance Menu", 5000)
   
 Sygnatura metody:  
   
-**Boolean WaitForContext(System.Object, Int32, Int32)**  
+**Boolean WaitForContext(System.Object, System.String, Int32)**  
   
 #### Parametry  
 * obj: identyfikator lub liczba lub hex albo alias np 'self'.  
-* entry: Numer indeksu kontekstowego menu.  
+* entryname: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
 * timeout: Timeout w milisekundach.  
   
 Opis:  

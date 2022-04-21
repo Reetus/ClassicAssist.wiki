@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/17/2022 9:26:47 AM  
-Version: 0.4.395  
+Generated on 4/21/2022 1:31:19 AM  
+Version: 0.4.397  
   
 ## Journal  
 ### ClearJournal  
@@ -45,28 +45,6 @@ if InJournal("town guards", "system"):
   
 Method Signature:  
   
-**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
-  
-#### Parameters  
-* text: String value - See description for usage.  
-* timeout: Timeout specified in milliseconds.  
-* author: String value - See description for usage. (Optional)  
-* hue: Item Hue or -1 for any. (Optional)  
-  
-Description:  
-  
-**Wait the given timeout for the journal text to appear.**  
-  
-Example:  
-  
-```python  
-if WaitForJournal("town guards", 5000, "system"):  
-```  
-  
-### WaitForJournal  
-  
-Method Signature:  
-  
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
   
 #### Parameters  
@@ -87,6 +65,28 @@ if idx != None:
  print "Found text '{}' at index {}".format(text, idx)
 else:
  print 'None of them were found :('  
+```  
+  
+### WaitForJournal  
+  
+Method Signature:  
+  
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
+  
+#### Parameters  
+* text: String value - See description for usage.  
+* timeout: Timeout specified in milliseconds.  
+* author: String value - See description for usage. (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
+  
+Description:  
+  
+**Wait the given timeout for the journal text to appear.**  
+  
+Example:  
+  
+```python  
+if WaitForJournal("town guards", 5000, "system"):  
 ```  
   
 

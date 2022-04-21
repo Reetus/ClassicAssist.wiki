@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-04-17 오전 9:26:47  
-버전: 0.4.395  
+생성된 2022-04-21 오전 1:31:19  
+버전: 0.4.397  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
@@ -184,6 +184,25 @@ SetAutolootContainer("backpack")
   
 ```python  
 SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetScavenger  
+  
+메서드 시그니처:  
+  
+**Void SetScavenger(System.String)**  
+  
+#### 파라미터  
+* onoff: "on" or "off". (옵션)  
+  
+설명:  
+  
+**Enable/Disable/Toggle the Scavenger agent**  
+  
+예시:  
+  
+```python  
+SetScavenger("off")  
 ```  
   
 ### SetVendorBuyAutoBuy  

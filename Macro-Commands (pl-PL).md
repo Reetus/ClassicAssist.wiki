@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.04.2022 09:26:47  
-Wersja: 0.4.395  
+Utworzono na 21.04.2022 01:31:19  
+Wersja: 0.4.397  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -14,6 +14,7 @@ Aru (ŁCh)
 [Organizing](Agents-pl-PL#Organizing)  
 [SetAutolootContainer](Agents-pl-PL#SetAutolootContainer)  
 [SetOrganizerContainers](Agents-pl-PL#SetOrganizerContainers)  
+[SetScavenger](Agents-pl-PL#SetScavenger)  
 [SetVendorBuyAutoBuy](Agents-pl-PL#SetVendorBuyAutoBuy)  
 [Undress](Agents-pl-PL#Undress)  
 ## [Akcje](Actions-pl-PL)  
@@ -163,6 +164,7 @@ Aru (ŁCh)
 [PlaySound](Main-pl-PL#PlaySound)  
 [Quit](Main-pl-PL#Quit)  
 [Resync](Main-pl-PL#Resync)  
+[SetAutologin](Main-pl-PL#SetAutologin)  
 [SetQuietMode](Main-pl-PL#SetQuietMode)  
 [Snapshot](Main-pl-PL#Snapshot)  
 [SysMessage](Main-pl-PL#SysMessage)  
@@ -235,6 +237,11 @@ Aru (ŁCh)
 [SkillState](Skills-pl-PL#SkillState)  
 [UseLastSkill](Skills-pl-PL#UseLastSkill)  
 [UseSkill](Skills-pl-PL#UseSkill)  
+## [Trade](Trade-pl-PL)  
+[TradeAccept](Trade-pl-PL#TradeAccept)  
+[TradeClose](Trade-pl-PL#TradeClose)  
+[TradeReject](Trade-pl-PL#TradeReject)  
+[WaitForTradeWindow](Trade-pl-PL#WaitForTradeWindow)  
 ## [Umiejętności...](Abilities-pl-PL)  
 [ActiveAbility](Abilities-pl-PL#ActiveAbility)  
 [ClearAbility](Abilities-pl-PL#ClearAbility)  

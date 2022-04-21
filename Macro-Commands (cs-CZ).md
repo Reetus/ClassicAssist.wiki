@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 17.04.2022 9:26:47  
-Verze: 0.4.395  
+Generováno na 21.04.2022 1:31:19  
+Verze: 0.4.397  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -14,6 +14,7 @@ PoodyCZ(Dorchaide)
 [Organizing](Agents-cs-CZ#Organizing)  
 [SetAutolootContainer](Agents-cs-CZ#SetAutolootContainer)  
 [SetOrganizerContainers](Agents-cs-CZ#SetOrganizerContainers)  
+[SetScavenger](Agents-cs-CZ#SetScavenger)  
 [SetVendorBuyAutoBuy](Agents-cs-CZ#SetVendorBuyAutoBuy)  
 [Undress](Agents-cs-CZ#Undress)  
 ## [Akce](Actions-cs-CZ)  
@@ -187,6 +188,7 @@ PoodyCZ(Dorchaide)
 [PlaySound](Main-cs-CZ#PlaySound)  
 [Quit](Main-cs-CZ#Quit)  
 [Resync](Main-cs-CZ#Resync)  
+[SetAutologin](Main-cs-CZ#SetAutologin)  
 [SetQuietMode](Main-cs-CZ#SetQuietMode)  
 [Snapshot](Main-cs-CZ#Snapshot)  
 [SysMessage](Main-cs-CZ#SysMessage)  
@@ -242,6 +244,11 @@ PoodyCZ(Dorchaide)
 [PopList](Lists-cs-CZ#PopList)  
 [PushList](Lists-cs-CZ#PushList)  
 [RemoveList](Lists-cs-CZ#RemoveList)  
+## [Trade](Trade-cs-CZ)  
+[TradeAccept](Trade-cs-CZ#TradeAccept)  
+[TradeClose](Trade-cs-CZ#TradeClose)  
+[TradeReject](Trade-cs-CZ#TradeReject)  
+[WaitForTradeWindow](Trade-cs-CZ#WaitForTradeWindow)  
 ## [Vlastnosti](Properties-cs-CZ)  
 [Property](Properties-cs-CZ#Property)  
 [PropertyValue](Properties-cs-CZ#PropertyValue)  

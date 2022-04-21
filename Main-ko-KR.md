@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-04-17 오전 9:26:47  
-버전: 0.4.395  
+생성된 2022-04-21 오전 1:31:19  
+버전: 0.4.397  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -264,6 +264,22 @@ Quit()
   
 ```python  
 Resync()  
+```  
+  
+### SetAutologin  
+  
+메서드 시그니처:  
+  
+**Void SetAutologin(Boolean, System.String, Int32, Int32)**  
+  
+설명:  
+  
+**Configures autologin settings**  
+  
+예시:  
+  
+```python  
+SetAutologin(False)  
 ```  
   
 ### SetQuietMode  

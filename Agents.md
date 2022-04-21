@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/17/2022 9:26:47 AM  
-Version: 0.4.395  
+Generated on 4/21/2022 1:31:19 AM  
+Version: 0.4.397  
   
 ## Agents  
 ### Autoloot  
@@ -183,6 +183,25 @@ Example:
   
 ```python  
 SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetScavenger  
+  
+Method Signature:  
+  
+**Void SetScavenger(System.String)**  
+  
+#### Parameters  
+* onoff: "on" or "off". (Optional)  
+  
+Description:  
+  
+**Enable/Disable/Toggle the Scavenger agent**  
+  
+Example:  
+  
+```python  
+SetScavenger("off")  
 ```  
   
 ### SetVendorBuyAutoBuy  

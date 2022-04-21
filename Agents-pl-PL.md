@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 17.04.2022 09:26:47  
-Wersja: 0.4.395  
+Utworzono na 21.04.2022 01:31:19  
+Wersja: 0.4.397  
 Aru (ŁCh)  
   
 ## Agenci  
@@ -184,6 +184,25 @@ Przykład:
   
 ```python  
 SetOrganizerContainers("Organizer-1", "backpack", "bank")  
+```  
+  
+### SetScavenger  
+  
+Sygnatura metody:  
+  
+**Void SetScavenger(System.String)**  
+  
+#### Parametry  
+* onoff: "on" lub "off". (Opcjonalny)  
+  
+Opis:  
+  
+**Enable/Disable/Toggle the Scavenger agent**  
+  
+Przykład:  
+  
+```python  
+SetScavenger("off")  
 ```  
   
 ### SetVendorBuyAutoBuy  
