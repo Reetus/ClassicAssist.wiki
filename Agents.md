@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/21/2022 1:31:19 AM  
-Version: 0.4.397  
+Generated on 4/22/2022 3:09:33 AM  
+Version: 0.4.398  
   
 ## Agents  
 ### Autoloot  
