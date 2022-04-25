@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 22.04.2022 3:09:33  
-Verze: 0.4.398  
+Generováno na 25.04.2022 2:25:45  
+Verze: 0.4.399  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -114,6 +114,8 @@ PoodyCZ(Dorchaide)
 [Distance](Entity-cs-CZ#Distance)  
 [Enemy](Entity-cs-CZ#Enemy)  
 [EquipWand](Entity-cs-CZ#EquipWand)  
+[FasterCasting](Entity-cs-CZ#FasterCasting)  
+[FasterCastRecovery](Entity-cs-CZ#FasterCastRecovery)  
 [FindObject](Entity-cs-CZ#FindObject)  
 [FindType](Entity-cs-CZ#FindType)  
 [FindWand](Entity-cs-CZ#FindWand)  

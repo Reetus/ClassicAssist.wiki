@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/22/2022 3:09:33 AM  
-Version: 0.4.398  
+Generated on 4/25/2022 2:25:45 AM  
+Version: 0.4.399  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -78,6 +78,8 @@ Version: 0.4.398
 [Distance](Entity#Distance)  
 [Enemy](Entity#Enemy)  
 [EquipWand](Entity#EquipWand)  
+[FasterCasting](Entity#FasterCasting)  
+[FasterCastRecovery](Entity#FasterCastRecovery)  
 [FindObject](Entity#FindObject)  
 [FindType](Entity#FindType)  
 [FindWand](Entity#FindWand)  

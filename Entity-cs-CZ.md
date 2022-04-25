@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 22.04.2022 3:09:33  
-Verze: 0.4.398  
+Generováno na 25.04.2022 2:25:45  
+Verze: 0.4.399  
 PoodyCZ(Dorchaide)  
   
 ## Entita  
@@ -411,6 +411,38 @@ if FindWand("fireball", "backpack", 5):
   ClearHands("left")
  #Vybaví hůlku
  EquipWand("fireball")  
+```  
+  
+### FasterCasting  
+  
+Podpis metody:  
+  
+**Double FasterCasting()**  
+  
+Popis:  
+  
+**Return faster casting value.**  
+  
+Příklad:  
+  
+```python  
+fc = FasterCasting()  
+```  
+  
+### FasterCastRecovery  
+  
+Podpis metody:  
+  
+**Double FasterCastRecovery()**  
+  
+Popis:  
+  
+**Return faster cast recovery value.**  
+  
+Příklad:  
+  
+```python  
+fcr = FasterCastRecovery()  
 ```  
   
 ### FindObject  

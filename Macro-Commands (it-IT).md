@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 22/04/2022 03:09:33  
-Versione: 0.4.398  
+Generato il 25/04/2022 02:25:45  
+Versione: 0.4.399  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -79,6 +79,8 @@ Tradotto da riin4
 [Distance](Entity-it-IT#Distance)  
 [Enemy](Entity-it-IT#Enemy)  
 [EquipWand](Entity-it-IT#EquipWand)  
+[FasterCasting](Entity-it-IT#FasterCasting)  
+[FasterCastRecovery](Entity-it-IT#FasterCastRecovery)  
 [FindObject](Entity-it-IT#FindObject)  
 [FindType](Entity-it-IT#FindType)  
 [FindWand](Entity-it-IT#FindWand)  
@@ -153,18 +155,18 @@ Tradotto da riin4
 [PopList](Lists-it-IT#PopList)  
 [PushList](Lists-it-IT#PushList)  
 [RemoveList](Lists-it-IT#RemoveList)  
-## [Menu](Menu-it-IT)  
-[CloseMenu](Menu-it-IT#CloseMenu)  
-[InMenu](Menu-it-IT#InMenu)  
-[MenuExists](Menu-it-IT#MenuExists)  
-[ReplyMenu](Menu-it-IT#ReplyMenu)  
-[WaitForMenu](Menu-it-IT#WaitForMenu)  
 ## [Menu](Menus-it-IT)  
 [CloseMenu](Menus-it-IT#CloseMenu)  
 [InMenu](Menus-it-IT#InMenu)  
 [MenuExists](Menus-it-IT#MenuExists)  
 [ReplyMenu](Menus-it-IT#ReplyMenu)  
 [WaitForMenu](Menus-it-IT#WaitForMenu)  
+## [Menu](Menu-it-IT)  
+[CloseMenu](Menu-it-IT#CloseMenu)  
+[InMenu](Menu-it-IT#InMenu)  
+[MenuExists](Menu-it-IT#MenuExists)  
+[ReplyMenu](Menu-it-IT#ReplyMenu)  
+[WaitForMenu](Menu-it-IT#WaitForMenu)  
 ## [Messaggi](Messages-it-IT)  
 [AllyMsg](Messages-it-IT#AllyMsg)  
 [CancelPrompt](Messages-it-IT#CancelPrompt)  

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 22.04.2022 03:09:33  
-Wersja: 0.4.398  
+Utworzono na 25.04.2022 02:25:45  
+Wersja: 0.4.399  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -102,6 +102,8 @@ Aru (ŁCh)
 [Distance](Entity-pl-PL#Distance)  
 [Enemy](Entity-pl-PL#Enemy)  
 [EquipWand](Entity-pl-PL#EquipWand)  
+[FasterCasting](Entity-pl-PL#FasterCasting)  
+[FasterCastRecovery](Entity-pl-PL#FasterCastRecovery)  
 [FindObject](Entity-pl-PL#FindObject)  
 [FindType](Entity-pl-PL#FindType)  
 [FindWand](Entity-pl-PL#FindWand)  

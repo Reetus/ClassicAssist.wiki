@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 22/04/2022 03:09:33  
-Versione: 0.4.398  
+Generato il 25/04/2022 02:25:45  
+Versione: 0.4.399  
 Tradotto da riin4  
   
 ## Elemento  
@@ -410,6 +410,38 @@ if FindWand("fireball", "backpack", 5):
   ClearHands("left")
  #Equip the wand
  EquipWand("fireball")  
+```  
+  
+### FasterCasting  
+  
+Sintassi del comando:  
+  
+**Double FasterCasting()**  
+  
+Descrizione:  
+  
+**Return faster casting value.**  
+  
+Esempio:  
+  
+```python  
+fc = FasterCasting()  
+```  
+  
+### FasterCastRecovery  
+  
+Sintassi del comando:  
+  
+**Double FasterCastRecovery()**  
+  
+Descrizione:  
+  
+**Return faster cast recovery value.**  
+  
+Esempio:  
+  
+```python  
+fcr = FasterCastRecovery()  
 ```  
   
 ### FindObject  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/22/2022 3:09:33 AM  
-Version: 0.4.398  
+Generated on 4/25/2022 2:25:45 AM  
+Version: 0.4.399  
   
 ## Entity  
 ### AddFriend  
@@ -410,6 +410,38 @@ if FindWand("fireball", "backpack", 5):
   ClearHands("left")
  #Equip the wand
  EquipWand("fireball")  
+```  
+  
+### FasterCasting  
+  
+Method Signature:  
+  
+**Double FasterCasting()**  
+  
+Description:  
+  
+**Return faster casting value.**  
+  
+Example:  
+  
+```python  
+fc = FasterCasting()  
+```  
+  
+### FasterCastRecovery  
+  
+Method Signature:  
+  
+**Double FasterCastRecovery()**  
+  
+Description:  
+  
+**Return faster cast recovery value.**  
+  
+Example:  
+  
+```python  
+fcr = FasterCastRecovery()  
 ```  
   
 ### FindObject  

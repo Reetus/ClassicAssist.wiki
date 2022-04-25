@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 22.04.2022 03:09:33  
-Wersja: 0.4.398  
+Utworzono na 25.04.2022 02:25:45  
+Wersja: 0.4.399  
 Aru (ŁCh)  
   
 ## Entity  
@@ -411,6 +411,38 @@ if FindWand("fireball", "backpack", 5):
   ClearHands("left")
  #Equip the wand
  EquipWand("fireball")  
+```  
+  
+### FasterCasting  
+  
+Sygnatura metody:  
+  
+**Double FasterCasting()**  
+  
+Opis:  
+  
+**Return faster casting value.**  
+  
+Przykład:  
+  
+```python  
+fc = FasterCasting()  
+```  
+  
+### FasterCastRecovery  
+  
+Sygnatura metody:  
+  
+**Double FasterCastRecovery()**  
+  
+Opis:  
+  
+**Return faster cast recovery value.**  
+  
+Przykład:  
+  
+```python  
+fcr = FasterCastRecovery()  
 ```  
   
 ### FindObject  

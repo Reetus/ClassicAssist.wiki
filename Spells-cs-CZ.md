@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 22.04.2022 3:09:33  
-Verze: 0.4.398  
+Generováno na 25.04.2022 2:25:45  
+Verze: 0.4.399  
 PoodyCZ(Dorchaide)  
   
 ## Kouzla  
@@ -8,10 +8,11 @@ PoodyCZ(Dorchaide)
   
 Podpis metody:  
   
-**Void Cast(System.String)**  
+**Boolean Cast(System.String, System.Object)**  
   
 #### Parametry  
 * name: Název kouzla.  
+* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
   
 Popis:  
   
@@ -27,11 +28,10 @@ Cast("Recall", "runebook")
   
 Podpis metody:  
   
-**Boolean Cast(System.String, System.Object)**  
+**Void Cast(System.String)**  
   
 #### Parametry  
 * name: Název kouzla.  
-* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
   
 Popis:  
   

@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-04-22 오전 3:09:33  
-버전: 0.4.398  
+생성된 2022-04-25 오전 2:25:45  
+버전: 0.4.399  
 Translated by Mark Hunt & Andy H.  
   
 ## [Trade](Trade-ko-KR)  
@@ -42,6 +42,8 @@ Translated by Mark Hunt & Andy H.
 [Distance](Entity-ko-KR#Distance)  
 [Enemy](Entity-ko-KR#Enemy)  
 [EquipWand](Entity-ko-KR#EquipWand)  
+[FasterCasting](Entity-ko-KR#FasterCasting)  
+[FasterCastRecovery](Entity-ko-KR#FasterCastRecovery)  
 [FindObject](Entity-ko-KR#FindObject)  
 [FindType](Entity-ko-KR#FindType)  
 [FindWand](Entity-ko-KR#FindWand)  
@@ -96,18 +98,18 @@ Translated by Mark Hunt & Andy H.
 [Replay](Macros-ko-KR#Replay)  
 [Stop](Macros-ko-KR#Stop)  
 [StopAll](Macros-ko-KR#StopAll)  
-## [메뉴](Menus-ko-KR)  
-[CloseMenu](Menus-ko-KR#CloseMenu)  
-[InMenu](Menus-ko-KR#InMenu)  
-[MenuExists](Menus-ko-KR#MenuExists)  
-[ReplyMenu](Menus-ko-KR#ReplyMenu)  
-[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메뉴](Menu-ko-KR)  
 [CloseMenu](Menu-ko-KR#CloseMenu)  
 [InMenu](Menu-ko-KR#InMenu)  
 [MenuExists](Menu-ko-KR#MenuExists)  
 [ReplyMenu](Menu-ko-KR#ReplyMenu)  
 [WaitForMenu](Menu-ko-KR#WaitForMenu)  
+## [메뉴](Menus-ko-KR)  
+[CloseMenu](Menus-ko-KR#CloseMenu)  
+[InMenu](Menus-ko-KR#InMenu)  
+[MenuExists](Menus-ko-KR#MenuExists)  
+[ReplyMenu](Menus-ko-KR#ReplyMenu)  
+[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메시지](Messages-ko-KR)  
 [AllyMsg](Messages-ko-KR#AllyMsg)  
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  
