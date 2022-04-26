@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/25/2022 2:25:45 AM  
-Version: 0.4.399  
+Generated on 4/26/2022 6:49:05 AM  
+Version: 0.4.400  
   
 ## Gumps  
 ### CloseGump  
@@ -115,6 +115,22 @@ Example:
   
 ```python  
 OpenGuildGump()  
+```  
+  
+### OpenHelpGump  
+  
+Method Signature:  
+  
+**Void OpenHelpGump()**  
+  
+Description:  
+  
+**Opens the Help gump**  
+  
+Example:  
+  
+```python  
+OpenHelpGump()  
 ```  
   
 ### OpenQuestsGump  

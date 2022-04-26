@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 25.04.2022 02:25:45  
-Wersja: 0.4.399  
+Utworzono na 26.04.2022 06:49:05  
+Wersja: 0.4.400  
 Aru (ŁCh)  
   
 ## Entity  
@@ -329,6 +329,25 @@ Run(DirectionTo("enemy"))
   
 Sygnatura metody:  
   
+**Int32 Distance(System.Object)**  
+  
+#### Parametry  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
+  
+Opis:  
+  
+**Zwraca odległość od danego obiektu.**  
+  
+Przykład:  
+  
+```python  
+if Distance("mount") < 4:  
+```  
+  
+### Distance  
+  
+Sygnatura metody:  
+  
 **Int32 Distance(Int32, Int32)**  
   
 #### Parametry  
@@ -347,25 +366,6 @@ location = (1000, 1000, 0)
 while Distance(location[0], location[1]) > 2:
  Pathfind(location[0], location[1], location[2])
  Pause(1000)  
-```  
-  
-### Distance  
-  
-Sygnatura metody:  
-  
-**Int32 Distance(System.Object)**  
-  
-#### Parametry  
-* obj: identyfikator lub liczba lub hex albo alias np 'self'. (Opcjonalny)  
-  
-Opis:  
-  
-**Zwraca odległość od danego obiektu.**  
-  
-Przykład:  
-  
-```python  
-if Distance("mount") < 4:  
 ```  
   
 ### Enemy  

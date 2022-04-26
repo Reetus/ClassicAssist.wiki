@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-04-25 오전 2:25:45  
-버전: 0.4.399  
+생성된 2022-04-26 오전 6:49:05  
+버전: 0.4.400  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -420,7 +420,7 @@ if FindWand("fireball", "backpack", 5):
   
 설명:  
   
-**Return faster casting value.**  
+**현재 플레이어의 빠른주문시전 값을 반환합니다.**  
   
 예시:  
   
@@ -436,7 +436,7 @@ fc = FasterCasting()
   
 설명:  
   
-**Return faster cast recovery value.**  
+**현재 플에이어의 파른주문회복 값을 반환합니다.**  
   
 예시:  
   

@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-04-25 오전 2:25:45  
-버전: 0.4.399  
+생성된 2022-04-26 오전 6:49:05  
+버전: 0.4.400  
 Translated by Mark Hunt & Andy H.  
   
 ## 검프  
@@ -116,6 +116,22 @@ if res:
   
 ```python  
 OpenGuildGump()  
+```  
+  
+### OpenHelpGump  
+  
+메서드 시그니처:  
+  
+**Void OpenHelpGump()**  
+  
+설명:  
+  
+**헬프 검프를 엽니다.**  
+  
+예시:  
+  
+```python  
+OpenHelpGump()  
 ```  
   
 ### OpenQuestsGump  

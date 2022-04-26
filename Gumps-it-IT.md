@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 25/04/2022 02:25:45  
-Versione: 0.4.399  
+Generato il 26/04/2022 06:49:05  
+Versione: 0.4.400  
 Tradotto da riin4  
   
 ## Gumps  
@@ -116,6 +116,22 @@ Esempio:
   
 ```python  
 OpenGuildGump()  
+```  
+  
+### OpenHelpGump  
+  
+Sintassi del comando:  
+  
+**Void OpenHelpGump()**  
+  
+Descrizione:  
+  
+**Opens the Help gump**  
+  
+Esempio:  
+  
+```python  
+OpenHelpGump()  
 ```  
   
 ### OpenQuestsGump  

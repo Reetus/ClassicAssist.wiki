@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 25.04.2022 2:25:45  
-Verze: 0.4.399  
+Generováno na 26.04.2022 6:49:05  
+Verze: 0.4.400  
 PoodyCZ(Dorchaide)  
   
 ## Gumpy  
@@ -116,6 +116,22 @@ Příklad:
   
 ```python  
 OpenGuildGump()  
+```  
+  
+### OpenHelpGump  
+  
+Podpis metody:  
+  
+**Void OpenHelpGump()**  
+  
+Popis:  
+  
+**Opens the Help gump**  
+  
+Příklad:  
+  
+```python  
+OpenHelpGump()  
 ```  
   
 ### OpenQuestsGump  
