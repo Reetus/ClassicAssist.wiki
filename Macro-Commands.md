@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 4/26/2022 6:49:05 AM  
-Version: 0.4.400  
+Generated on 5/2/2022 2:00:00 AM  
+Version: 0.4.401  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -262,5 +262,6 @@ Version: 0.4.400
 ## [Trade](Trade)  
 [TradeAccept](Trade#TradeAccept)  
 [TradeClose](Trade#TradeClose)  
+[TradeCurrency](Trade#TradeCurrency)  
 [TradeReject](Trade#TradeReject)  
 [WaitForTradeWindow](Trade#WaitForTradeWindow)  

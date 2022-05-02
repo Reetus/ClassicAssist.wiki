@@ -1,11 +1,12 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-04-26 오전 6:49:05  
-버전: 0.4.400  
+생성된 2022-05-02 오전 2:00:00  
+버전: 0.4.401  
 Translated by Mark Hunt & Andy H.  
   
 ## [Trade](Trade-ko-KR)  
 [TradeAccept](Trade-ko-KR#TradeAccept)  
 [TradeClose](Trade-ko-KR#TradeClose)  
+[TradeCurrency](Trade-ko-KR#TradeCurrency)  
 [TradeReject](Trade-ko-KR#TradeReject)  
 [WaitForTradeWindow](Trade-ko-KR#WaitForTradeWindow)  
 ## [검프](Gumps-ko-KR)  

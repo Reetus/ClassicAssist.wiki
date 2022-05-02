@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 26.04.2022 6:49:05  
-Verze: 0.4.400  
+Generováno na 02.05.2022 2:00:00  
+Verze: 0.4.401  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -250,6 +250,7 @@ PoodyCZ(Dorchaide)
 ## [Trade](Trade-cs-CZ)  
 [TradeAccept](Trade-cs-CZ#TradeAccept)  
 [TradeClose](Trade-cs-CZ#TradeClose)  
+[TradeCurrency](Trade-cs-CZ#TradeCurrency)  
 [TradeReject](Trade-cs-CZ#TradeReject)  
 [WaitForTradeWindow](Trade-cs-CZ#WaitForTradeWindow)  
 ## [Vlastnosti](Properties-cs-CZ)  

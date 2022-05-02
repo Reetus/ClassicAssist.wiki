@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 26/04/2022 06:49:05  
-Versione: 0.4.400  
+Generato il 02/05/2022 02:00:00  
+Versione: 0.4.401  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -268,5 +268,6 @@ Tradotto da riin4
 ## [Trade](Trade-it-IT)  
 [TradeAccept](Trade-it-IT#TradeAccept)  
 [TradeClose](Trade-it-IT#TradeClose)  
+[TradeCurrency](Trade-it-IT#TradeCurrency)  
 [TradeReject](Trade-it-IT#TradeReject)  
 [WaitForTradeWindow](Trade-it-IT#WaitForTradeWindow)  

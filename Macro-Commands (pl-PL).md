@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.04.2022 06:49:05  
-Wersja: 0.4.400  
+Utworzono na 02.05.2022 02:00:00  
+Wersja: 0.4.401  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -243,6 +243,7 @@ Aru (ŁCh)
 ## [Trade](Trade-pl-PL)  
 [TradeAccept](Trade-pl-PL#TradeAccept)  
 [TradeClose](Trade-pl-PL#TradeClose)  
+[TradeCurrency](Trade-pl-PL#TradeCurrency)  
 [TradeReject](Trade-pl-PL#TradeReject)  
 [WaitForTradeWindow](Trade-pl-PL#WaitForTradeWindow)  
 ## [Umiejętności...](Abilities-pl-PL)  

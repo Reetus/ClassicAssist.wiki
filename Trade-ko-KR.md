@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-04-26 오전 6:49:05  
-버전: 0.4.400  
+생성된 2022-05-02 오전 2:00:00  
+버전: 0.4.401  
 Translated by Mark Hunt & Andy H.  
   
 ## Trade  
@@ -34,6 +34,22 @@ TradeAccept()
   
 ```python  
 TradeClose()  
+```  
+  
+### TradeCurrency  
+  
+메서드 시그니처:  
+  
+**Void TradeCurrency(Int32, Int32)**  
+  
+설명:  
+  
+**Sets the gold and platinum in the trade window (for shards that support it)**  
+  
+예시:  
+  
+```python  
+TradeCurrency(60000, 1)  
 ```  
   
 ### TradeReject  

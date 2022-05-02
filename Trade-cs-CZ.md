@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 26.04.2022 6:49:05  
-Verze: 0.4.400  
+Generováno na 02.05.2022 2:00:00  
+Verze: 0.4.401  
 PoodyCZ(Dorchaide)  
   
 ## Trade  
@@ -34,6 +34,22 @@ Příklad:
   
 ```python  
 TradeClose()  
+```  
+  
+### TradeCurrency  
+  
+Podpis metody:  
+  
+**Void TradeCurrency(Int32, Int32)**  
+  
+Popis:  
+  
+**Sets the gold and platinum in the trade window (for shards that support it)**  
+  
+Příklad:  
+  
+```python  
+TradeCurrency(60000, 1)  
 ```  
   
 ### TradeReject  
