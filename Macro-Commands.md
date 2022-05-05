@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 5/2/2022 2:00:00 AM  
-Version: 0.4.401  
+Generated on 5/5/2022 8:47:04 AM  
+Version: 0.4.402  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -132,6 +132,7 @@ Version: 0.4.401
 [ConfirmPrompt](Gumps#ConfirmPrompt)  
 [GumpExists](Gumps#GumpExists)  
 [InGump](Gumps#InGump)  
+[ItemArrayGump](Gumps#ItemArrayGump)  
 [MessagePrompt](Gumps#MessagePrompt)  
 [OpenGuildGump](Gumps#OpenGuildGump)  
 [OpenHelpGump](Gumps#OpenHelpGump)  

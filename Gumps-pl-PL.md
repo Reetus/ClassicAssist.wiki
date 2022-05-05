@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 02.05.2022 02:00:00  
-Wersja: 0.4.401  
+Utworzono na 05.05.2022 08:47:04  
+Wersja: 0.4.402  
 Aru (ŁCh)  
   
 ## Gumps  
@@ -76,6 +76,43 @@ Przykład:
   
 ```python  
 if InGump(0xf00f, "lethal darts"):  
+```  
+  
+### ItemArrayGump  
+  
+Sygnatura metody:  
+  
+**Int32[] ItemArrayGump(System.Collections.Generic.IList`1[System.Object], Boolean, Int32, Int32, Boolean)**  
+  
+Opis:  
+  
+**Displays a gump with the selected serials / aliases in a grid, similar to the UOSteam loot grid, returns array of serials selected**  
+  
+Przykład:  
+  
+```python  
+from Assistant import Engine
+
+#single select, specified items
+result = ItemArrayGump([0x462d3373, 0x462d6029])
+
+if result.Length == 0:
+ print 'Nothing was selected'
+else:
+ print 'Serial {} was selected'.format(result[0])
+
+#showing backpack items, multi select, at coords 200, 200
+items = Engine.Player.Backpack.Container.GetItems()
+results = ItemArrayGump(items, True, 200, 200)
+
+if results.Length == 0:
+ print 'Nothing was selected'
+else:
+ print '{} item(s) were selected'.format(result.Length)
+ 
+ for serial in results:
+  print 'Serial {} was selected'.format(serial)
+  
 ```  
   
 ### MessagePrompt  

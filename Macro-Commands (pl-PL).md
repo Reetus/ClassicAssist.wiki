@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 02.05.2022 02:00:00  
-Wersja: 0.4.401  
+Utworzono na 05.05.2022 08:47:04  
+Wersja: 0.4.402  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -176,6 +176,7 @@ Aru (ŁCh)
 [ConfirmPrompt](Gumps-pl-PL#ConfirmPrompt)  
 [GumpExists](Gumps-pl-PL#GumpExists)  
 [InGump](Gumps-pl-PL#InGump)  
+[ItemArrayGump](Gumps-pl-PL#ItemArrayGump)  
 [MessagePrompt](Gumps-pl-PL#MessagePrompt)  
 [OpenGuildGump](Gumps-pl-PL#OpenGuildGump)  
 [OpenHelpGump](Gumps-pl-PL#OpenHelpGump)  

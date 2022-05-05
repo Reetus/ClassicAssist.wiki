@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-05-02 오전 2:00:00  
-버전: 0.4.401  
+생성된 2022-05-05 오전 8:47:05  
+버전: 0.4.402  
 Translated by Mark Hunt & Andy H.  
   
 ## [Trade](Trade-ko-KR)  
@@ -14,6 +14,7 @@ Translated by Mark Hunt & Andy H.
 [ConfirmPrompt](Gumps-ko-KR#ConfirmPrompt)  
 [GumpExists](Gumps-ko-KR#GumpExists)  
 [InGump](Gumps-ko-KR#InGump)  
+[ItemArrayGump](Gumps-ko-KR#ItemArrayGump)  
 [MessagePrompt](Gumps-ko-KR#MessagePrompt)  
 [OpenGuildGump](Gumps-ko-KR#OpenGuildGump)  
 [OpenHelpGump](Gumps-ko-KR#OpenHelpGump)  

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 02/05/2022 02:00:00  
-Versione: 0.4.401  
+Generato il 05/05/2022 08:47:04  
+Versione: 0.4.402  
 Tradotto da riin4  
   
 ## Journal  
@@ -46,6 +46,28 @@ if InJournal("town guards", "system"):
   
 Sintassi del comando:  
   
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
+  
+#### Parametri  
+* text: Valore stringa: vedere la descrizione per l'utilizzo.  
+* timeout: Timeout specificato in millisecondi.  
+* author: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+  
+Descrizione:  
+  
+**Attendi per un dato ammontare di tempo che si presenti nel Journal il testo desiderato**  
+  
+Esempio:  
+  
+```python  
+if WaitForJournal("town guards", 5000, "system"):  
+```  
+  
+### WaitForJournal  
+  
+Sintassi del comando:  
+  
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
   
 #### Parametri  
@@ -66,28 +88,6 @@ if idx != None:
  print "Found text '{}' at index {}".format(text, idx)
 else:
  print 'None of them were found :('  
-```  
-  
-### WaitForJournal  
-  
-Sintassi del comando:  
-  
-**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
-  
-#### Parametri  
-* text: Valore stringa: vedere la descrizione per l'utilizzo.  
-* timeout: Timeout specificato in millisecondi.  
-* author: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
-* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
-  
-Descrizione:  
-  
-**Attendi per un dato ammontare di tempo che si presenti nel Journal il testo desiderato**  
-  
-Esempio:  
-  
-```python  
-if WaitForJournal("town guards", 5000, "system"):  
 ```  
   
 

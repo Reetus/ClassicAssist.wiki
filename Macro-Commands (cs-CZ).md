@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 02.05.2022 2:00:00  
-Verze: 0.4.401  
+Generováno na 05.05.2022 8:47:05  
+Verze: 0.4.402  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -168,6 +168,7 @@ PoodyCZ(Dorchaide)
 [ConfirmPrompt](Gumps-cs-CZ#ConfirmPrompt)  
 [GumpExists](Gumps-cs-CZ#GumpExists)  
 [InGump](Gumps-cs-CZ#InGump)  
+[ItemArrayGump](Gumps-cs-CZ#ItemArrayGump)  
 [MessagePrompt](Gumps-cs-CZ#MessagePrompt)  
 [OpenGuildGump](Gumps-cs-CZ#OpenGuildGump)  
 [OpenHelpGump](Gumps-cs-CZ#OpenHelpGump)  

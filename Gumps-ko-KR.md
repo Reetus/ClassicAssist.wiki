@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-05-02 오전 2:00:00  
-버전: 0.4.401  
+생성된 2022-05-05 오전 8:47:05  
+버전: 0.4.402  
 Translated by Mark Hunt & Andy H.  
   
 ## 검프  
@@ -76,6 +76,43 @@ if GumpExists(0xff):
   
 ```python  
 if InGump(0xf00f, "lethal darts"):  
+```  
+  
+### ItemArrayGump  
+  
+메서드 시그니처:  
+  
+**Int32[] ItemArrayGump(System.Collections.Generic.IList`1[System.Object], Boolean, Int32, Int32, Boolean)**  
+  
+설명:  
+  
+**Displays a gump with the selected serials / aliases in a grid, similar to the UOSteam loot grid, returns array of serials selected**  
+  
+예시:  
+  
+```python  
+from Assistant import Engine
+
+#single select, specified items
+result = ItemArrayGump([0x462d3373, 0x462d6029])
+
+if result.Length == 0:
+ print 'Nothing was selected'
+else:
+ print 'Serial {} was selected'.format(result[0])
+
+#showing backpack items, multi select, at coords 200, 200
+items = Engine.Player.Backpack.Container.GetItems()
+results = ItemArrayGump(items, True, 200, 200)
+
+if results.Length == 0:
+ print 'Nothing was selected'
+else:
+ print '{} item(s) were selected'.format(result.Length)
+ 
+ for serial in results:
+  print 'Serial {} was selected'.format(serial)
+  
 ```  
   
 ### MessagePrompt  

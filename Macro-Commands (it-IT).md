@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 02/05/2022 02:00:00  
-Versione: 0.4.401  
+Generato il 05/05/2022 08:47:04  
+Versione: 0.4.402  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -133,6 +133,7 @@ Tradotto da riin4
 [ConfirmPrompt](Gumps-it-IT#ConfirmPrompt)  
 [GumpExists](Gumps-it-IT#GumpExists)  
 [InGump](Gumps-it-IT#InGump)  
+[ItemArrayGump](Gumps-it-IT#ItemArrayGump)  
 [MessagePrompt](Gumps-it-IT#MessagePrompt)  
 [OpenGuildGump](Gumps-it-IT#OpenGuildGump)  
 [OpenHelpGump](Gumps-it-IT#OpenHelpGump)  
