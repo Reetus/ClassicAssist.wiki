@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/05/2022 08:47:04  
-Versione: 0.4.402  
+Generato il 14/05/2022 04:13:51  
+Versione: 0.4.403  
 Tradotto da riin4  
   
 ## Alias  
@@ -72,7 +72,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Prompt with an in-game target cursor to supply value for given alias name, alias is valid only in the current macro.**  
+**Apri un target in game per fornire il nome di un Alias, l'Alias sara valido solo per la macro corrente.**  
   
 Esempio:  
   

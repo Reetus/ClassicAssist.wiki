@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/05/2022 08:47:04  
-Versione: 0.4.402  
+Generato il 14/05/2022 04:13:51  
+Versione: 0.4.403  
 Tradotto da riin4  
   
 ## Agenti  
@@ -15,7 +15,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Causes autoloot to check a particular container, even when not enabled, and bypassing the corpse type check**  
+**Comanda all'autoloot di controllare un determinato contenitore (anche quando non attivato), saltando il controllo sui tipo di corpse**  
   
 Esempio:  
   
@@ -31,7 +31,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns True if currently checking corpse / autolooting items.**  
+**Riporta True se stai correntemente controllando una corpse o autolotando oggetti.**  
   
 Esempio:  
   
@@ -197,7 +197,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Enable/Disable/Toggle the Scavenger agent**  
+**Attiva/Disattiva l'Agente Scavanger**  
   
 Esempio:  
   

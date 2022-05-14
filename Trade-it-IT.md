@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/05/2022 08:47:04  
-Versione: 0.4.402  
+Generato il 14/05/2022 04:13:51  
+Versione: 0.4.403  
 Tradotto da riin4  
   
 ## Trade  
@@ -12,7 +12,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Accepts the current trade window**  
+**Accetta la finestra di Trade**  
   
 Esempio:  
   
@@ -28,7 +28,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Closes the current trade window**  
+**Chiudi la finestra di Trade**  
   
 Esempio:  
   
@@ -44,7 +44,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Sets the gold and platinum in the trade window (for shards that support it)**  
+**Imposta un ammontare di oro e platino nella finestra di Trade (per Shard supportati)**  
   
 Esempio:  
   
@@ -60,7 +60,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Rejects (unticks) the current trade window**  
+**Rifiuta (spunta) la finestra di Trade**  
   
 Esempio:  
   
@@ -79,7 +79,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Waits the specified number of milliseconds for trade window action, -1 for infinite**  
+**Attendi per un dato ammontare di tempo la finestra di Trade. -1 per attesa infinita**  
   
 Esempio:  
   

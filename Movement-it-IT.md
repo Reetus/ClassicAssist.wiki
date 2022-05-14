@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/05/2022 08:47:04  
-Versione: 0.4.402  
+Generato il 14/05/2022 04:13:51  
+Versione: 0.4.403  
 Tradotto da riin4  
   
 ## Movimento  
@@ -15,7 +15,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Instructs ClassicUO to follow the specified alias/serial, supply no parameter to cancel**  
+**Comanda ClassicUO di seguire uno specifico Alias o seriale, se non specifichi il parametro smette di seguire.**  
   
 Esempio:  
   
@@ -36,7 +36,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns True if currently following a target**  
+**Riporta True se stai correntemente seguendo un target**  
   
 Esempio:  
   
@@ -109,7 +109,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns True if ClassicUO is currently pathfinding**  
+**Riporta True se stai correntemente usando pathfinding**  
   
 Esempio:  
   

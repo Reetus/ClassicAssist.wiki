@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/05/2022 08:47:04  
-Versione: 0.4.402  
+Generato il 14/05/2022 04:13:51  
+Versione: 0.4.403  
 Tradotto da riin4  
   
 ## Elemento  
@@ -128,7 +128,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Clears all actions in action packet queue**  
+**Pulisci la coda azioni**  
   
 Esempio:  
   
@@ -262,7 +262,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns the given mobiles different between max and currents hits as a percentage, if parameter is null, then returns the value from the player (parameter can be serial or alias).**  
+**Riporta la differenza di hp massimi come percentuale, se il parametro è nullo riporta automaticamente se stessi (puoi usare un Alias o un seriale come parametro).**  
   
 Esempio:  
   
@@ -336,7 +336,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Returns the distance to the given coordinates.**  
+**Riporta la distanza da una determinata coordinata**  
   
 Esempio:  
   
@@ -420,7 +420,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Return faster casting value.**  
+**Riporta il valore di Faster Casting**  
   
 Esempio:  
   
@@ -436,7 +436,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Return faster cast recovery value.**  
+**Riporta il valore di Faster Casting Recovery**  
   
 Esempio:  
   

@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 05.05.2022 8:47:05  
-Verze: 0.4.402  
+Generováno na 14.05.2022 4:13:51  
+Verze: 0.4.403  
 PoodyCZ(Dorchaide)  
   
 ## Entita  

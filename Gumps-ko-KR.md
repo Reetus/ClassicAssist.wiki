@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2022-05-05 오전 8:47:05  
-버전: 0.4.402  
+생성된 2022-05-14 오전 4:13:51  
+버전: 0.4.403  
 Translated by Mark Hunt & Andy H.  
   
 ## 검프  
@@ -108,7 +108,7 @@ results = ItemArrayGump(items, True, 200, 200)
 if results.Length == 0:
  print 'Nothing was selected'
 else:
- print '{} item(s) were selected'.format(result.Length)
+ print '{} item(s) were selected'.format(results.Length)
  
  for serial in results:
   print 'Serial {} was selected'.format(serial)

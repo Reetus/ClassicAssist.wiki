@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/05/2022 08:47:04  
-Versione: 0.4.402  
+Generato il 14/05/2022 04:13:51  
+Versione: 0.4.403  
 Tradotto da riin4  
   
 ## Journal  
@@ -77,7 +77,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Wait up the given timeout for one of any of provided array of string to appear in journal**  
+**Attendi por un determinato ammontare di tempo che appaia del testo desiderato nel journal**  
   
 Esempio:  
   

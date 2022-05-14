@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/05/2022 08:47:04  
-Versione: 0.4.402  
+Generato il 14/05/2022 04:13:51  
+Versione: 0.4.403  
 Tradotto da riin4  
   
 ## Principale  
@@ -156,7 +156,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Open entity collection viewer for specified container serial/alias**  
+**Apri il ECV (entity collection viewer) per uno specifico contenitore (seriale o Alias)**  
   
 Esempio:  
   
@@ -274,7 +274,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Configures autologin settings**  
+**Configura le impostazioni di autologin**  
   
 Esempio:  
   

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/05/2022 08:47:04  
-Versione: 0.4.402  
+Generato il 14/05/2022 04:13:51  
+Versione: 0.4.403  
 Tradotto da riin4  
   
 ## Gumps  
@@ -108,7 +108,7 @@ results = ItemArrayGump(items, True, 200, 200)
 if results.Length == 0:
  print 'Nothing was selected'
 else:
- print '{} item(s) were selected'.format(result.Length)
+ print '{} item(s) were selected'.format(results.Length)
  
  for serial in results:
   print 'Serial {} was selected'.format(serial)
@@ -163,7 +163,7 @@ Sintassi del comando:
   
 Descrizione:  
   
-**Opens the Help gump**  
+**Apri il gump di Help**  
   
 Esempio:  
   
