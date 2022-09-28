@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 15.05.2022 12:53:30  
-Wersja: 0.4.404  
+Utworzono na 28.09.2022 02:15:51  
+Wersja: 0.4.405  
 Aru (ŁCh)  
   
 ## Trade  
