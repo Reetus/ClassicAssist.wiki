@@ -1,9 +1,25 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 09/12/2022 04:19:44  
-Versione: 0.4.406  
+Generato il 27/12/2022 05:32:48  
+Versione: 0.4.407  
 Tradotto da riin4  
   
 ## Principale  
+### BringClientWindowToFront  
+  
+Sintassi del comando:  
+  
+**Void BringClientWindowToFront()**  
+  
+Descrizione:  
+  
+**Bring client window to front**  
+  
+Esempio:  
+  
+```python  
+BringClientWindowToFront()  
+```  
+  
 ### DisplayQuestPointer  
   
 Sintassi del comando:  
@@ -187,7 +203,10 @@ Pause(1000)
   
 Sintassi del comando:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parametri  
+* macroname: Nome Script.  
   
 Descrizione:  
   
@@ -203,10 +222,7 @@ if Playing():
   
 Sintassi del comando:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parametri  
-* macroname: Nome Script.  
+**Boolean Playing()**  
   
 Descrizione:  
   

@@ -1,9 +1,25 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 09.12.2022 4:19:44  
-Verze: 0.4.406  
+Generováno na 27.12.2022 5:32:48  
+Verze: 0.4.407  
 PoodyCZ(Dorchaide)  
   
 ## Hlavní  
+### BringClientWindowToFront  
+  
+Podpis metody:  
+  
+**Void BringClientWindowToFront()**  
+  
+Popis:  
+  
+**Bring client window to front**  
+  
+Příklad:  
+  
+```python  
+BringClientWindowToFront()  
+```  
+  
 ### DisplayQuestPointer  
   
 Podpis metody:  

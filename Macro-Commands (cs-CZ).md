@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 09.12.2022 4:19:44  
-Verze: 0.4.406  
+Generováno na 27.12.2022 5:32:48  
+Verze: 0.4.407  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -178,6 +178,7 @@ PoodyCZ(Dorchaide)
 [SelectionPrompt](Gumps-cs-CZ#SelectionPrompt)  
 [WaitForGump](Gumps-cs-CZ#WaitForGump)  
 ## [Hlavní](Main-cs-CZ)  
+[BringClientWindowToFront](Main-cs-CZ#BringClientWindowToFront)  
 [DisplayQuestPointer](Main-cs-CZ#DisplayQuestPointer)  
 [HideEntity](Main-cs-CZ#HideEntity)  
 [Hotkeys](Main-cs-CZ#Hotkeys)  

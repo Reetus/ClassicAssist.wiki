@@ -1,9 +1,25 @@
 # Lista komend makr  
-Utworzono na 09.12.2022 04:19:44  
-Wersja: 0.4.406  
+Utworzono na 27.12.2022 05:32:48  
+Wersja: 0.4.407  
 Aru (ŁCh)  
   
 ## Główne  
+### BringClientWindowToFront  
+  
+Sygnatura metody:  
+  
+**Void BringClientWindowToFront()**  
+  
+Opis:  
+  
+**Bring client window to front**  
+  
+Przykład:  
+  
+```python  
+BringClientWindowToFront()  
+```  
+  
 ### DisplayQuestPointer  
   
 Sygnatura metody:  
@@ -187,7 +203,10 @@ Pause(1000)
   
 Sygnatura metody:  
   
-**Boolean Playing()**  
+**Boolean Playing(System.String)**  
+  
+#### Parametry  
+* macroname: Nazwa makra.  
   
 Opis:  
   
@@ -203,10 +222,7 @@ if Playing():
   
 Sygnatura metody:  
   
-**Boolean Playing(System.String)**  
-  
-#### Parametry  
-* macroname: Nazwa makra.  
+**Boolean Playing()**  
   
 Opis:  
   
