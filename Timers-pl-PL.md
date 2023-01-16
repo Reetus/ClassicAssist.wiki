@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 27.12.2022 05:32:48  
-Wersja: 0.4.407  
+Utworzono na 16.01.2023 01:48:22  
+Wersja: 0.4.408  
 Aru (ŁCh)  
   
 ## Liczniki  
