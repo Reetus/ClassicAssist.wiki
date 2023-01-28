@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2023-01-24 오후 1:47:39  
-버전: 0.4.409  
+생성된 2023-01-28 오전 9:03:54  
+버전: 0.4.410  
 Translated by Mark Hunt & Andy H.  
   
 ## 매크로  
@@ -46,10 +46,11 @@ PlayCUOMacro('Paperdoll')
   
 메서드 시그니처:  
   
-**Void PlayMacro(System.String)**  
+**Void PlayMacro(System.String, System.Object[])**  
   
 #### 파라미터  
 * name: 매크로 이름.  
+* args: Comma seperated list of parameters.  
   
 설명:  
   
@@ -58,14 +59,25 @@ PlayCUOMacro('Paperdoll')
 예시:  
   
 ```python  
-PlayMacro("beep")  
+# Play another macro
+
+PlayMacro("beep")
+
+# Play another macro passing parameters to it
+
+PlayMacro("beep", 1, "moo")
+
+# In the played macro, args[0] will be 1 and args[1] will be "moo"  
 ```  
   
 ### Replay  
   
 메서드 시그니처:  
   
-**Void Replay()**  
+**Void Replay(System.Object[])**  
+  
+#### 파라미터  
+* args: Comma seperated list of parameters.  
   
 설명:  
   

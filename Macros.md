@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 1/24/2023 1:47:39 PM  
-Version: 0.4.409  
+Generated on 1/28/2023 9:03:54 AM  
+Version: 0.4.410  
   
 ## Macros  
 ### IsRunning  
@@ -45,10 +45,11 @@ PlayCUOMacro('Paperdoll')
   
 Method Signature:  
   
-**Void PlayMacro(System.String)**  
+**Void PlayMacro(System.String, System.Object[])**  
   
 #### Parameters  
 * name: Macro name.  
+* args: Comma seperated list of parameters.  
   
 Description:  
   
@@ -57,14 +58,25 @@ Description:
 Example:  
   
 ```python  
-PlayMacro("beep")  
+# Play another macro
+
+PlayMacro("beep")
+
+# Play another macro passing parameters to it
+
+PlayMacro("beep", 1, "moo")
+
+# In the played macro, args[0] will be 1 and args[1] will be "moo"  
 ```  
   
 ### Replay  
   
 Method Signature:  
   
-**Void Replay()**  
+**Void Replay(System.Object[])**  
+  
+#### Parameters  
+* args: Comma seperated list of parameters.  
   
 Description:  
   

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 24.01.2023 13:47:39  
-Wersja: 0.4.409  
+Utworzono na 28.01.2023 09:03:54  
+Wersja: 0.4.410  
 Aru (ŁCh)  
   
 ## Makra  
@@ -46,10 +46,11 @@ PlayCUOMacro('Paperdoll')
   
 Sygnatura metody:  
   
-**Void PlayMacro(System.String)**  
+**Void PlayMacro(System.String, System.Object[])**  
   
 #### Parametry  
 * name: Nazwa makra.  
+* args: Comma seperated list of parameters.  
   
 Opis:  
   
@@ -58,14 +59,25 @@ Opis:
 Przykład:  
   
 ```python  
-PlayMacro("beep")  
+# Play another macro
+
+PlayMacro("beep")
+
+# Play another macro passing parameters to it
+
+PlayMacro("beep", 1, "moo")
+
+# In the played macro, args[0] will be 1 and args[1] will be "moo"  
 ```  
   
 ### Replay  
   
 Sygnatura metody:  
   
-**Void Replay()**  
+**Void Replay(System.Object[])**  
+  
+#### Parametry  
+* args: Comma seperated list of parameters.  
   
 Opis:  
   

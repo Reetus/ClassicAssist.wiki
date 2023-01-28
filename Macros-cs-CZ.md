@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 24.01.2023 13:47:39  
-Verze: 0.4.409  
+Generováno na 28.01.2023 9:03:54  
+Verze: 0.4.410  
 PoodyCZ(Dorchaide)  
   
 ## Makra  
@@ -46,10 +46,11 @@ PlayCUOMacro('Paperdoll')
   
 Podpis metody:  
   
-**Void PlayMacro(System.String)**  
+**Void PlayMacro(System.String, System.Object[])**  
   
 #### Parametry  
 * name: Název makra.  
+* args: Comma seperated list of parameters.  
   
 Popis:  
   
@@ -58,14 +59,25 @@ Popis:
 Příklad:  
   
 ```python  
-PlayMacro("beep")  
+# Play another macro
+
+PlayMacro("beep")
+
+# Play another macro passing parameters to it
+
+PlayMacro("beep", 1, "moo")
+
+# In the played macro, args[0] will be 1 and args[1] will be "moo"  
 ```  
   
 ### Replay  
   
 Podpis metody:  
   
-**Void Replay()**  
+**Void Replay(System.Object[])**  
+  
+#### Parametry  
+* args: Comma seperated list of parameters.  
   
 Popis:  
   
