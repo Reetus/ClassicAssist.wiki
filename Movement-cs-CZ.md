@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 28.01.2023 9:03:54  
-Verze: 0.4.410  
+Generováno na 22.02.2023 2:26:23  
+Verze: 0.4.411  
 PoodyCZ(Dorchaide)  
   
 ## Pohyb  
