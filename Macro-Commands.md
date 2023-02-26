@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 2/22/2023 2:26:23 AM  
-Version: 0.4.411  
+Generated on 2/26/2023 3:02:40 AM  
+Version: 0.4.413  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -100,6 +100,7 @@ Version: 0.4.411
 [Invulnerable](Entity#Invulnerable)  
 [Luck](Entity#Luck)  
 [Mana](Entity#Mana)  
+[Map](Entity#Map)  
 [MaxFollowers](Entity#MaxFollowers)  
 [MaxHits](Entity#MaxHits)  
 [MaxMana](Entity#MaxMana)  
@@ -267,3 +268,7 @@ Version: 0.4.411
 [TradeCurrency](Trade#TradeCurrency)  
 [TradeReject](Trade#TradeReject)  
 [WaitForTradeWindow](Trade#WaitForTradeWindow)  
+## [World Map](World Map)  
+[AddMapMarker](World Map#AddMapMarker)  
+[ClearMapMarkers](World Map#ClearMapMarkers)  
+[RemoveMapMarker](World Map#RemoveMapMarker)  

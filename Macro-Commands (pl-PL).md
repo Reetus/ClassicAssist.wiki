@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 22.02.2023 02:26:23  
-Wersja: 0.4.411  
+Utworzono na 26.02.2023 03:02:41  
+Wersja: 0.4.413  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -124,6 +124,7 @@ Aru (ŁCh)
 [Invulnerable](Entity-pl-PL#Invulnerable)  
 [Luck](Entity-pl-PL#Luck)  
 [Mana](Entity-pl-PL#Mana)  
+[Map](Entity-pl-PL#Map)  
 [MaxFollowers](Entity-pl-PL#MaxFollowers)  
 [MaxHits](Entity-pl-PL#MaxHits)  
 [MaxMana](Entity-pl-PL#MaxMana)  
@@ -273,3 +274,7 @@ Aru (ŁCh)
 [Property](Properties-pl-PL#Property)  
 [PropertyValue](Properties-pl-PL#PropertyValue)  
 [WaitForProperties](Properties-pl-PL#WaitForProperties)  
+## [World Map](World-Map-pl-PL)  
+[AddMapMarker](World-Map-pl-PL#AddMapMarker)  
+[ClearMapMarkers](World-Map-pl-PL#ClearMapMarkers)  
+[RemoveMapMarker](World-Map-pl-PL#RemoveMapMarker)  

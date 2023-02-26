@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 22/02/2023 02:26:23  
-Versione: 0.4.411  
+Generato il 26/02/2023 03:02:40  
+Versione: 0.4.413  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -101,6 +101,7 @@ Tradotto da riin4
 [Invulnerable](Entity-it-IT#Invulnerable)  
 [Luck](Entity-it-IT#Luck)  
 [Mana](Entity-it-IT#Mana)  
+[Map](Entity-it-IT#Map)  
 [MaxFollowers](Entity-it-IT#MaxFollowers)  
 [MaxHits](Entity-it-IT#MaxHits)  
 [MaxMana](Entity-it-IT#MaxMana)  
@@ -273,3 +274,7 @@ Tradotto da riin4
 [TradeCurrency](Trade-it-IT#TradeCurrency)  
 [TradeReject](Trade-it-IT#TradeReject)  
 [WaitForTradeWindow](Trade-it-IT#WaitForTradeWindow)  
+## [World Map](World-Map-it-IT)  
+[AddMapMarker](World-Map-it-IT#AddMapMarker)  
+[ClearMapMarkers](World-Map-it-IT#ClearMapMarkers)  
+[RemoveMapMarker](World-Map-it-IT#RemoveMapMarker)  

@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 22.02.2023 2:26:23  
-Verze: 0.4.411  
+Generováno na 26.02.2023 3:02:41  
+Verze: 0.4.413  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -136,6 +136,7 @@ PoodyCZ(Dorchaide)
 [Invulnerable](Entity-cs-CZ#Invulnerable)  
 [Luck](Entity-cs-CZ#Luck)  
 [Mana](Entity-cs-CZ#Mana)  
+[Map](Entity-cs-CZ#Map)  
 [MaxFollowers](Entity-cs-CZ#MaxFollowers)  
 [MaxHits](Entity-cs-CZ#MaxHits)  
 [MaxMana](Entity-cs-CZ#MaxMana)  
@@ -259,6 +260,10 @@ PoodyCZ(Dorchaide)
 [Property](Properties-cs-CZ#Property)  
 [PropertyValue](Properties-cs-CZ#PropertyValue)  
 [WaitForProperties](Properties-cs-CZ#WaitForProperties)  
+## [World Map](World-Map-cs-CZ)  
+[AddMapMarker](World-Map-cs-CZ#AddMapMarker)  
+[ClearMapMarkers](World-Map-cs-CZ#ClearMapMarkers)  
+[RemoveMapMarker](World-Map-cs-CZ#RemoveMapMarker)  
 ## [Zprávy](Messages-cs-CZ)  
 [AllyMsg](Messages-cs-CZ#AllyMsg)  
 [CancelPrompt](Messages-cs-CZ#CancelPrompt)  

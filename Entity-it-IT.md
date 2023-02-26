@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 22/02/2023 02:26:23  
-Versione: 0.4.411  
+Generato il 26/02/2023 03:02:40  
+Versione: 0.4.413  
 Tradotto da riin4  
   
 ## Elemento  
@@ -328,25 +328,6 @@ Run(DirectionTo("enemy"))
   
 Sintassi del comando:  
   
-**Int32 Distance(System.Object)**  
-  
-#### Parametri  
-* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
-  
-Descrizione:  
-  
-**Riporta la distanza di un alias (se in schermata)**  
-  
-Esempio:  
-  
-```python  
-if Distance("mount") < 4:  
-```  
-  
-### Distance  
-  
-Sintassi del comando:  
-  
 **Int32 Distance(Int32, Int32)**  
   
 #### Parametri  
@@ -365,6 +346,25 @@ location = (1000, 1000, 0)
 while Distance(location[0], location[1]) > 2:
  Pathfind(location[0], location[1], location[2])
  Pause(1000)  
+```  
+  
+### Distance  
+  
+Sintassi del comando:  
+  
+**Int32 Distance(System.Object)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self". (Opzionale)  
+  
+Descrizione:  
+  
+**Riporta la distanza di un alias (se in schermata)**  
+  
+Esempio:  
+  
+```python  
+if Distance("mount") < 4:  
 ```  
   
 ### Enemy  
@@ -843,6 +843,22 @@ Esempio:
   
 ```python  
 if Mana("self") < 25:  
+```  
+  
+### Map  
+  
+Sintassi del comando:  
+  
+**Int32 Map()**  
+  
+Descrizione:  
+  
+**Returns the current map of the Player**  
+  
+Esempio:  
+  
+```python  
+Map()  
 ```  
   
 ### MaxFollowers  

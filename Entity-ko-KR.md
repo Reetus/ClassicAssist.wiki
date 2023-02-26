@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2023-02-22 오전 2:26:23  
-버전: 0.4.411  
+생성된 2023-02-26 오전 3:02:41  
+버전: 0.4.413  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -843,6 +843,22 @@ if Luck() < 800:
   
 ```python  
 if Mana("self") < 25:  
+```  
+  
+### Map  
+  
+메서드 시그니처:  
+  
+**Int32 Map()**  
+  
+설명:  
+  
+**Returns the current map of the Player**  
+  
+예시:  
+  
+```python  
+Map()  
 ```  
   
 ### MaxFollowers  

@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2023-02-22 오전 2:26:23  
-버전: 0.4.411  
+생성된 2023-02-26 오전 3:02:41  
+버전: 0.4.413  
 Translated by Mark Hunt & Andy H.  
   
 ## [Trade](Trade-ko-KR)  
@@ -9,6 +9,10 @@ Translated by Mark Hunt & Andy H.
 [TradeCurrency](Trade-ko-KR#TradeCurrency)  
 [TradeReject](Trade-ko-KR#TradeReject)  
 [WaitForTradeWindow](Trade-ko-KR#WaitForTradeWindow)  
+## [World Map](World-Map-ko-KR)  
+[AddMapMarker](World-Map-ko-KR#AddMapMarker)  
+[ClearMapMarkers](World-Map-ko-KR#ClearMapMarkers)  
+[RemoveMapMarker](World-Map-ko-KR#RemoveMapMarker)  
 ## [검프](Gumps-ko-KR)  
 [CloseGump](Gumps-ko-KR#CloseGump)  
 [ConfirmPrompt](Gumps-ko-KR#ConfirmPrompt)  
@@ -67,6 +71,7 @@ Translated by Mark Hunt & Andy H.
 [Invulnerable](Entity-ko-KR#Invulnerable)  
 [Luck](Entity-ko-KR#Luck)  
 [Mana](Entity-ko-KR#Mana)  
+[Map](Entity-ko-KR#Map)  
 [MaxFollowers](Entity-ko-KR#MaxFollowers)  
 [MaxHits](Entity-ko-KR#MaxHits)  
 [MaxMana](Entity-ko-KR#MaxMana)  
@@ -101,18 +106,18 @@ Translated by Mark Hunt & Andy H.
 [Replay](Macros-ko-KR#Replay)  
 [Stop](Macros-ko-KR#Stop)  
 [StopAll](Macros-ko-KR#StopAll)  
-## [메뉴](Menus-ko-KR)  
-[CloseMenu](Menus-ko-KR#CloseMenu)  
-[InMenu](Menus-ko-KR#InMenu)  
-[MenuExists](Menus-ko-KR#MenuExists)  
-[ReplyMenu](Menus-ko-KR#ReplyMenu)  
-[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메뉴](Menu-ko-KR)  
 [CloseMenu](Menu-ko-KR#CloseMenu)  
 [InMenu](Menu-ko-KR#InMenu)  
 [MenuExists](Menu-ko-KR#MenuExists)  
 [ReplyMenu](Menu-ko-KR#ReplyMenu)  
 [WaitForMenu](Menu-ko-KR#WaitForMenu)  
+## [메뉴](Menus-ko-KR)  
+[CloseMenu](Menus-ko-KR#CloseMenu)  
+[InMenu](Menus-ko-KR#InMenu)  
+[MenuExists](Menus-ko-KR#MenuExists)  
+[ReplyMenu](Menus-ko-KR#ReplyMenu)  
+[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메시지](Messages-ko-KR)  
 [AllyMsg](Messages-ko-KR#AllyMsg)  
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  

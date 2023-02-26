@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 22.02.2023 02:26:23  
-Wersja: 0.4.411  
+Utworzono na 26.02.2023 03:02:41  
+Wersja: 0.4.413  
 Aru (ŁCh)  
   
 ## Entity  
@@ -844,6 +844,22 @@ Przykład:
   
 ```python  
 if Mana("self") < 25:  
+```  
+  
+### Map  
+  
+Sygnatura metody:  
+  
+**Int32 Map()**  
+  
+Opis:  
+  
+**Returns the current map of the Player**  
+  
+Przykład:  
+  
+```python  
+Map()  
 ```  
   
 ### MaxFollowers  

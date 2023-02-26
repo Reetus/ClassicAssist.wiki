@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 22.02.2023 02:26:23  
-Wersja: 0.4.411  
+Utworzono na 26.02.2023 03:02:41  
+Wersja: 0.4.413  
 Aru (ŁCh)  
   
 ## Dziennik  
@@ -46,6 +46,28 @@ if InJournal("town guards", "system"):
   
 Sygnatura metody:  
   
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
+  
+#### Parametry  
+* text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
+* timeout: Timeout w milisekundach.  
+* author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
+  
+Opis:  
+  
+**Czeka określoną ilość czasu aż pojawi się szukany tekst w dzienniku.**  
+  
+Przykład:  
+  
+```python  
+if WaitForJournal("town guards", 5000, "system"):  
+```  
+  
+### WaitForJournal  
+  
+Sygnatura metody:  
+  
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
   
 #### Parametry  
@@ -66,28 +88,6 @@ if idx != None:
  print "Found text '{}' at index {}".format(text, idx)
 else:
  print 'None of them were found :('  
-```  
-  
-### WaitForJournal  
-  
-Sygnatura metody:  
-  
-**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
-  
-#### Parametry  
-* text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
-* timeout: Timeout w milisekundach.  
-* author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
-* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
-  
-Opis:  
-  
-**Czeka określoną ilość czasu aż pojawi się szukany tekst w dzienniku.**  
-  
-Przykład:  
-  
-```python  
-if WaitForJournal("town guards", 5000, "system"):  
 ```  
   
 
