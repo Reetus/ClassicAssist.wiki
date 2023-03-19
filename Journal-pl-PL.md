@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 26.02.2023 03:02:41  
-Wersja: 0.4.413  
+Utworzono na 19.03.2023 05:47:46  
+Wersja: 0.4.414  
 Aru (ŁCh)  
   
 ## Dziennik  
