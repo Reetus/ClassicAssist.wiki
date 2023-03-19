@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 19.03.2023 5:47:46  
-Verze: 0.4.414  
+Generováno na 19.03.2023 7:41:55  
+Verze: 0.4.415  
 PoodyCZ(Dorchaide)  
   
 ## Trade  
