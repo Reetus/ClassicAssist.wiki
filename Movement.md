@@ -1,5 +1,5 @@
 # ClassicAssist Macro Commands  
-Generated on 3/26/2023 4:43:11 AM  
+Generated on 3/26/2023 4:45:38 AM  
 Version: 0.4.418  
   
 ## Movement  
