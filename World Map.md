@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/26/2023 4:28:32 AM  
-Version: 0.4.417  
+Generated on 3/26/2023 4:43:11 AM  
+Version: 0.4.418  
   
 ## World Map  
 ### AddMapMarker  
