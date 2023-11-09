@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/09/2023 09:47:48  
-Versione: 0.4.420  
+Generato il 09/11/2023 09:32:45  
+Versione: 0.4.419  
 Tradotto da riin4  
   
 ## World Map  
