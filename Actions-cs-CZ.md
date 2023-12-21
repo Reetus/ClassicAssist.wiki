@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 09.11.2023 9:32:45  
-Verze: 0.4.419  
+Generováno na 21.12.2023 4:58:04  
+Verze: 0.4.420  
 PoodyCZ(Dorchaide)  
   
 ## Akce  
