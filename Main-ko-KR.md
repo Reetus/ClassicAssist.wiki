@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2023-12-21 오전 4:58:04  
-버전: 0.4.420  
+생성된 2023-12-26 오후 12:47:34  
+버전: 0.4.421  
 Translated by Mark Hunt & Andy H.  
   
 ## 메인  
@@ -321,7 +321,7 @@ SetQuietMode(True)
   
 메서드 시그니처:  
   
-**Boolean Snapshot(Int32, Boolean, System.String)**  
+**System.ValueTuple`2[System.Boolean,System.String] Snapshot(Int32, System.Nullable`1[System.Boolean], System.String)**  
   
 #### 파라미터  
 * delay: 정수 값 - 사용 방법에 대한 설명을 보세요. (옵션)  

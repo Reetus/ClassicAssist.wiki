@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/12/2023 04:58:04  
-Versione: 0.4.420  
+Generato il 26/12/2023 12:47:34  
+Versione: 0.4.421  
 Tradotto da riin4  
   
 ## Agenti  
@@ -228,6 +228,38 @@ SetVendorBuyAutoBuy("regs", "on")
 SetVendorBuyAutoBuy("regs", "off")
 # default will toggle
 SetVendorBuyAutoBuy("regs")  
+```  
+  
+### StopDress  
+  
+Sintassi del comando:  
+  
+**Void StopDress()**  
+  
+Descrizione:  
+  
+**Stops the dress agent is it is currently running**  
+  
+Esempio:  
+  
+```python  
+StopDress()  
+```  
+  
+### StopOrganizer  
+  
+Sintassi del comando:  
+  
+**Void StopOrganizer()**  
+  
+Descrizione:  
+  
+**Stops the organizer agent if currently running**  
+  
+Esempio:  
+  
+```python  
+StopOrganizer()  
 ```  
   
 ### Undress  

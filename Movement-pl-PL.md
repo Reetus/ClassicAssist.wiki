@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.12.2023 04:58:04  
-Wersja: 0.4.420  
+Utworzono na 26.12.2023 12:47:34  
+Wersja: 0.4.421  
 Aru (ŁCh)  
   
 ## Poruszanie  
@@ -49,12 +49,10 @@ if not Following():
   
 Sygnatura metody:  
   
-**Boolean Pathfind(Int32, Int32, Int32)**  
+**Boolean Pathfind(System.Object)**  
   
 #### Parametry  
-* x: Koordynata X.  
-* y: Koordynata Y.  
-* z: Koordynata Z.  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -75,10 +73,12 @@ Pathfind('enemy')
   
 Sygnatura metody:  
   
-**Boolean Pathfind(System.Object)**  
+**Boolean Pathfind(Int32, Int32, Int32)**  
   
 #### Parametry  
-* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
+* x: Koordynata X.  
+* y: Koordynata Y.  
+* z: Koordynata Z.  
   
 Opis:  
   

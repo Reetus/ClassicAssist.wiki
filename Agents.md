@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 12/21/2023 4:58:04 AM  
-Version: 0.4.420  
+Generated on 12/26/2023 12:47:34 PM  
+Version: 0.4.421  
   
 ## Agents  
 ### Autoloot  
@@ -227,6 +227,38 @@ SetVendorBuyAutoBuy("regs", "on")
 SetVendorBuyAutoBuy("regs", "off")
 # default will toggle
 SetVendorBuyAutoBuy("regs")  
+```  
+  
+### StopDress  
+  
+Method Signature:  
+  
+**Void StopDress()**  
+  
+Description:  
+  
+**Stops the dress agent is it is currently running**  
+  
+Example:  
+  
+```python  
+StopDress()  
+```  
+  
+### StopOrganizer  
+  
+Method Signature:  
+  
+**Void StopOrganizer()**  
+  
+Description:  
+  
+**Stops the organizer agent if currently running**  
+  
+Example:  
+  
+```python  
+StopOrganizer()  
 ```  
   
 ### Undress  

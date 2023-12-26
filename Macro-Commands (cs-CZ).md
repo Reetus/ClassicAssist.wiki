@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 21.12.2023 4:58:04  
-Verze: 0.4.420  
+Generováno na 26.12.2023 12:47:34  
+Verze: 0.4.421  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -16,6 +16,8 @@ PoodyCZ(Dorchaide)
 [SetOrganizerContainers](Agents-cs-CZ#SetOrganizerContainers)  
 [SetScavenger](Agents-cs-CZ#SetScavenger)  
 [SetVendorBuyAutoBuy](Agents-cs-CZ#SetVendorBuyAutoBuy)  
+[StopDress](Agents-cs-CZ#StopDress)  
+[StopOrganizer](Agents-cs-CZ#StopOrganizer)  
 [Undress](Agents-cs-CZ#Undress)  
 ## [Akce](Actions-cs-CZ)  
 [Attack](Actions-cs-CZ#Attack)  

@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2023-12-21 오전 4:58:04  
-버전: 0.4.420  
+생성된 2023-12-26 오후 12:47:34  
+버전: 0.4.421  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
@@ -228,6 +228,38 @@ SetVendorBuyAutoBuy("regs", "on")
 SetVendorBuyAutoBuy("regs", "off")
 # default will toggle
 SetVendorBuyAutoBuy("regs")  
+```  
+  
+### StopDress  
+  
+메서드 시그니처:  
+  
+**Void StopDress()**  
+  
+설명:  
+  
+**Stops the dress agent is it is currently running**  
+  
+예시:  
+  
+```python  
+StopDress()  
+```  
+  
+### StopOrganizer  
+  
+메서드 시그니처:  
+  
+**Void StopOrganizer()**  
+  
+설명:  
+  
+**Stops the organizer agent if currently running**  
+  
+예시:  
+  
+```python  
+StopOrganizer()  
 ```  
   
 ### Undress  

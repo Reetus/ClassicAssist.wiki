@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.12.2023 04:58:04  
-Wersja: 0.4.420  
+Utworzono na 26.12.2023 12:47:34  
+Wersja: 0.4.421  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -16,6 +16,8 @@ Aru (ŁCh)
 [SetOrganizerContainers](Agents-pl-PL#SetOrganizerContainers)  
 [SetScavenger](Agents-pl-PL#SetScavenger)  
 [SetVendorBuyAutoBuy](Agents-pl-PL#SetVendorBuyAutoBuy)  
+[StopDress](Agents-pl-PL#StopDress)  
+[StopOrganizer](Agents-pl-PL#StopOrganizer)  
 [Undress](Agents-pl-PL#Undress)  
 ## [Akcje](Actions-pl-PL)  
 [Attack](Actions-pl-PL#Attack)  

@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 21.12.2023 04:58:04  
-Wersja: 0.4.420  
+Utworzono na 26.12.2023 12:47:34  
+Wersja: 0.4.421  
 Aru (ŁCh)  
   
 ## Agenci  
@@ -228,6 +228,38 @@ SetVendorBuyAutoBuy("regs", "on")
 SetVendorBuyAutoBuy("regs", "off")
 # default will toggle
 SetVendorBuyAutoBuy("regs")  
+```  
+  
+### StopDress  
+  
+Sygnatura metody:  
+  
+**Void StopDress()**  
+  
+Opis:  
+  
+**Stops the dress agent is it is currently running**  
+  
+Przykład:  
+  
+```python  
+StopDress()  
+```  
+  
+### StopOrganizer  
+  
+Sygnatura metody:  
+  
+**Void StopOrganizer()**  
+  
+Opis:  
+  
+**Stops the organizer agent if currently running**  
+  
+Przykład:  
+  
+```python  
+StopOrganizer()  
 ```  
   
 ### Undress  

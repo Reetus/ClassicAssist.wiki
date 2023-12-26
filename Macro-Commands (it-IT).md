@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 21/12/2023 04:58:04  
-Versione: 0.4.420  
+Generato il 26/12/2023 12:47:34  
+Versione: 0.4.421  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -23,6 +23,8 @@ Tradotto da riin4
 [SetOrganizerContainers](Agents-it-IT#SetOrganizerContainers)  
 [SetScavenger](Agents-it-IT#SetScavenger)  
 [SetVendorBuyAutoBuy](Agents-it-IT#SetVendorBuyAutoBuy)  
+[StopDress](Agents-it-IT#StopDress)  
+[StopOrganizer](Agents-it-IT#StopOrganizer)  
 [Undress](Agents-it-IT#Undress)  
 ## [Alias](Aliases-it-IT)  
 [FindAlias](Aliases-it-IT#FindAlias)  

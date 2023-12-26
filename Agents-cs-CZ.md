@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 21.12.2023 4:58:04  
-Verze: 0.4.420  
+Generováno na 26.12.2023 12:47:34  
+Verze: 0.4.421  
 PoodyCZ(Dorchaide)  
   
 ## Agenti  
@@ -228,6 +228,38 @@ SetVendorBuyAutoBuy("regs", "on")
 SetVendorBuyAutoBuy("regs", "off")
 # přepne on/off
 SetVendorBuyAutoBuy("regs")  
+```  
+  
+### StopDress  
+  
+Podpis metody:  
+  
+**Void StopDress()**  
+  
+Popis:  
+  
+**Stops the dress agent is it is currently running**  
+  
+Příklad:  
+  
+```python  
+StopDress()  
+```  
+  
+### StopOrganizer  
+  
+Podpis metody:  
+  
+**Void StopOrganizer()**  
+  
+Popis:  
+  
+**Stops the organizer agent if currently running**  
+  
+Příklad:  
+  
+```python  
+StopOrganizer()  
 ```  
   
 ### Undress  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 12/21/2023 4:58:04 AM  
-Version: 0.4.420  
+Generated on 12/26/2023 12:47:34 PM  
+Version: 0.4.421  
   
 ## Main  
 ### BringClientWindowToFront  
@@ -320,7 +320,7 @@ SetQuietMode(True)
   
 Method Signature:  
   
-**Boolean Snapshot(Int32, Boolean, System.String)**  
+**System.ValueTuple`2[System.Boolean,System.String] Snapshot(Int32, System.Nullable`1[System.Boolean], System.String)**  
   
 #### Parameters  
 * delay: Integer value - See description for usage. (Optional)  

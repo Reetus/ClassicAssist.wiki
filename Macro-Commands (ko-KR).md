@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2023-12-21 오전 4:58:04  
-버전: 0.4.420  
+생성된 2023-12-26 오후 12:47:34  
+버전: 0.4.421  
 Translated by Mark Hunt & Andy H.  
   
 ## [Trade](Trade-ko-KR)  
@@ -197,6 +197,8 @@ Translated by Mark Hunt & Andy H.
 [SetOrganizerContainers](Agents-ko-KR#SetOrganizerContainers)  
 [SetScavenger](Agents-ko-KR#SetScavenger)  
 [SetVendorBuyAutoBuy](Agents-ko-KR#SetVendorBuyAutoBuy)  
+[StopDress](Agents-ko-KR#StopDress)  
+[StopOrganizer](Agents-ko-KR#StopOrganizer)  
 [Undress](Agents-ko-KR#Undress)  
 ## [이동](Movement-ko-KR)  
 [Follow](Movement-ko-KR#Follow)  

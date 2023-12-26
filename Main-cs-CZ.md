@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 21.12.2023 4:58:04  
-Verze: 0.4.420  
+Generováno na 26.12.2023 12:47:34  
+Verze: 0.4.421  
 PoodyCZ(Dorchaide)  
   
 ## Hlavní  
@@ -321,7 +321,7 @@ SetQuietMode(True)
   
 Podpis metody:  
   
-**Boolean Snapshot(Int32, Boolean, System.String)**  
+**System.ValueTuple`2[System.Boolean,System.String] Snapshot(Int32, System.Nullable`1[System.Boolean], System.String)**  
   
 #### Parametry  
 * delay: Číslo - viz popisek. (Volitelný)  
