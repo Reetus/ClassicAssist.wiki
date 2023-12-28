@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 28.12.2023 3:50:06  
-Verze: 0.4.422  
+Generováno na 28.12.2023 4:39:29  
+Verze: 0.4.423  
 PoodyCZ(Dorchaide)  
   
 ## Deník  
