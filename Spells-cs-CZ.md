@@ -1,5 +1,5 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 01.01.2024 9:15:54  
+Generováno na 01.01.2024 9:45:01  
 Verze: 0.4.425-prerelease+13.05d6669675767b51088de6f48576f41c52927487  
 PoodyCZ(Dorchaide)  
   
