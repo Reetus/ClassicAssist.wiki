@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2024-01-01 오전 7:23:54  
-버전: 0.5.0-develop+1277.a6aa7dba182b9a0fe7f90e4c1c97bb8f4ae88aa0  
+생성된 2024-01-01 오전 7:33:47  
+버전: 0.4.423+a6aa7dba182b9a0fe7f90e4c1c97bb8f4ae88aa0  
 Translated by Mark Hunt & Andy H.  
   
 ## [Trade](Trade-ko-KR)  
