@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/01/2024 19:39:47  
-Versione: 4.425.6+7a4b6f1ae04ced9051fc6ba95b11b6456a824746  
+Generato il 23/02/2024 05:26:45  
+Versione: 4.425.11+afa34d892cf6743fed29db4f5b9471b29a5d4b45  
 Tradotto da riin4  
   
 ## Spells  
@@ -8,11 +8,10 @@ Tradotto da riin4
   
 Sintassi del comando:  
   
-**Boolean Cast(System.String, System.Object)**  
+**Void Cast(System.String)**  
   
 #### Parametri  
 * name: Nome Spell.  
-* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   
@@ -28,10 +27,11 @@ Cast("Recall", "runebook")
   
 Sintassi del comando:  
   
-**Void Cast(System.String)**  
+**Boolean Cast(System.String, System.Object)**  
   
 #### Parametri  
 * name: Nome Spell.  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
   
 Descrizione:  
   

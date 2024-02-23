@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 10.01.2024 19:39:47  
-Verze: 4.425.6+7a4b6f1ae04ced9051fc6ba95b11b6456a824746  
+Generováno na 23.02.2024 5:26:45  
+Verze: 4.425.11+afa34d892cf6743fed29db4f5b9471b29a5d4b45  
 PoodyCZ(Dorchaide)  
   
 ## Agenti  
@@ -37,6 +37,22 @@ Příklad:
   
 ```python  
 if Autolooting():  
+```  
+  
+### ClearTrapPouch  
+  
+Podpis metody:  
+  
+**Void ClearTrapPouch()**  
+  
+Popis:  
+  
+**Clears the items in the trap pouch agent...**  
+  
+Příklad:  
+  
+```python  
+ClearTrapPouch()  
 ```  
   
 ### Counter  
@@ -205,6 +221,29 @@ Příklad:
 SetScavenger("off")  
 ```  
   
+### SetTrapPouch  
+  
+Podpis metody:  
+  
+**Void SetTrapPouch(System.Object)**  
+  
+#### Parametry  
+* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
+  
+Popis:  
+  
+**Adds the specified item to the trap pouch agent item list...**  
+  
+Příklad:  
+  
+```python  
+ClearTrapPouch()
+
+if FindType(0xe79, -1, 'backpack'):
+    Cast('Magic Trap', 'found')
+    SetTrapPouch('found')  
+```  
+  
 ### SetVendorBuyAutoBuy  
   
 Podpis metody:  
@@ -279,6 +318,22 @@ Příklad:
   
 ```python  
 Undress("Dress-1")  
+```  
+  
+### UseTrapPouch  
+  
+Podpis metody:  
+  
+**Void UseTrapPouch()**  
+  
+Popis:  
+  
+**Uses the first item in the Trap Pouch agent list...**  
+  
+Příklad:  
+  
+```python  
+UseTrapPouch()  
 ```  
   
 

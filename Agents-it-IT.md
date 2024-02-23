@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/01/2024 19:39:47  
-Versione: 4.425.6+7a4b6f1ae04ced9051fc6ba95b11b6456a824746  
+Generato il 23/02/2024 05:26:45  
+Versione: 4.425.11+afa34d892cf6743fed29db4f5b9471b29a5d4b45  
 Tradotto da riin4  
   
 ## Agenti  
@@ -37,6 +37,22 @@ Esempio:
   
 ```python  
 if Autolooting():  
+```  
+  
+### ClearTrapPouch  
+  
+Sintassi del comando:  
+  
+**Void ClearTrapPouch()**  
+  
+Descrizione:  
+  
+**Clears the items in the trap pouch agent...**  
+  
+Esempio:  
+  
+```python  
+ClearTrapPouch()  
 ```  
   
 ### Counter  
@@ -205,6 +221,29 @@ Esempio:
 SetScavenger("off")  
 ```  
   
+### SetTrapPouch  
+  
+Sintassi del comando:  
+  
+**Void SetTrapPouch(System.Object)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+  
+Descrizione:  
+  
+**Adds the specified item to the trap pouch agent item list...**  
+  
+Esempio:  
+  
+```python  
+ClearTrapPouch()
+
+if FindType(0xe79, -1, 'backpack'):
+    Cast('Magic Trap', 'found')
+    SetTrapPouch('found')  
+```  
+  
 ### SetVendorBuyAutoBuy  
   
 Sintassi del comando:  
@@ -279,6 +318,22 @@ Esempio:
   
 ```python  
 Undress("Dress-1")  
+```  
+  
+### UseTrapPouch  
+  
+Sintassi del comando:  
+  
+**Void UseTrapPouch()**  
+  
+Descrizione:  
+  
+**Uses the first item in the Trap Pouch agent list...**  
+  
+Esempio:  
+  
+```python  
+UseTrapPouch()  
 ```  
   
 

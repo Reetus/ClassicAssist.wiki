@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2024-01-10 오후 7:39:47  
-버전: 4.425.6+7a4b6f1ae04ced9051fc6ba95b11b6456a824746  
+생성된 2024-02-23 오전 5:26:45  
+버전: 4.425.11+afa34d892cf6743fed29db4f5b9471b29a5d4b45  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
@@ -37,6 +37,22 @@ Autoloot("found")
   
 ```python  
 if Autolooting():  
+```  
+  
+### ClearTrapPouch  
+  
+메서드 시그니처:  
+  
+**Void ClearTrapPouch()**  
+  
+설명:  
+  
+**Clears the items in the trap pouch agent...**  
+  
+예시:  
+  
+```python  
+ClearTrapPouch()  
 ```  
   
 ### Counter  
@@ -205,6 +221,29 @@ SetOrganizerContainers("Organizer-1", "backpack", "bank")
 SetScavenger("off")  
 ```  
   
+### SetTrapPouch  
+  
+메서드 시그니처:  
+  
+**Void SetTrapPouch(System.Object)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+  
+설명:  
+  
+**Adds the specified item to the trap pouch agent item list...**  
+  
+예시:  
+  
+```python  
+ClearTrapPouch()
+
+if FindType(0xe79, -1, 'backpack'):
+    Cast('Magic Trap', 'found')
+    SetTrapPouch('found')  
+```  
+  
 ### SetVendorBuyAutoBuy  
   
 메서드 시그니처:  
@@ -279,6 +318,22 @@ StopOrganizer()
   
 ```python  
 Undress("Dress-1")  
+```  
+  
+### UseTrapPouch  
+  
+메서드 시그니처:  
+  
+**Void UseTrapPouch()**  
+  
+설명:  
+  
+**Uses the first item in the Trap Pouch agent list...**  
+  
+예시:  
+  
+```python  
+UseTrapPouch()  
 ```  
   
 

@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/01/2024 19:39:47  
-Versione: 4.425.6+7a4b6f1ae04ced9051fc6ba95b11b6456a824746  
+Generato il 23/02/2024 05:26:45  
+Versione: 4.425.11+afa34d892cf6743fed29db4f5b9471b29a5d4b45  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -13,6 +13,7 @@ Tradotto da riin4
 ## [Agenti](Agents-it-IT)  
 [Autoloot](Agents-it-IT#Autoloot)  
 [Autolooting](Agents-it-IT#Autolooting)  
+[ClearTrapPouch](Agents-it-IT#ClearTrapPouch)  
 [Counter](Agents-it-IT#Counter)  
 [Dress](Agents-it-IT#Dress)  
 [DressConfig](Agents-it-IT#DressConfig)  
@@ -22,10 +23,12 @@ Tradotto da riin4
 [SetAutolootContainer](Agents-it-IT#SetAutolootContainer)  
 [SetOrganizerContainers](Agents-it-IT#SetOrganizerContainers)  
 [SetScavenger](Agents-it-IT#SetScavenger)  
+[SetTrapPouch](Agents-it-IT#SetTrapPouch)  
 [SetVendorBuyAutoBuy](Agents-it-IT#SetVendorBuyAutoBuy)  
 [StopDress](Agents-it-IT#StopDress)  
 [StopOrganizer](Agents-it-IT#StopOrganizer)  
 [Undress](Agents-it-IT#Undress)  
+[UseTrapPouch](Agents-it-IT#UseTrapPouch)  
 ## [Alias](Aliases-it-IT)  
 [FindAlias](Aliases-it-IT#FindAlias)  
 [GetAlias](Aliases-it-IT#GetAlias)  
@@ -160,6 +163,10 @@ Tradotto da riin4
 [PopList](Lists-it-IT#PopList)  
 [PushList](Lists-it-IT#PushList)  
 [RemoveList](Lists-it-IT#RemoveList)  
+## [Mappa del mondo](World-Map-it-IT)  
+[AddMapMarker](World-Map-it-IT#AddMapMarker)  
+[ClearMapMarkers](World-Map-it-IT#ClearMapMarkers)  
+[RemoveMapMarker](World-Map-it-IT#RemoveMapMarker)  
 ## [Menu](Menus-it-IT)  
 [CloseMenu](Menus-it-IT#CloseMenu)  
 [InMenu](Menus-it-IT#InMenu)  
@@ -276,7 +283,3 @@ Tradotto da riin4
 [TradeCurrency](Trade-it-IT#TradeCurrency)  
 [TradeReject](Trade-it-IT#TradeReject)  
 [WaitForTradeWindow](Trade-it-IT#WaitForTradeWindow)  
-## [World Map](World-Map-it-IT)  
-[AddMapMarker](World-Map-it-IT#AddMapMarker)  
-[ClearMapMarkers](World-Map-it-IT#ClearMapMarkers)  
-[RemoveMapMarker](World-Map-it-IT#RemoveMapMarker)  

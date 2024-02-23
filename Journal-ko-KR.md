@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2024-01-10 오후 7:39:47  
-버전: 4.425.6+7a4b6f1ae04ced9051fc6ba95b11b6456a824746  
+생성된 2024-02-23 오전 5:26:45  
+버전: 4.425.11+afa34d892cf6743fed29db4f5b9471b29a5d4b45  
 Translated by Mark Hunt & Andy H.  
   
 ## 저널  
@@ -46,28 +46,6 @@ if InJournal("town guards", "system"):
   
 메서드 시그니처:  
   
-**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
-  
-#### 파라미터  
-* text: 문자열 값 - 사용 방법에 대한 설명을 보세요.  
-* timeout: milliseconds 지정된 시간초과됨.  
-* author: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
-* hue: 아이탬 색조 또는 모든 값에 -1. (옵션)  
-  
-설명:  
-  
-**저널 텍스트가 나타날 때까지 주어진 시간 종료를 기다리십시오.**  
-  
-예시:  
-  
-```python  
-if WaitForJournal("town guards", 5000, "system"):  
-```  
-  
-### WaitForJournal  
-  
-메서드 시그니처:  
-  
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
   
 #### 파라미터  
@@ -88,6 +66,28 @@ if idx != None:
  print "Found text '{}' at index {}".format(text, idx)
 else:
  print 'None of them were found :('  
+```  
+  
+### WaitForJournal  
+  
+메서드 시그니처:  
+  
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
+  
+#### 파라미터  
+* text: 문자열 값 - 사용 방법에 대한 설명을 보세요.  
+* timeout: milliseconds 지정된 시간초과됨.  
+* author: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
+* hue: 아이탬 색조 또는 모든 값에 -1. (옵션)  
+  
+설명:  
+  
+**저널 텍스트가 나타날 때까지 주어진 시간 종료를 기다리십시오.**  
+  
+예시:  
+  
+```python  
+if WaitForJournal("town guards", 5000, "system"):  
 ```  
   
 

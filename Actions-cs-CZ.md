@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 10.01.2024 19:39:47  
-Verze: 4.425.6+7a4b6f1ae04ced9051fc6ba95b11b6456a824746  
+Generováno na 23.02.2024 5:26:45  
+Verze: 4.425.11+afa34d892cf6743fed29db4f5b9471b29a5d4b45  
 PoodyCZ(Dorchaide)  
   
 ## Akce  
@@ -427,11 +427,11 @@ WaitForContents("backpack", 5000)
   
 Podpis metody:  
   
-**Boolean WaitForContext(System.Object, Int32, Int32)**  
+**Boolean WaitForContext(System.Object, System.String, Int32)**  
   
 #### Parametry  
 * obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
-* entry: Pozice řádku v kontextovém menu.  
+* entryname: Řetězec - viz popisek.  
 * timeout: Časový limit v milisekundách.  
   
 Popis:  
@@ -451,11 +451,11 @@ WaitForContext('self', "Open Item Insurance Menu", 5000)
   
 Podpis metody:  
   
-**Boolean WaitForContext(System.Object, System.String, Int32)**  
+**Boolean WaitForContext(System.Object, Int32, Int32)**  
   
 #### Parametry  
 * obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
-* entryname: Řetězec - viz popisek.  
+* entry: Pozice řádku v kontextovém menu.  
 * timeout: Časový limit v milisekundách.  
   
 Popis:  
