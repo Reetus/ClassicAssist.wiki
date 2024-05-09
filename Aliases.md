@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/19/2024 8:33:42 AM  
-Version: 4.425.12+e316b4a55f92be39a79e5d1c1b442db036c0f1bc  
+Generated on 5/9/2024 12:24:17 AM  
+Version: 4.425.13+ec903d9ae47294d42ca94f5d8d0c3ab85e62d61c  
   
 ## Aliases  
 ### FindAlias  
@@ -41,6 +41,25 @@ Example:
 GetAlias("mount")  
 ```  
   
+### GetPlayerAlias  
+  
+Method Signature:  
+  
+**Int32 GetPlayerAlias(System.String)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
+  
+Description:  
+  
+**Gets the value of the given alias name, for the current player.**  
+  
+Example:  
+  
+```python  
+GetPlayerAlias("mount")  
+```  
+  
 ### PromptAlias  
   
 Method Signature:  
@@ -77,6 +96,25 @@ Example:
   
 ```python  
 PromptMacroAlias("mount")  
+```  
+  
+### PromptPlayerAlias  
+  
+Method Signature:  
+  
+**Int32 PromptPlayerAlias(System.String)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
+  
+Description:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name, for the current player.**  
+  
+Example:  
+  
+```python  
+PromptPlayerAlias("mount")  
 ```  
   
 ### SetAlias  
@@ -119,6 +157,26 @@ Example:
 SetMacroAlias("mount", 0x40000001)  
 ```  
   
+### SetPlayerAlias  
+  
+Method Signature:  
+  
+**Void SetPlayerAlias(System.String, System.Object)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+  
+Description:  
+  
+**Sets the value of the given alias name, for the current player.**  
+  
+Example:  
+  
+```python  
+SetPlayerAlias("mount", 0x40000001)  
+```  
+  
 ### UnsetAlias  
   
 Method Signature:  
@@ -136,6 +194,25 @@ Example:
   
 ```python  
 UnsetAlias("mount")  
+```  
+  
+### UnsetPlayerAlias  
+  
+Method Signature:  
+  
+**Void UnsetPlayerAlias(System.String)**  
+  
+#### Parameters  
+* aliasname: Alias name.  
+  
+Description:  
+  
+**Removes the alias name given, for the current player.**  
+  
+Example:  
+  
+```python  
+UnsetPlayerAlias("mount")  
 ```  
   
 

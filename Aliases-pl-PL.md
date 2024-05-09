@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 19.03.2024 08:33:42  
-Wersja: 4.425.12+e316b4a55f92be39a79e5d1c1b442db036c0f1bc  
+Utworzono na 09.05.2024 00:24:17  
+Wersja: 4.425.13+ec903d9ae47294d42ca94f5d8d0c3ab85e62d61c  
 Aru (ŁCh)  
   
 ## Aliasy  
@@ -42,6 +42,25 @@ Przykład:
 GetAlias("mount")  
 ```  
   
+### GetPlayerAlias  
+  
+Sygnatura metody:  
+  
+**Int32 GetPlayerAlias(System.String)**  
+  
+#### Parametry  
+* aliasname: Nazwa aliasu.  
+  
+Opis:  
+  
+**Gets the value of the given alias name, for the current player.**  
+  
+Przykład:  
+  
+```python  
+GetPlayerAlias("mount")  
+```  
+  
 ### PromptAlias  
   
 Sygnatura metody:  
@@ -78,6 +97,25 @@ Przykład:
   
 ```python  
 PromptMacroAlias("mount")  
+```  
+  
+### PromptPlayerAlias  
+  
+Sygnatura metody:  
+  
+**Int32 PromptPlayerAlias(System.String)**  
+  
+#### Parametry  
+* aliasname: Nazwa aliasu.  
+  
+Opis:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name, for the current player.**  
+  
+Przykład:  
+  
+```python  
+PromptPlayerAlias("mount")  
 ```  
   
 ### SetAlias  
@@ -120,6 +158,26 @@ Przykład:
 SetMacroAlias("mount", 0x40000001)  
 ```  
   
+### SetPlayerAlias  
+  
+Sygnatura metody:  
+  
+**Void SetPlayerAlias(System.String, System.Object)**  
+  
+#### Parametry  
+* aliasname: Nazwa aliasu.  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
+  
+Opis:  
+  
+**Sets the value of the given alias name, for the current player.**  
+  
+Przykład:  
+  
+```python  
+SetPlayerAlias("mount", 0x40000001)  
+```  
+  
 ### UnsetAlias  
   
 Sygnatura metody:  
@@ -137,6 +195,25 @@ Przykład:
   
 ```python  
 UnsetAlias("mount")  
+```  
+  
+### UnsetPlayerAlias  
+  
+Sygnatura metody:  
+  
+**Void UnsetPlayerAlias(System.String)**  
+  
+#### Parametry  
+* aliasname: Nazwa aliasu.  
+  
+Opis:  
+  
+**Removes the alias name given, for the current player.**  
+  
+Przykład:  
+  
+```python  
+UnsetPlayerAlias("mount")  
 ```  
   
 

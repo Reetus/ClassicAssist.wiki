@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2024-03-19 오전 8:33:42  
-버전: 4.425.12+e316b4a55f92be39a79e5d1c1b442db036c0f1bc  
+생성된 2024-05-09 오전 12:24:17  
+버전: 4.425.13+ec903d9ae47294d42ca94f5d8d0c3ab85e62d61c  
 Translated by Mark Hunt & Andy H.  
   
 ## 별명  
@@ -42,6 +42,25 @@ if FindAlias("mount"):
 GetAlias("mount")  
 ```  
   
+### GetPlayerAlias  
+  
+메서드 시그니처:  
+  
+**Int32 GetPlayerAlias(System.String)**  
+  
+#### 파라미터  
+* aliasname: 이름.  
+  
+설명:  
+  
+**Gets the value of the given alias name, for the current player.**  
+  
+예시:  
+  
+```python  
+GetPlayerAlias("mount")  
+```  
+  
 ### PromptAlias  
   
 메서드 시그니처:  
@@ -78,6 +97,25 @@ PromptAlias("mount")
   
 ```python  
 PromptMacroAlias("mount")  
+```  
+  
+### PromptPlayerAlias  
+  
+메서드 시그니처:  
+  
+**Int32 PromptPlayerAlias(System.String)**  
+  
+#### 파라미터  
+* aliasname: 이름.  
+  
+설명:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name, for the current player.**  
+  
+예시:  
+  
+```python  
+PromptPlayerAlias("mount")  
 ```  
   
 ### SetAlias  
@@ -120,6 +158,26 @@ SetAlias("mount", 0x40000001)
 SetMacroAlias("mount", 0x40000001)  
 ```  
   
+### SetPlayerAlias  
+  
+메서드 시그니처:  
+  
+**Void SetPlayerAlias(System.String, System.Object)**  
+  
+#### 파라미터  
+* aliasname: 이름.  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+  
+설명:  
+  
+**Sets the value of the given alias name, for the current player.**  
+  
+예시:  
+  
+```python  
+SetPlayerAlias("mount", 0x40000001)  
+```  
+  
 ### UnsetAlias  
   
 메서드 시그니처:  
@@ -137,6 +195,25 @@ SetMacroAlias("mount", 0x40000001)
   
 ```python  
 UnsetAlias("mount")  
+```  
+  
+### UnsetPlayerAlias  
+  
+메서드 시그니처:  
+  
+**Void UnsetPlayerAlias(System.String)**  
+  
+#### 파라미터  
+* aliasname: 이름.  
+  
+설명:  
+  
+**Removes the alias name given, for the current player.**  
+  
+예시:  
+  
+```python  
+UnsetPlayerAlias("mount")  
 ```  
   
 

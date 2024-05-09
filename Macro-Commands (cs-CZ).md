@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 19.03.2024 8:33:42  
-Verze: 4.425.12+e316b4a55f92be39a79e5d1c1b442db036c0f1bc  
+Generováno na 09.05.2024 0:24:18  
+Verze: 4.425.13+ec903d9ae47294d42ca94f5d8d0c3ab85e62d61c  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -50,11 +50,15 @@ PoodyCZ(Dorchaide)
 ## [Aliasy](Aliases-cs-CZ)  
 [FindAlias](Aliases-cs-CZ#FindAlias)  
 [GetAlias](Aliases-cs-CZ#GetAlias)  
+[GetPlayerAlias](Aliases-cs-CZ#GetPlayerAlias)  
 [PromptAlias](Aliases-cs-CZ#PromptAlias)  
 [PromptMacroAlias](Aliases-cs-CZ#PromptMacroAlias)  
+[PromptPlayerAlias](Aliases-cs-CZ#PromptPlayerAlias)  
 [SetAlias](Aliases-cs-CZ#SetAlias)  
 [SetMacroAlias](Aliases-cs-CZ#SetMacroAlias)  
+[SetPlayerAlias](Aliases-cs-CZ#SetPlayerAlias)  
 [UnsetAlias](Aliases-cs-CZ#UnsetAlias)  
+[UnsetPlayerAlias](Aliases-cs-CZ#UnsetPlayerAlias)  
 ## [Časovače](Timers-cs-CZ)  
 [CreateTimer](Timers-cs-CZ#CreateTimer)  
 [RemoveTimer](Timers-cs-CZ#RemoveTimer)  

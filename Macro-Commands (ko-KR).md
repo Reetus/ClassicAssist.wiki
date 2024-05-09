@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2024-03-19 오전 8:33:42  
-버전: 4.425.12+e316b4a55f92be39a79e5d1c1b442db036c0f1bc  
+생성된 2024-05-09 오전 12:24:17  
+버전: 4.425.13+ec903d9ae47294d42ca94f5d8d0c3ab85e62d61c  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -96,18 +96,18 @@ Translated by Mark Hunt & Andy H.
 [Replay](Macros-ko-KR#Replay)  
 [Stop](Macros-ko-KR#Stop)  
 [StopAll](Macros-ko-KR#StopAll)  
-## [메뉴](Menus-ko-KR)  
-[CloseMenu](Menus-ko-KR#CloseMenu)  
-[InMenu](Menus-ko-KR#InMenu)  
-[MenuExists](Menus-ko-KR#MenuExists)  
-[ReplyMenu](Menus-ko-KR#ReplyMenu)  
-[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메뉴](Menu-ko-KR)  
 [CloseMenu](Menu-ko-KR#CloseMenu)  
 [InMenu](Menu-ko-KR#InMenu)  
 [MenuExists](Menu-ko-KR#MenuExists)  
 [ReplyMenu](Menu-ko-KR#ReplyMenu)  
 [WaitForMenu](Menu-ko-KR#WaitForMenu)  
+## [메뉴](Menus-ko-KR)  
+[CloseMenu](Menus-ko-KR#CloseMenu)  
+[InMenu](Menus-ko-KR#InMenu)  
+[MenuExists](Menus-ko-KR#MenuExists)  
+[ReplyMenu](Menus-ko-KR#ReplyMenu)  
+[WaitForMenu](Menus-ko-KR#WaitForMenu)  
 ## [메시지](Messages-ko-KR)  
 [AllyMsg](Messages-ko-KR#AllyMsg)  
 [CancelPrompt](Messages-ko-KR#CancelPrompt)  
@@ -162,11 +162,15 @@ Translated by Mark Hunt & Andy H.
 ## [별명](Aliases-ko-KR)  
 [FindAlias](Aliases-ko-KR#FindAlias)  
 [GetAlias](Aliases-ko-KR#GetAlias)  
+[GetPlayerAlias](Aliases-ko-KR#GetPlayerAlias)  
 [PromptAlias](Aliases-ko-KR#PromptAlias)  
 [PromptMacroAlias](Aliases-ko-KR#PromptMacroAlias)  
+[PromptPlayerAlias](Aliases-ko-KR#PromptPlayerAlias)  
 [SetAlias](Aliases-ko-KR#SetAlias)  
 [SetMacroAlias](Aliases-ko-KR#SetMacroAlias)  
+[SetPlayerAlias](Aliases-ko-KR#SetPlayerAlias)  
 [UnsetAlias](Aliases-ko-KR#UnsetAlias)  
+[UnsetPlayerAlias](Aliases-ko-KR#UnsetPlayerAlias)  
 ## [세계지도](World-Map-ko-KR)  
 [AddMapMarker](World-Map-ko-KR#AddMapMarker)  
 [ClearMapMarkers](World-Map-ko-KR#ClearMapMarkers)  

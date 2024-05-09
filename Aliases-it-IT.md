@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 19/03/2024 08:33:42  
-Versione: 4.425.12+e316b4a55f92be39a79e5d1c1b442db036c0f1bc  
+Generato il 09/05/2024 00:24:17  
+Versione: 4.425.13+ec903d9ae47294d42ca94f5d8d0c3ab85e62d61c  
 Tradotto da riin4  
   
 ## Alias  
@@ -42,6 +42,25 @@ Esempio:
 GetAlias("mount")  
 ```  
   
+### GetPlayerAlias  
+  
+Sintassi del comando:  
+  
+**Int32 GetPlayerAlias(System.String)**  
+  
+#### Parametri  
+* aliasname: Nome Alias.  
+  
+Descrizione:  
+  
+**Gets the value of the given alias name, for the current player.**  
+  
+Esempio:  
+  
+```python  
+GetPlayerAlias("mount")  
+```  
+  
 ### PromptAlias  
   
 Sintassi del comando:  
@@ -78,6 +97,25 @@ Esempio:
   
 ```python  
 PromptMacroAlias("mount")  
+```  
+  
+### PromptPlayerAlias  
+  
+Sintassi del comando:  
+  
+**Int32 PromptPlayerAlias(System.String)**  
+  
+#### Parametri  
+* aliasname: Nome Alias.  
+  
+Descrizione:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name, for the current player.**  
+  
+Esempio:  
+  
+```python  
+PromptPlayerAlias("mount")  
 ```  
   
 ### SetAlias  
@@ -120,6 +158,26 @@ Esempio:
 SetMacroAlias("mount", 0x40000001")  
 ```  
   
+### SetPlayerAlias  
+  
+Sintassi del comando:  
+  
+**Void SetPlayerAlias(System.String, System.Object)**  
+  
+#### Parametri  
+* aliasname: Nome Alias.  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+  
+Descrizione:  
+  
+**Sets the value of the given alias name, for the current player.**  
+  
+Esempio:  
+  
+```python  
+SetPlayerAlias("mount", 0x40000001)  
+```  
+  
 ### UnsetAlias  
   
 Sintassi del comando:  
@@ -137,6 +195,25 @@ Esempio:
   
 ```python  
 UnsetAlias("mount")  
+```  
+  
+### UnsetPlayerAlias  
+  
+Sintassi del comando:  
+  
+**Void UnsetPlayerAlias(System.String)**  
+  
+#### Parametri  
+* aliasname: Nome Alias.  
+  
+Descrizione:  
+  
+**Removes the alias name given, for the current player.**  
+  
+Esempio:  
+  
+```python  
+UnsetPlayerAlias("mount")  
 ```  
   
 

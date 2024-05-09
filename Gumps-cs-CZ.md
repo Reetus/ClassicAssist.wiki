@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 19.03.2024 8:33:42  
-Verze: 4.425.12+e316b4a55f92be39a79e5d1c1b442db036c0f1bc  
+Generováno na 09.05.2024 0:24:18  
+Verze: 4.425.13+ec903d9ae47294d42ca94f5d8d0c3ab85e62d61c  
 PoodyCZ(Dorchaide)  
   
 ## Gumpy  

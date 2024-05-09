@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 19.03.2024 8:33:42  
-Verze: 4.425.12+e316b4a55f92be39a79e5d1c1b442db036c0f1bc  
+Generováno na 09.05.2024 0:24:18  
+Verze: 4.425.13+ec903d9ae47294d42ca94f5d8d0c3ab85e62d61c  
 PoodyCZ(Dorchaide)  
   
 ## Aliasy  
@@ -42,6 +42,25 @@ Příklad:
 GetAlias("mount")  
 ```  
   
+### GetPlayerAlias  
+  
+Podpis metody:  
+  
+**Int32 GetPlayerAlias(System.String)**  
+  
+#### Parametry  
+* aliasname: Název aliasu.  
+  
+Popis:  
+  
+**Gets the value of the given alias name, for the current player.**  
+  
+Příklad:  
+  
+```python  
+GetPlayerAlias("mount")  
+```  
+  
 ### PromptAlias  
   
 Podpis metody:  
@@ -78,6 +97,25 @@ Příklad:
   
 ```python  
 PromptMacroAlias("mount")  
+```  
+  
+### PromptPlayerAlias  
+  
+Podpis metody:  
+  
+**Int32 PromptPlayerAlias(System.String)**  
+  
+#### Parametry  
+* aliasname: Název aliasu.  
+  
+Popis:  
+  
+**Prompt with an in-game target cursor to supply value for given alias name, for the current player.**  
+  
+Příklad:  
+  
+```python  
+PromptPlayerAlias("mount")  
 ```  
   
 ### SetAlias  
@@ -120,6 +158,26 @@ Příklad:
 SetMacroAlias("mount", 0x40000001)  
 ```  
   
+### SetPlayerAlias  
+  
+Podpis metody:  
+  
+**Void SetPlayerAlias(System.String, System.Object)**  
+  
+#### Parametry  
+* aliasname: Název aliasu.  
+* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
+  
+Popis:  
+  
+**Sets the value of the given alias name, for the current player.**  
+  
+Příklad:  
+  
+```python  
+SetPlayerAlias("mount", 0x40000001)  
+```  
+  
 ### UnsetAlias  
   
 Podpis metody:  
@@ -137,6 +195,25 @@ Příklad:
   
 ```python  
 UnsetAlias("mount")  
+```  
+  
+### UnsetPlayerAlias  
+  
+Podpis metody:  
+  
+**Void UnsetPlayerAlias(System.String)**  
+  
+#### Parametry  
+* aliasname: Název aliasu.  
+  
+Popis:  
+  
+**Removes the alias name given, for the current player.**  
+  
+Příklad:  
+  
+```python  
+UnsetPlayerAlias("mount")  
 ```  
   
 

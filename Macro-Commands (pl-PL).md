@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 19.03.2024 08:33:42  
-Wersja: 4.425.12+e316b4a55f92be39a79e5d1c1b442db036c0f1bc  
+Utworzono na 09.05.2024 00:24:17  
+Wersja: 4.425.13+ec903d9ae47294d42ca94f5d8d0c3ab85e62d61c  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -50,11 +50,15 @@ Aru (ŁCh)
 ## [Aliasy](Aliases-pl-PL)  
 [FindAlias](Aliases-pl-PL#FindAlias)  
 [GetAlias](Aliases-pl-PL#GetAlias)  
+[GetPlayerAlias](Aliases-pl-PL#GetPlayerAlias)  
 [PromptAlias](Aliases-pl-PL#PromptAlias)  
 [PromptMacroAlias](Aliases-pl-PL#PromptMacroAlias)  
+[PromptPlayerAlias](Aliases-pl-PL#PromptPlayerAlias)  
 [SetAlias](Aliases-pl-PL#SetAlias)  
 [SetMacroAlias](Aliases-pl-PL#SetMacroAlias)  
+[SetPlayerAlias](Aliases-pl-PL#SetPlayerAlias)  
 [UnsetAlias](Aliases-pl-PL#UnsetAlias)  
+[UnsetPlayerAlias](Aliases-pl-PL#UnsetPlayerAlias)  
 ## [Cel](Target-pl-PL)  
 [CancelTarget](Target-pl-PL#CancelTarget)  
 [ClearTargetQueue](Target-pl-PL#ClearTargetQueue)  
