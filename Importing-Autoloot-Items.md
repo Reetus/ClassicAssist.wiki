@@ -12,7 +12,13 @@ For example:
 * "DCI>=10" will add "Defense Chance Increase" greater than or equal to (>=) "10".
 * "SFRX" will add "Self Repair" not present (X).
 
+![image](https://github.com/Reetus/ClassicAssist/assets/6239195/21659a5c-8f7c-45e9-bd6a-0d8282160281)
+
 Operators (except X) or values for properties that don't contain arguments will have no effect.
+
+![image](https://github.com/Reetus/ClassicAssist/assets/6239195/bec0d572-95c6-42a7-a56e-84b031237eb7)
+
+Using the "Ignore duplicate entries" option will not import entries where a matching entry already exists in the autoloot (ID, Property, Operator and Value matches)
 
 The list of short names for properties is as follows...
 
