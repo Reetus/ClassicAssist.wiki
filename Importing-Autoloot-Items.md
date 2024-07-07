@@ -1,4 +1,6 @@
-Autoloot entries can be imported via a CSV file with an "ID" column, an optional "Name" column, and zero or more columns starting with "Property".
+From version 4.425.15, Autoloot entries can be imported via a CSV file with an "ID" column, an optional "Name" column, and zero or more columns starting with "Property".
+
+![image](https://github.com/Reetus/ClassicAssist/assets/6239195/4f122443-4771-467e-abdc-e5480f96fe02)
 
 For a template, refer to [this spreadsheet](https://docs.google.com/spreadsheets/d/1WdW6wOke8VA9EiqPdDst5SDWT4w5hw_ybB6uC-8j3SM/edit?usp=sharing).
 
@@ -8,7 +10,7 @@ For a template, refer to [this spreadsheet](https://docs.google.com/spreadsheets
 
 For example:
 
-* "MR2" will add "Mana Regen" == "2".
+* "MR2" will add "Mana Regeneration" == "2".
 * "DCI>=10" will add "Defense Chance Increase" greater than or equal to (>=) "10".
 * "SFRX" will add "Self Repair" not present (X).
 
