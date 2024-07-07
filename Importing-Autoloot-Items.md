@@ -6,7 +6,7 @@ For a template, refer to [this spreadsheet](https://docs.google.com/spreadsheets
 
 * "ID" is the item ID for autoloot, or use "-1" to match any item. The ID can be in decimal or hexadecimal format.
 * "Name" is optional and can be used to specify the name of the autoloot entry.
-* Property columns follow the format "<ShortName><Operator><Value>". If no operator is specified, the default operator is equals (==).
+* Property columns follow the format "ShortNameOperatorValue". If no operator is specified, the default operator is equals (==).
 
 For example:
 
