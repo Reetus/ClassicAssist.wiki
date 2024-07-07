@@ -1,4 +1,16 @@
-https://docs.google.com/spreadsheets/d/1WdW6wOke8VA9EiqPdDst5SDWT4w5hw_ybB6uC-8j3SM/edit?usp=sharing
+Autoloot entries can be imported via a CSV file with an "ID" column, an optional "Name" column, and one or more columns starting with "Property".
+
+For a template, refer to [this spreadsheet](https://docs.google.com/spreadsheets/d/1WdW6wOke8VA9EiqPdDst5SDWT4w5hw_ybB6uC-8j3SM/edit?usp=sharing).
+
+"ID" is the item ID for autoloot, or use "-1" to match any item. The ID can be in decimal or hexadecimal format.
+"Name" is optional and can be used to specify the name of the autoloot entry.
+Property columns follow the format "PropertyName Operator Value". If no operator is specified, the default operator is equals (==).
+For example:
+
+* "MR2" will add "Mana Regen" == "2".
+* "DCI>=10" will add "Defense Chance Increase" greater than or equal to (>=) "10".
+
+The list of short names for properties is as follows...
 
 | ShortName | Name                    |
 |-----------|-------------------------|
