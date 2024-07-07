@@ -9,6 +9,9 @@ For example:
 
 * "MR2" will add "Mana Regen" == "2".
 * "DCI>=10" will add "Defense Chance Increase" greater than or equal to (>=) "10".
+* "SFRX" will add "Self Repair" not present (X).
+
+Operators (except X) or values for properties that don't contain arguments will have no effect.
 
 The list of short names for properties is as follows...
 
