@@ -1,4 +1,4 @@
-Autoloot entries can be imported via a CSV file with an "ID" column, an optional "Name" column, and one or more columns starting with "Property".
+Autoloot entries can be imported via a CSV file with an "ID" column, an optional "Name" column, and zero or more columns starting with "Property".
 
 For a template, refer to [this spreadsheet](https://docs.google.com/spreadsheets/d/1WdW6wOke8VA9EiqPdDst5SDWT4w5hw_ybB6uC-8j3SM/edit?usp=sharing).
 
