@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 07.07.2024 06:12:26  
-Wersja: 4.425.15+8ee2b137429a554263e456a2b3b4250ffae649f7  
+Utworzono na 17.07.2024 02:46:57  
+Wersja: 4.425.16+6baf3737eaf373f352b2504045299da6bfc8a9cd  
 Aru (ŁCh)  
   
 ## Aliasy  

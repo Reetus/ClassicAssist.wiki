@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 07/07/2024 06:12:26  
-Versione: 4.425.15+8ee2b137429a554263e456a2b3b4250ffae649f7  
+Generato il 17/07/2024 02:46:57  
+Versione: 4.425.16+6baf3737eaf373f352b2504045299da6bfc8a9cd  
 Tradotto da riin4  
   
 ## Gumps  
