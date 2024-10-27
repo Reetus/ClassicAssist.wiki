@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2024-09-02 오후 10:46:49  
-버전: 4.425.19+0c26057dbb7e7e285dbbb7378d1639f9d9112e29  
+생성된 2024-10-27 오전 9:06:52  
+버전: 4.425.20+abc443c419d0fdb371c8b49ae1ca59f1970eaf62  
 Translated by Mark Hunt & Andy H.  
   
 ## 이동  
@@ -76,12 +76,13 @@ Pathfind(-1)
   
 메서드 시그니처:  
   
-**Boolean Pathfind(Int32, Int32, Int32)**  
+**Boolean Pathfind(Int32, Int32, Int32, Boolean)**  
   
 #### 파라미터  
 * x: X 좌표.  
 * y: Y 좌표.  
 * z: Z 좌표.  
+* checkdistance: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
   
 설명:  
   
