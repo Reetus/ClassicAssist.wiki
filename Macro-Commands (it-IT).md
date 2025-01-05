@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 15/12/2024 03:30:41  
-Versione: 4.425.22+b9a337759d26b9d39ae8ccaac75a36c4255be94a  
+Generato il 05/01/2025 06:49:53  
+Versione: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -119,8 +119,10 @@ Tradotto da riin4
 [Mounted](Entity-it-IT#Mounted)  
 [MoveItem](Entity-it-IT#MoveItem)  
 [MoveItemOffset](Entity-it-IT#MoveItemOffset)  
+[MoveItemXYZ](Entity-it-IT#MoveItemXYZ)  
 [MoveType](Entity-it-IT#MoveType)  
 [MoveTypeOffset](Entity-it-IT#MoveTypeOffset)  
+[MoveTypeXYZ](Entity-it-IT#MoveTypeXYZ)  
 [Murderer](Entity-it-IT#Murderer)  
 [Name](Entity-it-IT#Name)  
 [Paralyzed](Entity-it-IT#Paralyzed)  
@@ -171,18 +173,18 @@ Tradotto da riin4
 [AddMapMarker](World-Map-it-IT#AddMapMarker)  
 [ClearMapMarkers](World-Map-it-IT#ClearMapMarkers)  
 [RemoveMapMarker](World-Map-it-IT#RemoveMapMarker)  
-## [Menu](Menus-it-IT)  
-[CloseMenu](Menus-it-IT#CloseMenu)  
-[InMenu](Menus-it-IT#InMenu)  
-[MenuExists](Menus-it-IT#MenuExists)  
-[ReplyMenu](Menus-it-IT#ReplyMenu)  
-[WaitForMenu](Menus-it-IT#WaitForMenu)  
 ## [Menu](Menu-it-IT)  
 [CloseMenu](Menu-it-IT#CloseMenu)  
 [InMenu](Menu-it-IT#InMenu)  
 [MenuExists](Menu-it-IT#MenuExists)  
 [ReplyMenu](Menu-it-IT#ReplyMenu)  
 [WaitForMenu](Menu-it-IT#WaitForMenu)  
+## [Menu](Menus-it-IT)  
+[CloseMenu](Menus-it-IT#CloseMenu)  
+[InMenu](Menus-it-IT#InMenu)  
+[MenuExists](Menus-it-IT#MenuExists)  
+[ReplyMenu](Menus-it-IT#ReplyMenu)  
+[WaitForMenu](Menus-it-IT#WaitForMenu)  
 ## [Messaggi](Messages-it-IT)  
 [AllyMsg](Messages-it-IT#AllyMsg)  
 [CancelPrompt](Messages-it-IT#CancelPrompt)  

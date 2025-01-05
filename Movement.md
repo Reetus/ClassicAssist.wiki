@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 12/15/2024 3:30:41 AM  
-Version: 4.425.22+b9a337759d26b9d39ae8ccaac75a36c4255be94a  
+Generated on 1/5/2025 6:49:53 AM  
+Version: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
   
 ## Movement  
 ### Follow  
@@ -48,13 +48,10 @@ if not Following():
   
 Method Signature:  
   
-**Boolean Pathfind(Int32, Int32, Int32, Boolean)**  
+**Boolean Pathfind(System.Object)**  
   
 #### Parameters  
-* x: X Coordinate.  
-* y: Y Coordinate.  
-* z: Z Coordinate.  
-* checkdistance: Not specified - See description for usage. (Optional)  
+* obj: An entity serial in integer or hex format, or an alias string such as "self".  
   
 Description:  
   
@@ -78,10 +75,13 @@ Pathfind(-1)
   
 Method Signature:  
   
-**Boolean Pathfind(System.Object)**  
+**Boolean Pathfind(Int32, Int32, Int32, Boolean)**  
   
 #### Parameters  
-* obj: An entity serial in integer or hex format, or an alias string such as "self".  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* z: Z Coordinate.  
+* checkdistance: Not specified - See description for usage. (Optional)  
   
 Description:  
   

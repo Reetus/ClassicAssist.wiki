@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 15.12.2024 3:30:41  
-Verze: 4.425.22+b9a337759d26b9d39ae8ccaac75a36c4255be94a  
+Generováno na 05.01.2025 6:49:53  
+Verze: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
 PoodyCZ(Dorchaide)  
   
 ## Entita  
@@ -329,6 +329,25 @@ Run(DirectionTo("enemy"))
   
 Podpis metody:  
   
+**Int32 Distance(System.Object)**  
+  
+#### Parametry  
+* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self". (Volitelný)  
+  
+Popis:  
+  
+**Vrátí vzdálenost k danému objektu.**  
+  
+Příklad:  
+  
+```python  
+if Distance("mount") < 4:  
+```  
+  
+### Distance  
+  
+Podpis metody:  
+  
 **Int32 Distance(Int32, Int32)**  
   
 #### Parametry  
@@ -347,25 +366,6 @@ location = (1000, 1000, 0)
 while Distance(location[0], location[1]) > 2:
  Pathfind(location[0], location[1], location[2])
  Pause(1000)  
-```  
-  
-### Distance  
-  
-Podpis metody:  
-  
-**Int32 Distance(System.Object)**  
-  
-#### Parametry  
-* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self". (Volitelný)  
-  
-Popis:  
-  
-**Vrátí vzdálenost k danému objektu.**  
-  
-Příklad:  
-  
-```python  
-if Distance("mount") < 4:  
 ```  
   
 ### Enemy  
@@ -1016,6 +1016,29 @@ Příklad:
 MoveItemOffset("trashitem", 0, 1, 0, -1)  
 ```  
   
+### MoveItemXYZ  
+  
+Podpis metody:  
+  
+**Void MoveItemXYZ(System.Object, Int32, Int32, Int32, Int32)**  
+  
+#### Parametry  
+* item: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
+* x: Souřadnice X.  
+* y: Souřadnice Y.  
+* z: Souřadnice Z.  
+* amount: Číslo reprezentující množství, např. 10. (Volitelný)  
+  
+Popis:  
+  
+**Moves the specified serial/alias to the given coordinates**  
+  
+Příklad:  
+  
+```python  
+MoveItemXYZ('found', 0, 0, 0)  
+```  
+  
 ### MoveType  
   
 Podpis metody:  
@@ -1075,6 +1098,32 @@ Příklad:
   
 ```python  
 MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)  
+```  
+  
+### MoveTypeXYZ  
+  
+Podpis metody:  
+  
+**Boolean MoveTypeXYZ(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
+  
+#### Parametry  
+* id: ItemID/Graphic např. 0x3db.  
+* findlocation: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
+* x: Souřadnice X.  
+* y: Souřadnice Y.  
+* z: Souřadnice Z.  
+* amount: Číslo reprezentující množství, např. 10. (Volitelný)  
+* hue: Barva předmětu nebo -1 pro libovolnou. (Volitelný)  
+* range: Vzdálenost. (Volitelný)  
+  
+Popis:  
+  
+**Move the given type from the specified source container to the specified X, Y, Z, no amount specified or -1 will move the full stack.**  
+  
+Příklad:  
+  
+```python  
+MoveTypeXYZ(0xf0e, "backpack", 0, 0, 0, -1)  
 ```  
   
 ### Murderer  

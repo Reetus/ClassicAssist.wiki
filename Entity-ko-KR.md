@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2024-12-15 오전 3:30:41  
-버전: 4.425.22+b9a337759d26b9d39ae8ccaac75a36c4255be94a  
+생성된 2025-01-05 오전 6:49:53  
+버전: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -1015,6 +1015,29 @@ MoveItem("source", "destination")
 MoveItemOffset("trashitem", 0, 1, 0, -1)  
 ```  
   
+### MoveItemXYZ  
+  
+메서드 시그니처:  
+  
+**Void MoveItemXYZ(System.Object, Int32, Int32, Int32, Int32)**  
+  
+#### 파라미터  
+* item: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+* x: X 좌표.  
+* y: Y 좌표.  
+* z: Z 좌표.  
+* amount: 수량을 나타내는 정수, 예) 10. (옵션)  
+  
+설명:  
+  
+**Moves the specified serial/alias to the given coordinates**  
+  
+예시:  
+  
+```python  
+MoveItemXYZ('found', 0, 0, 0)  
+```  
+  
 ### MoveType  
   
 메서드 시그니처:  
@@ -1074,6 +1097,32 @@ MoveType(0x170f, "backpack", "bank", -1, -1, 0, 50, 10)
   
 ```python  
 MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)  
+```  
+  
+### MoveTypeXYZ  
+  
+메서드 시그니처:  
+  
+**Boolean MoveTypeXYZ(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
+  
+#### 파라미터  
+* id: 아이템ID/그래픽 예시) 0x3db .  
+* findlocation: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+* x: X 좌표.  
+* y: Y 좌표.  
+* z: Z 좌표.  
+* amount: 수량을 나타내는 정수, 예) 10. (옵션)  
+* hue: 아이탬 색조 또는 모든 값에 -1. (옵션)  
+* range: 거리. (옵션)  
+  
+설명:  
+  
+**Move the given type from the specified source container to the specified X, Y, Z, no amount specified or -1 will move the full stack.**  
+  
+예시:  
+  
+```python  
+MoveTypeXYZ(0xf0e, "backpack", 0, 0, 0, -1)  
 ```  
   
 ### Murderer  

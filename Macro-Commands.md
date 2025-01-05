@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 12/15/2024 3:30:40 AM  
-Version: 4.425.22+b9a337759d26b9d39ae8ccaac75a36c4255be94a  
+Generated on 1/5/2025 6:49:53 AM  
+Version: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -118,8 +118,10 @@ Version: 4.425.22+b9a337759d26b9d39ae8ccaac75a36c4255be94a
 [Mounted](Entity#Mounted)  
 [MoveItem](Entity#MoveItem)  
 [MoveItemOffset](Entity#MoveItemOffset)  
+[MoveItemXYZ](Entity#MoveItemXYZ)  
 [MoveType](Entity#MoveType)  
 [MoveTypeOffset](Entity#MoveTypeOffset)  
+[MoveTypeXYZ](Entity#MoveTypeXYZ)  
 [Murderer](Entity#Murderer)  
 [Name](Entity#Name)  
 [Paralyzed](Entity#Paralyzed)  

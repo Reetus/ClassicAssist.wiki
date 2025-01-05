@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 15.12.2024 03:30:41  
-Wersja: 4.425.22+b9a337759d26b9d39ae8ccaac75a36c4255be94a  
+Utworzono na 05.01.2025 06:49:53  
+Wersja: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
 Aru (ŁCh)  
   
 ## Entity  
@@ -1016,6 +1016,29 @@ Przykład:
 MoveItemOffset("trashitem", 0, 1, 0, -1)  
 ```  
   
+### MoveItemXYZ  
+  
+Sygnatura metody:  
+  
+**Void MoveItemXYZ(System.Object, Int32, Int32, Int32, Int32)**  
+  
+#### Parametry  
+* item: identyfikator lub liczba lub hex albo alias np 'self'.  
+* x: Koordynata X.  
+* y: Koordynata Y.  
+* z: Koordynata Z.  
+* amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
+  
+Opis:  
+  
+**Moves the specified serial/alias to the given coordinates**  
+  
+Przykład:  
+  
+```python  
+MoveItemXYZ('found', 0, 0, 0)  
+```  
+  
 ### MoveType  
   
 Sygnatura metody:  
@@ -1076,6 +1099,32 @@ Przykład:
   
 ```python  
 MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)  
+```  
+  
+### MoveTypeXYZ  
+  
+Sygnatura metody:  
+  
+**Boolean MoveTypeXYZ(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
+  
+#### Parametry  
+* id: ItemId/Grafika np. 0x3db.  
+* findlocation: identyfikator lub liczba lub hex albo alias np 'self'.  
+* x: Koordynata X.  
+* y: Koordynata Y.  
+* z: Koordynata Z.  
+* amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
+* hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
+* range: Dystans. (Opcjonalny)  
+  
+Opis:  
+  
+**Move the given type from the specified source container to the specified X, Y, Z, no amount specified or -1 will move the full stack.**  
+  
+Przykład:  
+  
+```python  
+MoveTypeXYZ(0xf0e, "backpack", 0, 0, 0, -1)  
 ```  
   
 ### Murderer  

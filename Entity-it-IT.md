@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 15/12/2024 03:30:41  
-Versione: 4.425.22+b9a337759d26b9d39ae8ccaac75a36c4255be94a  
+Generato il 05/01/2025 06:49:53  
+Versione: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
 Tradotto da riin4  
   
 ## Elemento  
@@ -1015,6 +1015,29 @@ Esempio:
 MoveItemOffset("trashitem", 0, 1, 0, -1)  
 ```  
   
+### MoveItemXYZ  
+  
+Sintassi del comando:  
+  
+**Void MoveItemXYZ(System.Object, Int32, Int32, Int32, Int32)**  
+  
+#### Parametri  
+* item: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* z: Z Coordinate.  
+* amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
+  
+Descrizione:  
+  
+**Moves the specified serial/alias to the given coordinates**  
+  
+Esempio:  
+  
+```python  
+MoveItemXYZ('found', 0, 0, 0)  
+```  
+  
 ### MoveType  
   
 Sintassi del comando:  
@@ -1074,6 +1097,32 @@ Esempio:
   
 ```python  
 MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)  
+```  
+  
+### MoveTypeXYZ  
+  
+Sintassi del comando:  
+  
+**Boolean MoveTypeXYZ(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
+  
+#### Parametri  
+* id: ID oggetto o ID grafico, per esempio 0x3db.  
+* findlocation: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* z: Z Coordinate.  
+* amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
+* hue: ID colore oggetto o -1 per tutti. (Opzionale)  
+* range: Distanza. (Opzionale)  
+  
+Descrizione:  
+  
+**Move the given type from the specified source container to the specified X, Y, Z, no amount specified or -1 will move the full stack.**  
+  
+Esempio:  
+  
+```python  
+MoveTypeXYZ(0xf0e, "backpack", 0, 0, 0, -1)  
 ```  
   
 ### Murderer  

@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 12/15/2024 3:30:41 AM  
-Version: 4.425.22+b9a337759d26b9d39ae8ccaac75a36c4255be94a  
+Generated on 1/5/2025 6:49:53 AM  
+Version: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
   
 ## Entity  
 ### AddFriend  
@@ -1015,6 +1015,29 @@ Example:
 MoveItemOffset("trashitem", 0, 1, 0, -1)  
 ```  
   
+### MoveItemXYZ  
+  
+Method Signature:  
+  
+**Void MoveItemXYZ(System.Object, Int32, Int32, Int32, Int32)**  
+  
+#### Parameters  
+* item: An entity serial in integer or hex format, or an alias string such as "self".  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* z: Z Coordinate.  
+* amount: Integer representing an amount, ie 10. (Optional)  
+  
+Description:  
+  
+**Moves the specified serial/alias to the given coordinates**  
+  
+Example:  
+  
+```python  
+MoveItemXYZ('found', 0, 0, 0)  
+```  
+  
 ### MoveType  
   
 Method Signature:  
@@ -1074,6 +1097,32 @@ Example:
   
 ```python  
 MoveTypeOffset(0xf0e, "backpack", 0, 1, 0, -1)  
+```  
+  
+### MoveTypeXYZ  
+  
+Method Signature:  
+  
+**Boolean MoveTypeXYZ(Int32, System.Object, Int32, Int32, Int32, Int32, Int32, Int32)**  
+  
+#### Parameters  
+* id: ItemID / Graphic such as  0x3db.  
+* findlocation: An entity serial in integer or hex format, or an alias string such as "self".  
+* x: X Coordinate.  
+* y: Y Coordinate.  
+* z: Z Coordinate.  
+* amount: Integer representing an amount, ie 10. (Optional)  
+* hue: Item Hue or -1 for any. (Optional)  
+* range: Distance. (Optional)  
+  
+Description:  
+  
+**Move the given type from the specified source container to the specified X, Y, Z, no amount specified or -1 will move the full stack.**  
+  
+Example:  
+  
+```python  
+MoveTypeXYZ(0xf0e, "backpack", 0, 0, 0, -1)  
 ```  
   
 ### Murderer  
