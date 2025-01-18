@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 05.01.2025 06:50:16  
-Wersja: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
+Utworzono na 18.01.2025 03:21:04  
+Wersja: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -13,6 +13,7 @@ Aru (ŁCh)
 [Dressing](Agents-pl-PL#Dressing)  
 [Organizer](Agents-pl-PL#Organizer)  
 [Organizing](Agents-pl-PL#Organizing)  
+[SetAutoloot](Agents-pl-PL#SetAutoloot)  
 [SetAutolootContainer](Agents-pl-PL#SetAutolootContainer)  
 [SetOrganizerContainers](Agents-pl-PL#SetOrganizerContainers)  
 [SetScavenger](Agents-pl-PL#SetScavenger)  

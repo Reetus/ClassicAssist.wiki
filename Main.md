@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 1/5/2025 6:50:16 AM  
-Version: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
+Generated on 1/18/2025 3:21:04 AM  
+Version: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
   
 ## Main  
 ### BringClientWindowToFront  

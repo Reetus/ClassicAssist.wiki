@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2025-01-05 오전 6:50:16  
-버전: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
+생성된 2025-01-18 오전 3:21:04  
+버전: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
 Translated by Mark Hunt & Andy H.  
   
 ## 에이전트  
@@ -160,6 +160,25 @@ Organizer("Organizer-1")
   
 ```python  
 if Organizing():  
+```  
+  
+### SetAutoloot  
+  
+메서드 시그니처:  
+  
+**Void SetAutoloot(System.String)**  
+  
+#### 파라미터  
+* onoff: "on" or "off". (옵션)  
+  
+설명:  
+  
+**Enable/Disable/Toggle the Autoloot agent**  
+  
+예시:  
+  
+```python  
+SetAutoloot("off")  
 ```  
   
 ### SetAutolootContainer  

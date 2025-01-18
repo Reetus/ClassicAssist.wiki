@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 05/01/2025 06:50:16  
-Versione: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
+Generato il 18/01/2025 03:21:04  
+Versione: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
 Tradotto da riin4  
   
 ## Azioni  
@@ -427,11 +427,11 @@ WaitForContents("backpack", 5000)
   
 Sintassi del comando:  
   
-**Boolean WaitForContext(System.Object, Int32, Int32)**  
+**Boolean WaitForContext(System.Object, System.String, Int32)**  
   
 #### Parametri  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
-* entry: Numero indice del menu contestuale.  
+* entryname: Valore stringa: vedere la descrizione per l'utilizzo.  
 * timeout: Timeout specificato in millisecondi.  
   
 Descrizione:  
@@ -451,11 +451,11 @@ WaitForContext('self', "Open Item Insurance Menu", 5000)
   
 Sintassi del comando:  
   
-**Boolean WaitForContext(System.Object, System.String, Int32)**  
+**Boolean WaitForContext(System.Object, Int32, Int32)**  
   
 #### Parametri  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
-* entryname: Valore stringa: vedere la descrizione per l'utilizzo.  
+* entry: Numero indice del menu contestuale.  
 * timeout: Timeout specificato in millisecondi.  
   
 Descrizione:  

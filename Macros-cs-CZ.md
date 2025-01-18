@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 05.01.2025 6:50:16  
-Verze: 4.5.1+b51c2255947841746a3ef6c844a7f313392177c9  
+Generováno na 18.01.2025 3:21:04  
+Verze: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
 PoodyCZ(Dorchaide)  
   
 ## Makra  
