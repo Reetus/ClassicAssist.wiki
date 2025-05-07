@@ -1,5 +1,5 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 07/05/2025 14:43:17  
+Generato il 07/05/2025 14:43:33  
 Versione: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
 Tradotto da riin4  
   
