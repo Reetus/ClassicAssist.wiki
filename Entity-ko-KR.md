@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2025-01-18 오전 3:21:04  
-버전: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
+생성된 2025-05-07 오후 2:43:17  
+버전: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -1292,6 +1292,22 @@ if Stam("self") < 25:
   
 ```python  
 if Str() < 100:  
+```  
+  
+### SwingSpeedIncrease  
+  
+메서드 시그니처:  
+  
+**Int32 SwingSpeedIncrease()**  
+  
+설명:  
+  
+**현재 플레이어의 공격속도증가 값을 반환합니다.**  
+  
+예시:  
+  
+```python  
+ssi = SwingSpeedIncrease()  
 ```  
   
 ### TithingPoints  

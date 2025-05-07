@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 18.01.2025 3:21:04  
-Verze: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
+Generováno na 07.05.2025 14:43:17  
+Verze: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
 PoodyCZ(Dorchaide)  
   
 ## Entita  
@@ -1293,6 +1293,22 @@ Příklad:
   
 ```python  
 if Str() < 100:  
+```  
+  
+### SwingSpeedIncrease  
+  
+Podpis metody:  
+  
+**Int32 SwingSpeedIncrease()**  
+  
+Popis:  
+  
+**Return SwingSpeed Increase value.**  
+  
+Příklad:  
+  
+```python  
+ssi = SwingSpeedIncrease()  
 ```  
   
 ### TithingPoints  

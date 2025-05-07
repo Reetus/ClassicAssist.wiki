@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2025-01-18 오전 3:21:04  
-버전: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
+생성된 2025-05-07 오후 2:43:17  
+버전: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
 Translated by Mark Hunt & Andy H.  
   
 ## [검프](Gumps-ko-KR)  
@@ -83,6 +83,7 @@ Translated by Mark Hunt & Andy H.
 [SpecialMoveExists](Entity-ko-KR#SpecialMoveExists)  
 [Stam](Entity-ko-KR#Stam)  
 [Str](Entity-ko-KR#Str)  
+[SwingSpeedIncrease](Entity-ko-KR#SwingSpeedIncrease)  
 [TithingPoints](Entity-ko-KR#TithingPoints)  
 [UseLayer](Entity-ko-KR#UseLayer)  
 [War](Entity-ko-KR#War)  

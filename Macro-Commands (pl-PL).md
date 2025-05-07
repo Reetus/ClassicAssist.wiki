@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 18.01.2025 03:21:04  
-Wersja: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
+Utworzono na 07.05.2025 14:43:17  
+Wersja: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -156,6 +156,7 @@ Aru (ŁCh)
 [SpecialMoveExists](Entity-pl-PL#SpecialMoveExists)  
 [Stam](Entity-pl-PL#Stam)  
 [Str](Entity-pl-PL#Str)  
+[SwingSpeedIncrease](Entity-pl-PL#SwingSpeedIncrease)  
 [TithingPoints](Entity-pl-PL#TithingPoints)  
 [UseLayer](Entity-pl-PL#UseLayer)  
 [War](Entity-pl-PL#War)  

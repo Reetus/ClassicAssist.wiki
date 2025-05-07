@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 18/01/2025 03:21:04  
-Versione: 4.5.2+34d763f0a18c9ee04f9d0c1ef773f33fe21314b5  
+Generato il 07/05/2025 14:43:17  
+Versione: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
 Tradotto da riin4  
   
 ## Elemento  
@@ -1292,6 +1292,22 @@ Esempio:
   
 ```python  
 if Str() < 100:  
+```  
+  
+### SwingSpeedIncrease  
+  
+Sintassi del comando:  
+  
+**Int32 SwingSpeedIncrease()**  
+  
+Descrizione:  
+  
+**Return SwingSpeed Increase value.**  
+  
+Esempio:  
+  
+```python  
+ssi = SwingSpeedIncrease()  
 ```  
   
 ### TithingPoints  
