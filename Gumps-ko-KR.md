@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2025-05-07 오후 2:43:33  
-버전: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
+생성된 2025-09-08 오전 3:38:40  
+버전: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
 Translated by Mark Hunt & Andy H.  
   
 ## 검프  

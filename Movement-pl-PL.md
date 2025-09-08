@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 07.05.2025 14:43:33  
-Wersja: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
+Utworzono na 08.09.2025 03:38:40  
+Wersja: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
 Aru (ŁCh)  
   
 ## Poruszanie  
@@ -49,10 +49,12 @@ if not Following():
   
 Sygnatura metody:  
   
-**Boolean Pathfind(System.Object)**  
+**Boolean Pathfind(System.Object, Boolean, Int32)**  
   
 #### Parametry  
 * obj: identyfikator lub liczba lub hex albo alias np 'self'.  
+* checkdistance: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* desireddistance: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   
@@ -73,13 +75,14 @@ Pathfind('enemy')
   
 Sygnatura metody:  
   
-**Boolean Pathfind(Int32, Int32, Int32, Boolean)**  
+**Boolean Pathfind(Int32, Int32, Int32, Boolean, Int32)**  
   
 #### Parametry  
 * x: Koordynata X.  
 * y: Koordynata Y.  
 * z: Koordynata Z.  
 * checkdistance: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
+* desireddistance: Nie zdefiniowano - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   

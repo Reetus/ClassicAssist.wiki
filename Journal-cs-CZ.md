@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 07.05.2025 14:43:33  
-Verze: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
+Generováno na 08.09.2025 3:38:40  
+Verze: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
 PoodyCZ(Dorchaide)  
   
 ## Deník  
@@ -8,7 +8,10 @@ PoodyCZ(Dorchaide)
   
 Podpis metody:  
   
-**Void ClearJournal()**  
+**Void ClearJournal(System.String)**  
+  
+#### Parametry  
+* buffer: Řetězec - viz popisek. (Volitelný)  
   
 Popis:  
   
@@ -24,13 +27,14 @@ ClearJournal()
   
 Podpis metody:  
   
-**Boolean InJournal(System.String, System.String, Int32, Int32)**  
+**Boolean InJournal(System.String, System.String, Int32, Int32, System.String)**  
   
 #### Parametry  
 * text: Řetězec - viz popisek.  
 * author: Řetězec - viz popisek. (Volitelný)  
 * hue: Barva předmětu nebo -1 pro libovolnou. (Volitelný)  
 * timeout: Časový limit v milisekundách. (Volitelný)  
+* buffer: Řetězec - viz popisek. (Volitelný)  
   
 Popis:  
   

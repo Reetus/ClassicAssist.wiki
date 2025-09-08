@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 07/05/2025 14:43:33  
-Versione: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
+Generato il 08/09/2025 03:38:40  
+Versione: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
 Tradotto da riin4  
   
 ## Journal  
@@ -8,7 +8,10 @@ Tradotto da riin4
   
 Sintassi del comando:  
   
-**Void ClearJournal()**  
+**Void ClearJournal(System.String)**  
+  
+#### Parametri  
+* buffer: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
@@ -24,13 +27,14 @@ ClearJournal()
   
 Sintassi del comando:  
   
-**Boolean InJournal(System.String, System.String, Int32, Int32)**  
+**Boolean InJournal(System.String, System.String, Int32, Int32, System.String)**  
   
 #### Parametri  
 * text: Valore stringa: vedere la descrizione per l'utilizzo.  
 * author: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
 * hue: ID colore oggetto o -1 per tutti. (Opzionale)  
 * timeout: Timeout specificato in millisecondi. (Opzionale)  
+* buffer: Valore stringa: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   

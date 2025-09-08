@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2025-05-07 오후 2:43:33  
-버전: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
+생성된 2025-09-08 오전 3:38:40  
+버전: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
 Translated by Mark Hunt & Andy H.  
   
 ## 저널  
@@ -8,7 +8,10 @@ Translated by Mark Hunt & Andy H.
   
 메서드 시그니처:  
   
-**Void ClearJournal()**  
+**Void ClearJournal(System.String)**  
+  
+#### 파라미터  
+* buffer: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
   
 설명:  
   
@@ -24,13 +27,14 @@ ClearJournal()
   
 메서드 시그니처:  
   
-**Boolean InJournal(System.String, System.String, Int32, Int32)**  
+**Boolean InJournal(System.String, System.String, Int32, Int32, System.String)**  
   
 #### 파라미터  
 * text: 문자열 값 - 사용 방법에 대한 설명을 보세요.  
 * author: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
 * hue: 아이탬 색조 또는 모든 값에 -1. (옵션)  
 * timeout: milliseconds 지정된 시간초과됨. (옵션)  
+* buffer: 문자열 값 - 사용 방법에 대한 설명을 보세요. (옵션)  
   
 설명:  
   

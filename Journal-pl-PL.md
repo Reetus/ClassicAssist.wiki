@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 07.05.2025 14:43:33  
-Wersja: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
+Utworzono na 08.09.2025 03:38:40  
+Wersja: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
 Aru (ŁCh)  
   
 ## Dziennik  
@@ -8,7 +8,10 @@ Aru (ŁCh)
   
 Sygnatura metody:  
   
-**Void ClearJournal()**  
+**Void ClearJournal(System.String)**  
+  
+#### Parametry  
+* buffer: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   
@@ -24,13 +27,14 @@ ClearJournal()
   
 Sygnatura metody:  
   
-**Boolean InJournal(System.String, System.String, Int32, Int32)**  
+**Boolean InJournal(System.String, System.String, Int32, Int32, System.String)**  
   
 #### Parametry  
 * text: Zmienna typu string - zobacz opis, aby zobaczyć użycie.  
 * author: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
 * hue: Kolor przedmiotu (-1 jeśli jakikolwiek). (Opcjonalny)  
 * timeout: Timeout w milisekundach. (Opcjonalny)  
+* buffer: Zmienna typu string - zobacz opis, aby zobaczyć użycie. (Opcjonalny)  
   
 Opis:  
   

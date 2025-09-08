@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 07/05/2025 14:43:33  
-Versione: 4.5.4+dbfbbc8ea5b833a0bcd4d78267e45c252f45ed42  
+Generato il 08/09/2025 03:38:40  
+Versione: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
 Tradotto da riin4  
   
 ## Movimento  
@@ -49,10 +49,12 @@ if not Following():
   
 Sintassi del comando:  
   
-**Boolean Pathfind(System.Object)**  
+**Boolean Pathfind(System.Object, Boolean, Int32)**  
   
 #### Parametri  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* checkdistance: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
+* desireddistance: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
@@ -76,13 +78,14 @@ Pathfind(-1)
   
 Sintassi del comando:  
   
-**Boolean Pathfind(Int32, Int32, Int32, Boolean)**  
+**Boolean Pathfind(Int32, Int32, Int32, Boolean, Int32)**  
   
 #### Parametri  
 * x: X Coordinate.  
 * y: Y Coordinate.  
 * z: Z Coordinate.  
 * checkdistance: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
+* desireddistance: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   
