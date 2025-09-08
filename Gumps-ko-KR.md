@@ -1,5 +1,5 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2025-09-08 오전 3:38:51  
+생성된 2025-09-08 오전 3:39:31  
 버전: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
 Translated by Mark Hunt & Andy H.  
   

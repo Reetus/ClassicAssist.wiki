@@ -1,5 +1,5 @@
 # ClassicAssist Macro Commands  
-Generated on 9/8/2025 3:38:50 AM  
+Generated on 9/8/2025 3:39:30 AM  
 Version: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
   
 ## [Abilities](Abilities)  
