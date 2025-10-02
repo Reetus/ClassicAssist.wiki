@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 08/09/2025 03:39:31  
-Versione: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
+Generato il 02/10/2025 05:53:25  
+Versione: 4.5.6+2c50801795ee1de885a0599aef2498d87828975c  
 Tradotto da riin4  
   
 ## Target  
@@ -170,12 +170,13 @@ SetLastTarget("mount")
   
 Sintassi del comando:  
   
-**Void Target(System.Object, Boolean, Boolean)**  
+**Void Target(System.Object, Boolean, Boolean, Int32)**  
   
 #### Parametri  
 * obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
 * checkrange: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
 * usequeue: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
+* senderserial: Non specificato: vedere la descrizione per l'utilizzo. (Opzionale)  
   
 Descrizione:  
   

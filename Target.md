@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 9/8/2025 3:39:31 AM  
-Version: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
+Generated on 10/2/2025 5:53:25 AM  
+Version: 4.5.6+2c50801795ee1de885a0599aef2498d87828975c  
   
 ## Target  
 ### CancelTarget  
@@ -169,12 +169,13 @@ SetLastTarget("mount")
   
 Method Signature:  
   
-**Void Target(System.Object, Boolean, Boolean)**  
+**Void Target(System.Object, Boolean, Boolean, Int32)**  
   
 #### Parameters  
 * obj: An entity serial in integer or hex format, or an alias string such as "self".  
 * checkrange: Not specified - See description for usage. (Optional)  
 * usequeue: Not specified - See description for usage. (Optional)  
+* senderserial: Not specified - See description for usage. (Optional)  
   
 Description:  
   

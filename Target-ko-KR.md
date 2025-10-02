@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2025-09-08 오전 3:39:31  
-버전: 4.5.5+9dcdae3abb08234cd395dd7f71acedb1f8f08c62  
+생성된 2025-10-02 오전 5:53:25  
+버전: 4.5.6+2c50801795ee1de885a0599aef2498d87828975c  
 Translated by Mark Hunt & Andy H.  
   
 ## 타겟  
@@ -170,12 +170,13 @@ SetLastTarget("mount")
   
 메서드 시그니처:  
   
-**Void Target(System.Object, Boolean, Boolean)**  
+**Void Target(System.Object, Boolean, Boolean, Int32)**  
   
 #### 파라미터  
 * obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
 * checkrange: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
 * usequeue: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
+* senderserial: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
   
 설명:  
   
