@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2025-10-02 오전 5:53:31  
-버전: 4.5.6+2c50801795ee1de885a0599aef2498d87828975c  
+생성된 2025-10-10 오전 6:17:33  
+버전: 4.5.7+305d227d479037f01fed4ad117f8ab18eee84b80  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -328,25 +328,6 @@ Run(DirectionTo("enemy"))
   
 메서드 시그니처:  
   
-**Int32 Distance(System.Object)**  
-  
-#### 파라미터  
-* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
-  
-설명:  
-  
-**해당 개체와 정해진 거리가 되었을때 작동합니다.**  
-  
-예시:  
-  
-```python  
-if Distance("mount") < 4:  
-```  
-  
-### Distance  
-  
-메서드 시그니처:  
-  
 **Int32 Distance(Int32, Int32)**  
   
 #### 파라미터  
@@ -365,6 +346,25 @@ location = (1000, 1000, 0)
 while Distance(location[0], location[1]) > 2:
  Pathfind(location[0], location[1], location[2])
  Pause(1000)  
+```  
+  
+### Distance  
+  
+메서드 시그니처:  
+  
+**Int32 Distance(System.Object)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열. (옵션)  
+  
+설명:  
+  
+**해당 개체와 정해진 거리가 되었을때 작동합니다.**  
+  
+예시:  
+  
+```python  
+if Distance("mount") < 4:  
 ```  
   
 ### Enemy  

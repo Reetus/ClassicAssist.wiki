@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 10/2/2025 5:53:31 AM  
-Version: 4.5.6+2c50801795ee1de885a0599aef2498d87828975c  
+Generated on 10/10/2025 6:17:33 AM  
+Version: 4.5.7+305d227d479037f01fed4ad117f8ab18eee84b80  
   
 ## Trade  
 ### TradeAccept  
