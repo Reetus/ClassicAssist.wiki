@@ -1,5 +1,5 @@
 # ClassicAssist Macro Commands  
-Generated on 10/10/2025 6:17:33 AM  
+Generated on 10/10/2025 6:17:57 AM  
 Version: 4.5.7+305d227d479037f01fed4ad117f8ab18eee84b80  
   
 ## Spells  
