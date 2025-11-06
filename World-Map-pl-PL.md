@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 31.10.2025 04:10:29  
-Wersja: 4.5.8+9ab889a12597535fb1bfb50e9ba0b3d512883482  
+Utworzono na 6.11.2025 01:30:14  
+Wersja: 4.500.1+caef4152379b9d2d54089cfe4fb7fe02fa3f2184  
 Aru (ŁCh)  
   
 ## Mapa świata  
