@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/03/2026 03:07:34  
-Versione: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+Generato il 16/07/2026 06:37:26  
+Versione: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 Tradotto da riin4  
   
 ## Elemento  
@@ -365,6 +365,26 @@ Esempio:
   
 ```python  
 if Distance("mount") < 4:  
+```  
+  
+### DropItemToGround  
+  
+Sintassi del comando:  
+  
+**Boolean DropItemToGround(System.Object, Int32)**  
+  
+#### Parametri  
+* item: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* amount: Numero intero che rappresenta un importo, ovvero 10. (Opzionale)  
+  
+Descrizione:  
+  
+**Drops the specified serial/alias onto the first of the 8 tiles adjacent to the player where it will fit, no amount specified or -1 will drop the full stack. Returns true if the item was dropped.**  
+  
+Esempio:  
+  
+```python  
+DropItemToGround('found', -1)  
 ```  
   
 ### Enemy  
@@ -1344,6 +1364,46 @@ Esempio:
   
 ```python  
 UseLayer("Talisman")  
+```  
+  
+### WaitForBuffDisabled  
+  
+Sintassi del comando:  
+  
+**Boolean WaitForBuffDisabled(System.String, Int32)**  
+  
+#### Parametri  
+* name: Stringa che rappresenta un nome. Per esempio "Snoopy".  
+* timeout: Timeout specificato in millisecondi. (Opzionale)  
+  
+Descrizione:  
+  
+**Returns True if Buff Icon is Disabled before the timeout, else False**  
+  
+Esempio:  
+  
+```python  
+WaitForBuffDisabled('Active Meditation', 5000)  
+```  
+  
+### WaitForBuffEnabled  
+  
+Sintassi del comando:  
+  
+**Boolean WaitForBuffEnabled(System.String, Int32)**  
+  
+#### Parametri  
+* name: Stringa che rappresenta un nome. Per esempio "Snoopy".  
+* timeout: Timeout specificato in millisecondi. (Opzionale)  
+  
+Descrizione:  
+  
+**Returns True if Buff Icon is Enabled before the timeout, else False**  
+  
+Esempio:  
+  
+```python  
+WaitForBuffEnabled('Active Meditation', 5000)  
 ```  
   
 ### War  

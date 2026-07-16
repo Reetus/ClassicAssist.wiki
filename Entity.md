@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/10/2026 3:07:34 AM  
-Version: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+Generated on 7/16/2026 6:37:26 AM  
+Version: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
   
 ## Entity  
 ### AddFriend  
@@ -365,6 +365,26 @@ Example:
   
 ```python  
 if Distance("mount") < 4:  
+```  
+  
+### DropItemToGround  
+  
+Method Signature:  
+  
+**Boolean DropItemToGround(System.Object, Int32)**  
+  
+#### Parameters  
+* item: An entity serial in integer or hex format, or an alias string such as "self".  
+* amount: Integer representing an amount, ie 10. (Optional)  
+  
+Description:  
+  
+**Drops the specified serial/alias onto the first of the 8 tiles adjacent to the player where it will fit, no amount specified or -1 will drop the full stack. Returns true if the item was dropped.**  
+  
+Example:  
+  
+```python  
+DropItemToGround('found', -1)  
 ```  
   
 ### Enemy  
@@ -1344,6 +1364,46 @@ Example:
   
 ```python  
 UseLayer("Talisman")  
+```  
+  
+### WaitForBuffDisabled  
+  
+Method Signature:  
+  
+**Boolean WaitForBuffDisabled(System.String, Int32)**  
+  
+#### Parameters  
+* name: String representing a name, ie "Snoopy".  
+* timeout: Timeout specified in milliseconds. (Optional)  
+  
+Description:  
+  
+**Returns True if Buff Icon is Disabled before the timeout, else False**  
+  
+Example:  
+  
+```python  
+WaitForBuffDisabled('Active Meditation', 5000)  
+```  
+  
+### WaitForBuffEnabled  
+  
+Method Signature:  
+  
+**Boolean WaitForBuffEnabled(System.String, Int32)**  
+  
+#### Parameters  
+* name: String representing a name, ie "Snoopy".  
+* timeout: Timeout specified in milliseconds. (Optional)  
+  
+Description:  
+  
+**Returns True if Buff Icon is Enabled before the timeout, else False**  
+  
+Example:  
+  
+```python  
+WaitForBuffEnabled('Active Meditation', 5000)  
 ```  
   
 ### War  

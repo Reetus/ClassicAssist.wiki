@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2026-03-10 오전 3:07:34  
-버전: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+생성된 2026-07-16 오전 6:37:26  
+버전: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 Translated by Mark Hunt & Andy H.  
   
 ## [거래](Trade-ko-KR)  
@@ -43,6 +43,7 @@ Translated by Mark Hunt & Andy H.
 [DirectionTo](Entity-ko-KR#DirectionTo)  
 [Distance](Entity-ko-KR#Distance)  
 [Distance](Entity-ko-KR#Distance)  
+[DropItemToGround](Entity-ko-KR#DropItemToGround)  
 [Enemy](Entity-ko-KR#Enemy)  
 [EquipWand](Entity-ko-KR#EquipWand)  
 [FasterCasting](Entity-ko-KR#FasterCasting)  
@@ -92,6 +93,8 @@ Translated by Mark Hunt & Andy H.
 [SwingSpeedIncrease](Entity-ko-KR#SwingSpeedIncrease)  
 [TithingPoints](Entity-ko-KR#TithingPoints)  
 [UseLayer](Entity-ko-KR#UseLayer)  
+[WaitForBuffDisabled](Entity-ko-KR#WaitForBuffDisabled)  
+[WaitForBuffEnabled](Entity-ko-KR#WaitForBuffEnabled)  
 [War](Entity-ko-KR#War)  
 [Weight](Entity-ko-KR#Weight)  
 [X](Entity-ko-KR#X)  

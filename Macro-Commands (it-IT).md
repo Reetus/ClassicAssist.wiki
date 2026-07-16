@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 10/03/2026 03:07:34  
-Versione: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+Generato il 16/07/2026 06:37:26  
+Versione: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 Tradotto da riin4  
   
 ## [Abilità](Abilities-it-IT)  
@@ -87,6 +87,7 @@ Tradotto da riin4
 [DirectionTo](Entity-it-IT#DirectionTo)  
 [Distance](Entity-it-IT#Distance)  
 [Distance](Entity-it-IT#Distance)  
+[DropItemToGround](Entity-it-IT#DropItemToGround)  
 [Enemy](Entity-it-IT#Enemy)  
 [EquipWand](Entity-it-IT#EquipWand)  
 [FasterCasting](Entity-it-IT#FasterCasting)  
@@ -136,6 +137,8 @@ Tradotto da riin4
 [SwingSpeedIncrease](Entity-it-IT#SwingSpeedIncrease)  
 [TithingPoints](Entity-it-IT#TithingPoints)  
 [UseLayer](Entity-it-IT#UseLayer)  
+[WaitForBuffDisabled](Entity-it-IT#WaitForBuffDisabled)  
+[WaitForBuffEnabled](Entity-it-IT#WaitForBuffEnabled)  
 [War](Entity-it-IT#War)  
 [Weight](Entity-it-IT#Weight)  
 [X](Entity-it-IT#X)  

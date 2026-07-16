@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2026-03-10 오전 3:07:34  
-버전: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+생성된 2026-07-16 오전 6:37:26  
+버전: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 Translated by Mark Hunt & Andy H.  
   
 ## 동작  
@@ -49,12 +49,10 @@ if not Following():
   
 메서드 시그니처:  
   
-**Boolean Pathfind(Int32, Int32, Int32, Boolean, Int32)**  
+**Boolean Pathfind(System.Object, Boolean, Int32)**  
   
 #### 파라미터  
-* x: X 좌표.  
-* y: Y 좌표.  
-* z: Z 좌표.  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
 * checkdistance: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
 * desireddistance: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
   
@@ -80,10 +78,12 @@ Pathfind(-1)
   
 메서드 시그니처:  
   
-**Boolean Pathfind(System.Object, Boolean, Int32)**  
+**Boolean Pathfind(Int32, Int32, Int32, Boolean, Int32)**  
   
 #### 파라미터  
-* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+* x: X 좌표.  
+* y: Y 좌표.  
+* z: Z 좌표.  
 * checkdistance: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
 * desireddistance: 지정되지 않음 - 사용 방법에 대한 설명을 보세요. (옵션)  
   

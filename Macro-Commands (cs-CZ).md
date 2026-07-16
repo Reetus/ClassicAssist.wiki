@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 10.03.2026 3:07:34  
-Verze: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+Generováno na 16.07.2026 6:37:26  
+Verze: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 PoodyCZ(Dorchaide)  
   
 ## [Agenti](Agents-cs-CZ)  
@@ -122,6 +122,7 @@ PoodyCZ(Dorchaide)
 [DirectionTo](Entity-cs-CZ#DirectionTo)  
 [Distance](Entity-cs-CZ#Distance)  
 [Distance](Entity-cs-CZ#Distance)  
+[DropItemToGround](Entity-cs-CZ#DropItemToGround)  
 [Enemy](Entity-cs-CZ#Enemy)  
 [EquipWand](Entity-cs-CZ#EquipWand)  
 [FasterCasting](Entity-cs-CZ#FasterCasting)  
@@ -171,6 +172,8 @@ PoodyCZ(Dorchaide)
 [SwingSpeedIncrease](Entity-cs-CZ#SwingSpeedIncrease)  
 [TithingPoints](Entity-cs-CZ#TithingPoints)  
 [UseLayer](Entity-cs-CZ#UseLayer)  
+[WaitForBuffDisabled](Entity-cs-CZ#WaitForBuffDisabled)  
+[WaitForBuffEnabled](Entity-cs-CZ#WaitForBuffEnabled)  
 [War](Entity-cs-CZ#War)  
 [Weight](Entity-cs-CZ#Weight)  
 [X](Entity-cs-CZ#X)  

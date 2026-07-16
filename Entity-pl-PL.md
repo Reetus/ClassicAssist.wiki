@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 10.03.2026 03:07:34  
-Wersja: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+Utworzono na 16.07.2026 06:37:26  
+Wersja: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 Aru (ŁCh)  
   
 ## Entity  
@@ -366,6 +366,26 @@ Przykład:
   
 ```python  
 if Distance("mount") < 4:  
+```  
+  
+### DropItemToGround  
+  
+Sygnatura metody:  
+  
+**Boolean DropItemToGround(System.Object, Int32)**  
+  
+#### Parametry  
+* item: identyfikator lub liczba lub hex albo alias np 'self'.  
+* amount: Zmienna integer reprezentująca liczbę, np. 10. (Opcjonalny)  
+  
+Opis:  
+  
+**Drops the specified serial/alias onto the first of the 8 tiles adjacent to the player where it will fit, no amount specified or -1 will drop the full stack. Returns true if the item was dropped.**  
+  
+Przykład:  
+  
+```python  
+DropItemToGround('found', -1)  
 ```  
   
 ### Enemy  
@@ -1346,6 +1366,46 @@ Przykład:
   
 ```python  
 UseLayer("Talisman")  
+```  
+  
+### WaitForBuffDisabled  
+  
+Sygnatura metody:  
+  
+**Boolean WaitForBuffDisabled(System.String, Int32)**  
+  
+#### Parametry  
+* name: Zmienna string reprezentująca nazwę, np. "Snoopy".  
+* timeout: Timeout w milisekundach. (Opcjonalny)  
+  
+Opis:  
+  
+**Returns True if Buff Icon is Disabled before the timeout, else False**  
+  
+Przykład:  
+  
+```python  
+WaitForBuffDisabled('Active Meditation', 5000)  
+```  
+  
+### WaitForBuffEnabled  
+  
+Sygnatura metody:  
+  
+**Boolean WaitForBuffEnabled(System.String, Int32)**  
+  
+#### Parametry  
+* name: Zmienna string reprezentująca nazwę, np. "Snoopy".  
+* timeout: Timeout w milisekundach. (Opcjonalny)  
+  
+Opis:  
+  
+**Returns True if Buff Icon is Enabled before the timeout, else False**  
+  
+Przykład:  
+  
+```python  
+WaitForBuffEnabled('Active Meditation', 5000)  
 ```  
   
 ### War  

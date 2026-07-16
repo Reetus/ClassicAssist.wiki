@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2026-03-10 오전 3:07:34  
-버전: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+생성된 2026-07-16 오전 6:37:26  
+버전: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -365,6 +365,26 @@ while Distance(location[0], location[1]) > 2:
   
 ```python  
 if Distance("mount") < 4:  
+```  
+  
+### DropItemToGround  
+  
+메서드 시그니처:  
+  
+**Boolean DropItemToGround(System.Object, Int32)**  
+  
+#### 파라미터  
+* item: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+* amount: 수량을 나타내는 정수, 예) 10. (옵션)  
+  
+설명:  
+  
+**Drops the specified serial/alias onto the first of the 8 tiles adjacent to the player where it will fit, no amount specified or -1 will drop the full stack. Returns true if the item was dropped.**  
+  
+예시:  
+  
+```python  
+DropItemToGround('found', -1)  
 ```  
   
 ### Enemy  
@@ -1344,6 +1364,46 @@ if TithingPoints() < 1000:
   
 ```python  
 UseLayer("Talisman")  
+```  
+  
+### WaitForBuffDisabled  
+  
+메서드 시그니처:  
+  
+**Boolean WaitForBuffDisabled(System.String, Int32)**  
+  
+#### 파라미터  
+* name: 이름을 나타내는 문자열, 예시) "Snoopy".  
+* timeout: milliseconds 지정된 시간초과됨. (옵션)  
+  
+설명:  
+  
+**Returns True if Buff Icon is Disabled before the timeout, else False**  
+  
+예시:  
+  
+```python  
+WaitForBuffDisabled('Active Meditation', 5000)  
+```  
+  
+### WaitForBuffEnabled  
+  
+메서드 시그니처:  
+  
+**Boolean WaitForBuffEnabled(System.String, Int32)**  
+  
+#### 파라미터  
+* name: 이름을 나타내는 문자열, 예시) "Snoopy".  
+* timeout: milliseconds 지정된 시간초과됨. (옵션)  
+  
+설명:  
+  
+**Returns True if Buff Icon is Enabled before the timeout, else False**  
+  
+예시:  
+  
+```python  
+WaitForBuffEnabled('Active Meditation', 5000)  
 ```  
   
 ### War  

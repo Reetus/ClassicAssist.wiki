@@ -1,6 +1,6 @@
 # ClassicAssist Macro Commands  
-Generated on 3/10/2026 3:07:33 AM  
-Version: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+Generated on 7/16/2026 6:37:26 AM  
+Version: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
   
 ## [Abilities](Abilities)  
 [ActiveAbility](Abilities#ActiveAbility)  
@@ -86,6 +86,7 @@ Version: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b
 [DirectionTo](Entity#DirectionTo)  
 [Distance](Entity#Distance)  
 [Distance](Entity#Distance)  
+[DropItemToGround](Entity#DropItemToGround)  
 [Enemy](Entity#Enemy)  
 [EquipWand](Entity#EquipWand)  
 [FasterCasting](Entity#FasterCasting)  
@@ -135,6 +136,8 @@ Version: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b
 [SwingSpeedIncrease](Entity#SwingSpeedIncrease)  
 [TithingPoints](Entity#TithingPoints)  
 [UseLayer](Entity#UseLayer)  
+[WaitForBuffDisabled](Entity#WaitForBuffDisabled)  
+[WaitForBuffEnabled](Entity#WaitForBuffEnabled)  
 [War](Entity#War)  
 [Weight](Entity#Weight)  
 [X](Entity#X)  

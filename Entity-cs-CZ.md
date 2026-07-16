@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 10.03.2026 3:07:34  
-Verze: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+Generováno na 16.07.2026 6:37:26  
+Verze: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 PoodyCZ(Dorchaide)  
   
 ## Entita  
@@ -366,6 +366,26 @@ location = (1000, 1000, 0)
 while Distance(location[0], location[1]) > 2:
  Pathfind(location[0], location[1], location[2])
  Pause(1000)  
+```  
+  
+### DropItemToGround  
+  
+Podpis metody:  
+  
+**Boolean DropItemToGround(System.Object, Int32)**  
+  
+#### Parametry  
+* item: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
+* amount: Číslo reprezentující množství, např. 10. (Volitelný)  
+  
+Popis:  
+  
+**Drops the specified serial/alias onto the first of the 8 tiles adjacent to the player where it will fit, no amount specified or -1 will drop the full stack. Returns true if the item was dropped.**  
+  
+Příklad:  
+  
+```python  
+DropItemToGround('found', -1)  
 ```  
   
 ### Enemy  
@@ -1345,6 +1365,46 @@ Příklad:
   
 ```python  
 UseLayer("Talisman")  
+```  
+  
+### WaitForBuffDisabled  
+  
+Podpis metody:  
+  
+**Boolean WaitForBuffDisabled(System.String, Int32)**  
+  
+#### Parametry  
+* name: Řetězec reprezentující název, např. "Snoopy".  
+* timeout: Časový limit v milisekundách. (Volitelný)  
+  
+Popis:  
+  
+**Returns True if Buff Icon is Disabled before the timeout, else False**  
+  
+Příklad:  
+  
+```python  
+WaitForBuffDisabled('Active Meditation', 5000)  
+```  
+  
+### WaitForBuffEnabled  
+  
+Podpis metody:  
+  
+**Boolean WaitForBuffEnabled(System.String, Int32)**  
+  
+#### Parametry  
+* name: Řetězec reprezentující název, např. "Snoopy".  
+* timeout: Časový limit v milisekundách. (Volitelný)  
+  
+Popis:  
+  
+**Returns True if Buff Icon is Enabled before the timeout, else False**  
+  
+Příklad:  
+  
+```python  
+WaitForBuffEnabled('Active Meditation', 5000)  
 ```  
   
 ### War  

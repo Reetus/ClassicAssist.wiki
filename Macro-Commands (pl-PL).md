@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 10.03.2026 03:07:34  
-Wersja: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+Utworzono na 16.07.2026 06:37:26  
+Wersja: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 Aru (ŁCh)  
   
 ## [Agenci](Agents-pl-PL)  
@@ -110,6 +110,7 @@ Aru (ŁCh)
 [DirectionTo](Entity-pl-PL#DirectionTo)  
 [Distance](Entity-pl-PL#Distance)  
 [Distance](Entity-pl-PL#Distance)  
+[DropItemToGround](Entity-pl-PL#DropItemToGround)  
 [Enemy](Entity-pl-PL#Enemy)  
 [EquipWand](Entity-pl-PL#EquipWand)  
 [FasterCasting](Entity-pl-PL#FasterCasting)  
@@ -159,6 +160,8 @@ Aru (ŁCh)
 [SwingSpeedIncrease](Entity-pl-PL#SwingSpeedIncrease)  
 [TithingPoints](Entity-pl-PL#TithingPoints)  
 [UseLayer](Entity-pl-PL#UseLayer)  
+[WaitForBuffDisabled](Entity-pl-PL#WaitForBuffDisabled)  
+[WaitForBuffEnabled](Entity-pl-PL#WaitForBuffEnabled)  
 [War](Entity-pl-PL#War)  
 [Weight](Entity-pl-PL#Weight)  
 [X](Entity-pl-PL#X)  

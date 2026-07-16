@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 10.03.2026 03:07:34  
-Wersja: 5.0.1+cb2bfafc8ca61e99043cebfbd4c89fcbe562551b  
+Utworzono na 16.07.2026 06:37:26  
+Wersja: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
 Aru (ŁCh)  
   
 ## Czary  
@@ -8,11 +8,10 @@ Aru (ŁCh)
   
 Sygnatura metody:  
   
-**Boolean Cast(System.String, System.Object)**  
+**Void Cast(System.String)**  
   
 #### Parametry  
 * name: Nazwa czaru.  
-* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
@@ -28,10 +27,11 @@ Cast("Recall", "runebook")
   
 Sygnatura metody:  
   
-**Void Cast(System.String)**  
+**Boolean Cast(System.String, System.Object)**  
   
 #### Parametry  
 * name: Nazwa czaru.  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
   
 Opis:  
   
