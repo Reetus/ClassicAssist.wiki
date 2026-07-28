@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 16.07.2026 6:37:42  
-Verze: 5.0.2+8616a998cad90c96cc1f412210236391f3f3a035  
+Generováno na 28.07.2026 13:59:30  
+Verze: 5.0.3+69e86c4ecfd935702fb8300e3b119a1f13a3e7ef  
 PoodyCZ(Dorchaide)  
   
 ## Seznamy  
