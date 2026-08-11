@@ -1,5 +1,5 @@
 # Lista komend makr  
-Utworzono na 11.08.2026 08:39:35  
+Utworzono na 11.08.2026 08:39:55  
 Wersja: 5.0.4+ad524d3b372995f64349e2905a54266f96789c1f  
 Aru (ŁCh)  
   
