@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 28/07/2026 13:59:52  
-Versione: 5.0.3+69e86c4ecfd935702fb8300e3b119a1f13a3e7ef  
+Generato il 11/08/2026 08:39:35  
+Versione: 5.0.4+ad524d3b372995f64349e2905a54266f96789c1f  
 Tradotto da riin4  
   
 ## Elemento  
@@ -1404,6 +1404,28 @@ Esempio:
   
 ```python  
 WaitForBuffEnabled('Active Meditation', 5000)  
+```  
+  
+### WaitForRemoveObject  
+  
+Sintassi del comando:  
+  
+**Boolean WaitForRemoveObject(System.Object, Int32)**  
+  
+#### Parametri  
+* obj: Un'entità seriale in formato intero o esadecimale o una stringa alias come "self".  
+* timeout: Timeout specificato in millisecondi. (Opzionale)  
+  
+Descrizione:  
+  
+**Returns True if the given object is removed before the timeout, else False, -1 for infinite (default)**  
+  
+Esempio:  
+  
+```python  
+if FindType('0x0f0e'):
+    UseObject('found')
+    WaitForRemoveObject('found', 5000)  
 ```  
   
 ### War  

@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2026-07-28 오후 1:59:52  
-버전: 5.0.3+69e86c4ecfd935702fb8300e3b119a1f13a3e7ef  
+생성된 2026-08-11 오전 8:39:35  
+버전: 5.0.4+ad524d3b372995f64349e2905a54266f96789c1f  
 Translated by Mark Hunt & Andy H.  
   
 ## 게임오브젝트  
@@ -1404,6 +1404,28 @@ WaitForBuffDisabled('Active Meditation', 5000)
   
 ```python  
 WaitForBuffEnabled('Active Meditation', 5000)  
+```  
+  
+### WaitForRemoveObject  
+  
+메서드 시그니처:  
+  
+**Boolean WaitForRemoveObject(System.Object, Int32)**  
+  
+#### 파라미터  
+* obj: 정수 또는 16진수 형식의 실제 시리얼, 또는 "self"와 같은 이름 문자열.  
+* timeout: milliseconds 지정된 시간초과됨. (옵션)  
+  
+설명:  
+  
+**Returns True if the given object is removed before the timeout, else False, -1 for infinite (default)**  
+  
+예시:  
+  
+```python  
+if FindType('0x0f0e'):
+    UseObject('found')
+    WaitForRemoveObject('found', 5000)  
 ```  
   
 ### War  

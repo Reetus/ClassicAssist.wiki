@@ -1,6 +1,6 @@
 # Lista komend makr  
-Utworzono na 28.07.2026 13:59:52  
-Wersja: 5.0.3+69e86c4ecfd935702fb8300e3b119a1f13a3e7ef  
+Utworzono na 11.08.2026 08:39:35  
+Wersja: 5.0.4+ad524d3b372995f64349e2905a54266f96789c1f  
 Aru (ŁCh)  
   
 ## Entity  
@@ -1406,6 +1406,28 @@ Przykład:
   
 ```python  
 WaitForBuffEnabled('Active Meditation', 5000)  
+```  
+  
+### WaitForRemoveObject  
+  
+Sygnatura metody:  
+  
+**Boolean WaitForRemoveObject(System.Object, Int32)**  
+  
+#### Parametry  
+* obj: identyfikator lub liczba lub hex albo alias np 'self'.  
+* timeout: Timeout w milisekundach. (Opcjonalny)  
+  
+Opis:  
+  
+**Returns True if the given object is removed before the timeout, else False, -1 for infinite (default)**  
+  
+Przykład:  
+  
+```python  
+if FindType('0x0f0e'):
+    UseObject('found')
+    WaitForRemoveObject('found', 5000)  
 ```  
   
 ### War  

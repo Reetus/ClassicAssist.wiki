@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 28.07.2026 13:59:52  
-Verze: 5.0.3+69e86c4ecfd935702fb8300e3b119a1f13a3e7ef  
+Generováno na 11.08.2026 8:39:35  
+Verze: 5.0.4+ad524d3b372995f64349e2905a54266f96789c1f  
 PoodyCZ(Dorchaide)  
   
 ## Entita  
@@ -1405,6 +1405,28 @@ Příklad:
   
 ```python  
 WaitForBuffEnabled('Active Meditation', 5000)  
+```  
+  
+### WaitForRemoveObject  
+  
+Podpis metody:  
+  
+**Boolean WaitForRemoveObject(System.Object, Int32)**  
+  
+#### Parametry  
+* obj: Serial entinty jako číslo nebo hex, nebo alias jako např. "self".  
+* timeout: Časový limit v milisekundách. (Volitelný)  
+  
+Popis:  
+  
+**Returns True if the given object is removed before the timeout, else False, -1 for infinite (default)**  
+  
+Příklad:  
+  
+```python  
+if FindType('0x0f0e'):
+    UseObject('found')
+    WaitForRemoveObject('found', 5000)  
 ```  
   
 ### War  

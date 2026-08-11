@@ -1,6 +1,6 @@
 # 클래식어시스트 매크로 명령어  
-생성된 2026-07-28 오후 1:59:52  
-버전: 5.0.3+69e86c4ecfd935702fb8300e3b119a1f13a3e7ef  
+생성된 2026-08-11 오전 8:39:35  
+버전: 5.0.4+ad524d3b372995f64349e2905a54266f96789c1f  
 Translated by Mark Hunt & Andy H.  
   
 ## [거래](Trade-ko-KR)  
@@ -95,6 +95,7 @@ Translated by Mark Hunt & Andy H.
 [UseLayer](Entity-ko-KR#UseLayer)  
 [WaitForBuffDisabled](Entity-ko-KR#WaitForBuffDisabled)  
 [WaitForBuffEnabled](Entity-ko-KR#WaitForBuffEnabled)  
+[WaitForRemoveObject](Entity-ko-KR#WaitForRemoveObject)  
 [War](Entity-ko-KR#War)  
 [Weight](Entity-ko-KR#Weight)  
 [X](Entity-ko-KR#X)  

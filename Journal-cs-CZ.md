@@ -1,6 +1,6 @@
 # Seznam příkazů ClassicAssist  
-Generováno na 28.07.2026 13:59:52  
-Verze: 5.0.3+69e86c4ecfd935702fb8300e3b119a1f13a3e7ef  
+Generováno na 11.08.2026 8:39:35  
+Verze: 5.0.4+ad524d3b372995f64349e2905a54266f96789c1f  
 PoodyCZ(Dorchaide)  
   
 ## Deník  
@@ -50,6 +50,28 @@ if InJournal("town guards", "system"):
   
 Podpis metody:  
   
+**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
+  
+#### Parametry  
+* text: Řetězec - viz popisek.  
+* timeout: Časový limit v milisekundách.  
+* author: Řetězec - viz popisek. (Volitelný)  
+* hue: Barva předmětu nebo -1 pro libovolnou. (Volitelný)  
+  
+Popis:  
+  
+**Pozastaví skript na danou dobu nebo dokud se neobjeví daný řetězec.**  
+  
+Příklad:  
+  
+```python  
+if WaitForJournal("town guards", 5000, "system"):  
+```  
+  
+### WaitForJournal  
+  
+Podpis metody:  
+  
 **System.ValueTuple`2[System.Nullable`1[System.Int32],System.String] WaitForJournal(System.Collections.Generic.IEnumerable`1[System.String], Int32, System.String)**  
   
 #### Parametry  
@@ -70,28 +92,6 @@ if idx != None:
  print "Found text '{}' at index {}".format(text, idx)
 else:
  print 'None of them were found :('  
-```  
-  
-### WaitForJournal  
-  
-Podpis metody:  
-  
-**Boolean WaitForJournal(System.String, Int32, System.String, Int32)**  
-  
-#### Parametry  
-* text: Řetězec - viz popisek.  
-* timeout: Časový limit v milisekundách.  
-* author: Řetězec - viz popisek. (Volitelný)  
-* hue: Barva předmětu nebo -1 pro libovolnou. (Volitelný)  
-  
-Popis:  
-  
-**Pozastaví skript na danou dobu nebo dokud se neobjeví daný řetězec.**  
-  
-Příklad:  
-  
-```python  
-if WaitForJournal("town guards", 5000, "system"):  
 ```  
   
 
