@@ -1,6 +1,6 @@
 # Lista Comandi per gli Script di ClassicAssist  
-Generato il 11/08/2026 19:11:01  
-Versione: 5.0.4+ad524d3b372995f64349e2905a54266f96789c1f  
+Generato il 16/08/2026 02:16:09  
+Versione: 5.0.5+5852c74137fdcbe6c5d9c398da781fe3b59d85ac  
 Tradotto da riin4  
   
 ## Skills  
