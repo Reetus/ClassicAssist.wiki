@@ -1,5 +1,5 @@
 # ClassicAssist Macro Commands  
-Generated on 8/16/2026 2:16:13 AM  
+Generated on 8/16/2026 2:17:28 AM  
 Version: 5.0.5+5852c74137fdcbe6c5d9c398da781fe3b59d85ac  
   
 ## Actions  
